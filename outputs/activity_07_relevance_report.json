@@ -1,0 +1,28 @@
+{
+    "summary": {
+        "threshold": 0.8,
+        "total_tests": 2,
+        "passed_tests": 2,
+        "failed_tests": 0,
+        "generation_api_calls_avoided": 2,
+        "pass_rate": 1.0
+    },
+    "results": [
+        {
+            "question": "How many days of annual leave do employees get?",
+            "answer": "I don't know.",
+            "expected_status": "below_threshold",
+            "actual_status": "below_threshold",
+            "generation_called": false,
+            "test_passed": true
+        },
+        {
+            "question": "What is the boiling point of pure water at sea level?",
+            "answer": "I don't know.",
+            "expected_status": "below_threshold",
+            "actual_status": "below_threshold",
+            "generation_called": false,
+            "test_passed": true
+        }
+    ]
+}
