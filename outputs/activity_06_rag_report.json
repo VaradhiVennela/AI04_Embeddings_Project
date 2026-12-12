@@ -1,0 +1,199 @@
+{
+    "model": "gemini-3.1-flash-lite",
+    "indexed_chunks": 40,
+    "top_k": 3,
+    "results": [
+        {
+            "query": "How can I reset my forgotten password?",
+            "model": "gemini-3.1-flash-lite",
+            "answer": "To reset your password, select 'Forgot Password' on the login page, enter your registered email address, and follow the password reset link provided.\n\nCitations:\n[c14639efbe4e224bf94447fc680e9822e09686f1b8c9375a44205ff65f474d13]",
+            "status": "answered",
+            "retrieved_chunks": [
+                {
+                    "reference": "S1",
+                    "chunk_id": "c14639efbe4e224bf94447fc680e9822e09686f1b8c9375a44205ff65f474d13",
+                    "text": "Select Forgot Password on the login page. Enter the registered email address and follow the password reset link.",
+                    "source": "password_reset.md",
+                    "section": "Resolution",
+                    "category": "Account",
+                    "similarity": 0.8993
+                },
+                {
+                    "reference": "S2",
+                    "chunk_id": "c7f4e1e1e4866e240f62149d43b151276dfc8e2cca10b31a6e07c1e143da4a6d",
+                    "text": "The customer forgot their account password and cannot sign in.",
+                    "source": "password_reset.md",
+                    "section": "Symptoms",
+                    "category": "Account",
+                    "similarity": 0.8434
+                },
+                {
+                    "reference": "S3",
+                    "chunk_id": "4eed27c0477e0777c38bf63bcd907894edf431773bb0cc665d8d1b67a37465d2",
+                    "text": "Check the registered mobile number, use backup codes or contact account support.",
+                    "source": "two_factor_authentication.md",
+                    "section": "Resolution",
+                    "category": "Account",
+                    "similarity": 0.8088
+                }
+            ],
+            "cited_sources": [
+                {
+                    "reference": "S1",
+                    "chunk_id": "c14639efbe4e224bf94447fc680e9822e09686f1b8c9375a44205ff65f474d13",
+                    "text": "Select Forgot Password on the login page. Enter the registered email address and follow the password reset link.",
+                    "source": "password_reset.md",
+                    "section": "Resolution",
+                    "category": "Account",
+                    "similarity": 0.8993
+                }
+            ],
+            "model_requested_citations": [
+                "S1"
+            ],
+            "citation_references_valid": true,
+            "execution_seconds": 2.1807
+        },
+        {
+            "query": "What should I do if I was charged twice?",
+            "model": "gemini-3.1-flash-lite",
+            "answer": "You should verify both transaction references and initiate a refund for the duplicate charge after confirming the payment records.\n\nCitations:\n[851f06494712a17273c7fa27dbe4131de977a14bacd3b18841a3100ddcb85444]",
+            "status": "answered",
+            "retrieved_chunks": [
+                {
+                    "reference": "S1",
+                    "chunk_id": "0826bdee5c583221f1763a40b0d7b31a37b2e959af980c64a9192c01671c39a6",
+                    "text": "The customer was charged twice for the same transaction.",
+                    "source": "duplicate_payment.md",
+                    "section": "Symptoms",
+                    "category": "Billing",
+                    "similarity": 0.8742
+                },
+                {
+                    "reference": "S2",
+                    "chunk_id": "851f06494712a17273c7fa27dbe4131de977a14bacd3b18841a3100ddcb85444",
+                    "text": "Verify both transaction references and initiate a refund for the duplicate charge after confirming the payment records.",
+                    "source": "duplicate_payment.md",
+                    "section": "Resolution",
+                    "category": "Billing",
+                    "similarity": 0.8465
+                },
+                {
+                    "reference": "S3",
+                    "chunk_id": "4eed27c0477e0777c38bf63bcd907894edf431773bb0cc665d8d1b67a37465d2",
+                    "text": "Check the registered mobile number, use backup codes or contact account support.",
+                    "source": "two_factor_authentication.md",
+                    "section": "Resolution",
+                    "category": "Account",
+                    "similarity": 0.7498
+                }
+            ],
+            "cited_sources": [
+                {
+                    "reference": "S2",
+                    "chunk_id": "851f06494712a17273c7fa27dbe4131de977a14bacd3b18841a3100ddcb85444",
+                    "text": "Verify both transaction references and initiate a refund for the duplicate charge after confirming the payment records.",
+                    "source": "duplicate_payment.md",
+                    "section": "Resolution",
+                    "category": "Billing",
+                    "similarity": 0.8465
+                }
+            ],
+            "model_requested_citations": [
+                "S2"
+            ],
+            "citation_references_valid": true,
+            "execution_seconds": 1.0222
+        },
+        {
+            "query": "My package is delayed. What should I do?",
+            "model": "gemini-3.1-flash-lite",
+            "answer": "You should check the shipment tracking status and contact the courier if the estimated delivery date has passed.\n\nCitations:\n[c501271e0afdc293cfe7edc4f30f6fb180ed862f5158bdca6720c1454e5aaf91]",
+            "status": "answered",
+            "retrieved_chunks": [
+                {
+                    "reference": "S1",
+                    "chunk_id": "0679734db96c144d24f823dc058ca11971de91b3913b148223dc6467e541d807",
+                    "text": "The package has not arrived by the estimated delivery date.",
+                    "source": "delayed_shipment.md",
+                    "section": "Symptoms",
+                    "category": "Delivery",
+                    "similarity": 0.9065
+                },
+                {
+                    "reference": "S2",
+                    "chunk_id": "e622f50b58821266b2ab369ae66232254e98bc641ad9f2dd463ff8e8bb13c597",
+                    "text": "The customer wants to know the current location of their package.",
+                    "source": "order_tracking.md",
+                    "section": "Symptoms",
+                    "category": "Delivery",
+                    "similarity": 0.8905
+                },
+                {
+                    "reference": "S3",
+                    "chunk_id": "c501271e0afdc293cfe7edc4f30f6fb180ed862f5158bdca6720c1454e5aaf91",
+                    "text": "Check the shipment tracking status and contact the courier if the estimated delivery date has passed.",
+                    "source": "delayed_shipment.md",
+                    "section": "Resolution",
+                    "category": "Delivery",
+                    "similarity": 0.8841
+                }
+            ],
+            "cited_sources": [
+                {
+                    "reference": "S3",
+                    "chunk_id": "c501271e0afdc293cfe7edc4f30f6fb180ed862f5158bdca6720c1454e5aaf91",
+                    "text": "Check the shipment tracking status and contact the courier if the estimated delivery date has passed.",
+                    "source": "delayed_shipment.md",
+                    "section": "Resolution",
+                    "category": "Delivery",
+                    "similarity": 0.8841
+                }
+            ],
+            "model_requested_citations": [
+                "S3"
+            ],
+            "citation_references_valid": true,
+            "execution_seconds": 1.2055
+        },
+        {
+            "query": "How many days of annual leave do employees get?",
+            "model": "gemini-3.1-flash-lite",
+            "answer": "I could not find sufficient information in the knowledge base to answer this question.",
+            "status": "insufficient_context",
+            "retrieved_chunks": [
+                {
+                    "reference": "S1",
+                    "chunk_id": "e622f50b58821266b2ab369ae66232254e98bc641ad9f2dd463ff8e8bb13c597",
+                    "text": "The customer wants to know the current location of their package.",
+                    "source": "order_tracking.md",
+                    "section": "Symptoms",
+                    "category": "Delivery",
+                    "similarity": 0.7124
+                },
+                {
+                    "reference": "S2",
+                    "chunk_id": "0679734db96c144d24f823dc058ca11971de91b3913b148223dc6467e541d807",
+                    "text": "The package has not arrived by the estimated delivery date.",
+                    "source": "delayed_shipment.md",
+                    "section": "Symptoms",
+                    "category": "Delivery",
+                    "similarity": 0.6622
+                },
+                {
+                    "reference": "S3",
+                    "chunk_id": "0feaba828e6ea714be5252eaef9a5b4c26fe57010b3e3065a771673552bfbf00",
+                    "text": "Open order history and use the tracking number to view the shipment status.",
+                    "source": "order_tracking.md",
+                    "section": "Resolution",
+                    "category": "Delivery",
+                    "similarity": 0.6606
+                }
+            ],
+            "cited_sources": [],
+            "model_requested_citations": [],
+            "citation_references_valid": true,
+            "execution_seconds": 2.05
+        }
+    ]
+}

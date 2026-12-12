@@ -1,0 +1,58 @@
+{
+    "model": "gemini-3.1-flash-lite",
+    "indexed_chunks": 40,
+    "top_k": 3,
+    "results": [
+        {
+            "query": "How can I download my invoice?",
+            "model": "gemini-3.1-flash-lite",
+            "answer": "To download your invoice, open the billing section, select the completed transaction, and download the invoice.\n\nCitations:\n[6aba721f9a9c0c13f3bd1eb3c6a56f06b8b0d68257ec125409c1b5d140790506]",
+            "status": "answered",
+            "retrieved_chunks": [
+                {
+                    "reference": "S1",
+                    "chunk_id": "6aba721f9a9c0c13f3bd1eb3c6a56f06b8b0d68257ec125409c1b5d140790506",
+                    "text": "Open the billing section, select the completed transaction and download the invoice.",
+                    "source": "invoice_download.md",
+                    "section": "Resolution",
+                    "category": "Billing",
+                    "similarity": 0.8984
+                },
+                {
+                    "reference": "S2",
+                    "chunk_id": "22994a3d525cfe73bfb852e0eb5c6c49265fc93045d6cdc73b76da92bb46feed",
+                    "text": "The customer cannot find their purchase invoice.",
+                    "source": "invoice_download.md",
+                    "section": "Symptoms",
+                    "category": "Billing",
+                    "similarity": 0.8252
+                },
+                {
+                    "reference": "S3",
+                    "chunk_id": "0feaba828e6ea714be5252eaef9a5b4c26fe57010b3e3065a771673552bfbf00",
+                    "text": "Open order history and use the tracking number to view the shipment status.",
+                    "source": "order_tracking.md",
+                    "section": "Resolution",
+                    "category": "Delivery",
+                    "similarity": 0.7697
+                }
+            ],
+            "cited_sources": [
+                {
+                    "reference": "S1",
+                    "chunk_id": "6aba721f9a9c0c13f3bd1eb3c6a56f06b8b0d68257ec125409c1b5d140790506",
+                    "text": "Open the billing section, select the completed transaction and download the invoice.",
+                    "source": "invoice_download.md",
+                    "section": "Resolution",
+                    "category": "Billing",
+                    "similarity": 0.8984
+                }
+            ],
+            "model_requested_citations": [
+                "S1"
+            ],
+            "citation_references_valid": true,
+            "execution_seconds": 2.5426
+        }
+    ]
+}
