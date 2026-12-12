@@ -1,0 +1,139 @@
+{
+    "collection": "support_knowledge_3fd9444075",
+    "embedding_model": "gemini-embedding-001",
+    "stored_chunks": 40,
+    "total_queries": 3,
+    "top1_hit_rate": 1.0,
+    "top3_hit_rate": 1.0,
+    "queries": [
+        {
+            "query": "How can I regain access after forgetting my password?",
+            "category": "Account",
+            "expected_source": "password_reset.md",
+            "section_filter": "Resolution",
+            "top1_correct": true,
+            "top3_correct": true,
+            "results": [
+                {
+                    "rank": 1,
+                    "document": "Select Forgot Password on the login page. Enter the registered email address and follow the password reset link.",
+                    "metadata": {
+                        "section": "Resolution",
+                        "category": "Account",
+                        "source": "password_reset.md"
+                    },
+                    "cosine_distance": 0.10814762115478516,
+                    "cosine_similarity": 0.8918523788452148
+                },
+                {
+                    "rank": 2,
+                    "document": "Check the registered mobile number, use backup codes or contact account support.",
+                    "metadata": {
+                        "category": "Account",
+                        "source": "two_factor_authentication.md",
+                        "section": "Resolution"
+                    },
+                    "cosine_distance": 0.17080026865005493,
+                    "cosine_similarity": 0.8291997313499451
+                },
+                {
+                    "rank": 3,
+                    "document": "Wait for the security lockout period to end or contact account support for verification.",
+                    "metadata": {
+                        "section": "Resolution",
+                        "category": "Account",
+                        "source": "account_locked.md"
+                    },
+                    "cosine_distance": 0.19163763523101807,
+                    "cosine_similarity": 0.8083623647689819
+                }
+            ]
+        },
+        {
+            "query": "What should I do if I was charged twice for one transaction?",
+            "category": "Billing",
+            "expected_source": "duplicate_payment.md",
+            "section_filter": "Resolution",
+            "top1_correct": true,
+            "top3_correct": true,
+            "results": [
+                {
+                    "rank": 1,
+                    "document": "Verify both transaction references and initiate a refund for the duplicate charge after confirming the payment records.",
+                    "metadata": {
+                        "section": "Resolution",
+                        "source": "duplicate_payment.md",
+                        "category": "Billing"
+                    },
+                    "cosine_distance": 0.1368182897567749,
+                    "cosine_similarity": 0.8631817102432251
+                },
+                {
+                    "rank": 2,
+                    "document": "Open the billing section, select the completed transaction and download the invoice.",
+                    "metadata": {
+                        "source": "invoice_download.md",
+                        "section": "Resolution",
+                        "category": "Billing"
+                    },
+                    "cosine_distance": 0.24538886547088623,
+                    "cosine_similarity": 0.7546111345291138
+                },
+                {
+                    "rank": 3,
+                    "document": "Check the payment details, available balance and bank authorization before trying again.",
+                    "metadata": {
+                        "source": "payment_failure.md",
+                        "section": "Resolution",
+                        "category": "Billing"
+                    },
+                    "cosine_distance": 0.26054847240448,
+                    "cosine_similarity": 0.73945152759552
+                }
+            ]
+        },
+        {
+            "query": "How can I resolve a package that has not arrived by its delivery date?",
+            "category": "Delivery",
+            "expected_source": "delayed_shipment.md",
+            "section_filter": "Resolution",
+            "top1_correct": true,
+            "top3_correct": true,
+            "results": [
+                {
+                    "rank": 1,
+                    "document": "Check the shipment tracking status and contact the courier if the estimated delivery date has passed.",
+                    "metadata": {
+                        "category": "Delivery",
+                        "source": "delayed_shipment.md",
+                        "section": "Resolution"
+                    },
+                    "cosine_distance": 0.11133122444152832,
+                    "cosine_similarity": 0.8886687755584717
+                },
+                {
+                    "rank": 2,
+                    "document": "Verify the delivery address and contact the courier to investigate the missing shipment.",
+                    "metadata": {
+                        "source": "missing_package.md",
+                        "section": "Resolution",
+                        "category": "Delivery"
+                    },
+                    "cosine_distance": 0.13085436820983887,
+                    "cosine_similarity": 0.8691456317901611
+                },
+                {
+                    "rank": 3,
+                    "document": "Update the shipping address before dispatch or contact the courier after shipment.",
+                    "metadata": {
+                        "source": "wrong_address.md",
+                        "section": "Resolution",
+                        "category": "Delivery"
+                    },
+                    "cosine_distance": 0.18141764402389526,
+                    "cosine_similarity": 0.8185823559761047
+                }
+            ]
+        }
+    ]
+}
