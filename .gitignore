@@ -1,0 +1,14 @@
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.pytest_cache/
+.vscode/
+cache/
+chroma_db/
+policy_chroma_db/
+*.bak
+*.tmp
