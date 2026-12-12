@@ -1,0 +1,38 @@
+{
+    "words": [
+        "refund",
+        "reimbursement",
+        "payment",
+        "football",
+        "banana"
+    ],
+    "embedding_dimensions": 768,
+    "comparisons": [
+        {
+            "word_1": "refund",
+            "word_2": "reimbursement",
+            "cosine_similarity": 0.9115
+        },
+        {
+            "word_1": "refund",
+            "word_2": "payment",
+            "cosine_similarity": 0.8646
+        },
+        {
+            "word_1": "refund",
+            "word_2": "football",
+            "cosine_similarity": 0.7573
+        },
+        {
+            "word_1": "refund",
+            "word_2": "banana",
+            "cosine_similarity": 0.7628
+        }
+    ],
+    "closest_word": {
+        "word_1": "refund",
+        "word_2": "reimbursement",
+        "cosine_similarity": 0.9115
+    },
+    "explanation": "Neural networks learn word embeddings by adjusting weights based on the contexts in which words appear. Refund and reimbursement frequently occur in similar financial and customer support contexts, so their vectors tend to have similar directions. Cosine similarity measures this vector alignment."
+}
