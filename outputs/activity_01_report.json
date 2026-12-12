@@ -1,0 +1,15 @@
+{
+    "model": "gemini-embedding-001",
+    "task_type": "SEMANTIC_SIMILARITY",
+    "total_sentences": 10,
+    "embedding_dimensions": 768,
+    "matrix_shape": [
+        10,
+        10
+    ],
+    "closest_pair": {
+        "sentence_1": "I forgot my account password.",
+        "sentence_2": "I need to reset my login credentials.",
+        "similarity": 0.9188519716262817
+    }
+}
