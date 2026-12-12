@@ -1,0 +1,26 @@
+{
+    "first_execution": {
+        "model": "gemini-embedding-001",
+        "total_texts": 8,
+        "cache_hits": 0,
+        "unique_cache_misses": 7,
+        "duplicates_avoided": 1,
+        "api_calls": 2,
+        "cache_entries": 7,
+        "vector_dimension": 768,
+        "execution_seconds": 1.982
+    },
+    "second_execution": {
+        "model": "gemini-embedding-001",
+        "total_texts": 8,
+        "cache_hits": 8,
+        "unique_cache_misses": 0,
+        "duplicates_avoided": 0,
+        "api_calls": 0,
+        "cache_entries": 7,
+        "vector_dimension": 768,
+        "execution_seconds": 0.0141
+    },
+    "validation": "passed",
+    "cache_file": "cache\\embeddings_cache.json"
+}
