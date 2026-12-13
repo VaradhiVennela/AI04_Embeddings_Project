@@ -1,0 +1,1900 @@
+{
+    "configuration": {
+        "documents": 12,
+        "chunks": 12,
+        "queries": 5,
+        "candidate_k": 10,
+        "final_k": 3,
+        "rrf_k": 60,
+        "reranker_model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+        "device": "cpu"
+    },
+    "summary": {
+        "bm25": {
+            "hit_rate_at_1": 1.0,
+            "hit_rate_at_3": 1.0,
+            "mrr_at_3": 1.0,
+            "candidate_hit_rate_at_10": 1.0
+        },
+        "vector": {
+            "hit_rate_at_1": 1.0,
+            "hit_rate_at_3": 1.0,
+            "mrr_at_3": 1.0,
+            "candidate_hit_rate_at_10": 1.0
+        },
+        "hybrid_rrf": {
+            "hit_rate_at_1": 1.0,
+            "hit_rate_at_3": 1.0,
+            "mrr_at_3": 1.0,
+            "candidate_hit_rate_at_10": 1.0
+        },
+        "hybrid_reranked": {
+            "hit_rate_at_1": 1.0,
+            "hit_rate_at_3": 1.0,
+            "mrr_at_3": 1.0,
+            "candidate_hit_rate_at_10": 1.0
+        }
+    },
+    "reranking_analysis": {
+        "queries_improved": 0,
+        "queries_worsened": 0,
+        "queries_unchanged": 5,
+        "average_reranking_seconds": 0.0915
+    },
+    "evaluations": [
+        {
+            "query": "How many days of paid annual leave do employees receive per year?",
+            "expected_source": "annual_leave.md",
+            "results": {
+                "bm25": [
+                    {
+                        "chunk_id": "1d14526aee342bc99a178f18c0cfad92106f78d3d78237dd367a3e5d79b74c1e",
+                        "source": "annual_leave.md",
+                        "text": "# Annual Leave\n\nDepartment: HR\n\n## Policy\n\nFull-time employees receive 18 days of paid annual leave per calendar year.\n\n## Procedure\n\nSubmit leave requests through the HR portal for manager approval.",
+                        "bm25_score": 10.706819394108374,
+                        "rank": 1
+                    },
+                    {
+                        "chunk_id": "e11369ae85ffaf72aa3ef6590949eaee23612ea515308809aad4960f41795bdc",
+                        "source": "sick_leave.md",
+                        "text": "# Sick Leave\n\nDepartment: HR\n\n## Policy\n\nEmployees receive 10 days of paid sick leave per calendar year.\n\n## Procedure\n\nNotify your manager and submit the leave request through the HR portal.",
+                        "bm25_score": 7.913588612290029,
+                        "rank": 2
+                    },
+                    {
+                        "chunk_id": "08fe7d8e813026f4809e8b78a6fdd5ef0571b419c9e488bb60019c2a4abaf862",
+                        "source": "remote_work.md",
+                        "text": "# Remote Work\n\nDepartment: HR\n\n## Policy\n\nEmployees may work remotely up to 2 days per week.\n\n## Procedure\n\nObtain manager approval before scheduling remote working days.",
+                        "bm25_score": 1.481108415333387,
+                        "rank": 3
+                    },
+                    {
+                        "chunk_id": "ab2032a3b1b6fb7e3f44cb503bd6628d9050a03ccff762ffae90d4221d0e5e9c",
+                        "source": "expense_reimbursement.md",
+                        "text": "# Expense Reimbursement\n\nDepartment: HR\n\n## Policy\n\nExpense claims must be submitted within 30 days of the expense date.\n\n## Procedure\n\nUpload valid receipts and obtain manager approval.",
+                        "bm25_score": 0.6276459784335251,
+                        "rank": 4
+                    },
+                    {
+                        "chunk_id": "4bbe06746e19a6b7ff931ff7eee9953d75892faa4768d6bd7deafb31cd779a3f",
+                        "source": "incident_reporting.md",
+                        "text": "# Incident Reporting\n\nDepartment: IT\n\n## Policy\n\nSecurity incidents must be reported within 1 hour of discovery.\n\n## Procedure\n\nContact the IT security helpdesk and provide incident details.",
+                        "bm25_score": 0.31382298921676255,
+                        "rank": 5
+                    },
+                    {
+                        "chunk_id": "d16e075f85b02cc813101ea68c6848e7582de2b3ac108d1cc9e4f136572e48d6",
+                        "source": "employee_onboarding.md",
+                        "text": "# Employee Onboarding\n\nDepartment: HR\n\n## Policy\n\nNew employees must complete mandatory onboarding training within 14 days.\n\n## Procedure\n\nComplete the assigned training modules in the learning portal.",
+                        "bm25_score": 0.31382298921676255,
+                        "rank": 6
+                    },
+                    {
+                        "chunk_id": "4248f8001962cd326a99d938889f570eb1154b1bf75cba6743718500df504826",
+                        "source": "device_security.md",
+                        "text": "# Device Security\n\nDepartment: IT\n\n## Policy\n\nCompany laptops must automatically lock after 5 minutes of inactivity.\n\n## Procedure\n\nEnable automatic screen locking and lock devices manually when unattended.",
+                        "bm25_score": 0.30835286609936263,
+                        "rank": 7
+                    }
+                ],
+                "vector": [
+                    {
+                        "chunk_id": "1d14526aee342bc99a178f18c0cfad92106f78d3d78237dd367a3e5d79b74c1e",
+                        "source": "annual_leave.md",
+                        "text": "# Annual Leave\n\nDepartment: HR\n\n## Policy\n\nFull-time employees receive 18 days of paid annual leave per calendar year.\n\n## Procedure\n\nSubmit leave requests through the HR portal for manager approval.",
+                        "vector_score": 0.8675591945648193,
+                        "rank": 1
+                    },
+                    {
+                        "chunk_id": "e11369ae85ffaf72aa3ef6590949eaee23612ea515308809aad4960f41795bdc",
+                        "source": "sick_leave.md",
+                        "text": "# Sick Leave\n\nDepartment: HR\n\n## Policy\n\nEmployees receive 10 days of paid sick leave per calendar year.\n\n## Procedure\n\nNotify your manager and submit the leave request through the HR portal.",
+                        "vector_score": 0.825768232345581,
+                        "rank": 2
+                    },
+                    {
+                        "chunk_id": "08fe7d8e813026f4809e8b78a6fdd5ef0571b419c9e488bb60019c2a4abaf862",
+                        "source": "remote_work.md",
+                        "text": "# Remote Work\n\nDepartment: HR\n\n## Policy\n\nEmployees may work remotely up to 2 days per week.\n\n## Procedure\n\nObtain manager approval before scheduling remote working days.",
+                        "vector_score": 0.7829267382621765,
+                        "rank": 3
+                    },
+                    {
+                        "chunk_id": "679f48087e945168aa147c812b74d576ea07cb1b1c6945c1649a41405cd63a88",
+                        "source": "working_hours.md",
+                        "text": "# Working Hours\n\nDepartment: HR\n\n## Policy\n\nStandard working hours are 9 AM to 6 PM, Monday through Friday.\n\n## Procedure\n\nEmployees must record their attendance using the attendance portal.",
+                        "vector_score": 0.769263505935669,
+                        "rank": 4
+                    },
+                    {
+                        "chunk_id": "d16e075f85b02cc813101ea68c6848e7582de2b3ac108d1cc9e4f136572e48d6",
+                        "source": "employee_onboarding.md",
+                        "text": "# Employee Onboarding\n\nDepartment: HR\n\n## Policy\n\nNew employees must complete mandatory onboarding training within 14 days.\n\n## Procedure\n\nComplete the assigned training modules in the learning portal.",
+                        "vector_score": 0.7315669059753418,
+                        "rank": 5
+                    },
+                    {
+                        "chunk_id": "ab2032a3b1b6fb7e3f44cb503bd6628d9050a03ccff762ffae90d4221d0e5e9c",
+                        "source": "expense_reimbursement.md",
+                        "text": "# Expense Reimbursement\n\nDepartment: HR\n\n## Policy\n\nExpense claims must be submitted within 30 days of the expense date.\n\n## Procedure\n\nUpload valid receipts and obtain manager approval.",
+                        "vector_score": 0.7024861574172974,
+                        "rank": 6
+                    },
+                    {
+                        "chunk_id": "1f8e4ef483f45cec3b891bec7b0677441767ebca797ab33cb173c1877952e782",
+                        "source": "data_backup.md",
+                        "text": "# Data Backup\n\nDepartment: IT\n\n## Policy\n\nCritical company data must be backed up daily.\n\n## Procedure\n\nUse the approved company backup system and verify backup completion.",
+                        "vector_score": 0.6983656883239746,
+                        "rank": 7
+                    },
+                    {
+                        "chunk_id": "426fb6727cf599a6f3fc22c5ef3f2e539c5072c6084ba44cf350802c296c2cf0",
+                        "source": "multi_factor_authentication.md",
+                        "text": "# Multi Factor Authentication\n\nDepartment: IT\n\n## Policy\n\nMulti-factor authentication is mandatory for all employee accounts.\n\n## Procedure\n\nRegister an approved authentication application through the IT portal.",
+                        "vector_score": 0.6975339651107788,
+                        "rank": 8
+                    },
+                    {
+                        "chunk_id": "2d151139dd9d206a378660c09ea1f547c602fac390961d9bbeaae5371bd9a774",
+                        "source": "password_security.md",
+                        "text": "# Password Security\n\nDepartment: IT\n\n## Policy\n\nEmployee passwords must contain at least 12 characters.\n\n## Procedure\n\nUse the approved password management system and never share passwords.",
+                        "vector_score": 0.6948460340499878,
+                        "rank": 9
+                    },
+                    {
+                        "chunk_id": "4248f8001962cd326a99d938889f570eb1154b1bf75cba6743718500df504826",
+                        "source": "device_security.md",
+                        "text": "# Device Security\n\nDepartment: IT\n\n## Policy\n\nCompany laptops must automatically lock after 5 minutes of inactivity.\n\n## Procedure\n\nEnable automatic screen locking and lock devices manually when unattended.",
+                        "vector_score": 0.6882646083831787,
+                        "rank": 10
+                    }
+                ],
+                "hybrid_rrf": [
+                    {
+                        "chunk_id": "1d14526aee342bc99a178f18c0cfad92106f78d3d78237dd367a3e5d79b74c1e",
+                        "source": "annual_leave.md",
+                        "text": "# Annual Leave\n\nDepartment: HR\n\n## Policy\n\nFull-time employees receive 18 days of paid annual leave per calendar year.\n\n## Procedure\n\nSubmit leave requests through the HR portal for manager approval.",
+                        "rrf_score": 0.03278688524590164,
+                        "bm25_rank": 1,
+                        "vector_rank": 1,
+                        "rank": 1
+                    },
+                    {
+                        "chunk_id": "e11369ae85ffaf72aa3ef6590949eaee23612ea515308809aad4960f41795bdc",
+                        "source": "sick_leave.md",
+                        "text": "# Sick Leave\n\nDepartment: HR\n\n## Policy\n\nEmployees receive 10 days of paid sick leave per calendar year.\n\n## Procedure\n\nNotify your manager and submit the leave request through the HR portal.",
+                        "rrf_score": 0.03225806451612903,
+                        "bm25_rank": 2,
+                        "vector_rank": 2,
+                        "rank": 2
+                    },
+                    {
+                        "chunk_id": "08fe7d8e813026f4809e8b78a6fdd5ef0571b419c9e488bb60019c2a4abaf862",
+                        "source": "remote_work.md",
+                        "text": "# Remote Work\n\nDepartment: HR\n\n## Policy\n\nEmployees may work remotely up to 2 days per week.\n\n## Procedure\n\nObtain manager approval before scheduling remote working days.",
+                        "rrf_score": 0.031746031746031744,
+                        "bm25_rank": 3,
+                        "vector_rank": 3,
+                        "rank": 3
+                    },
+                    {
+                        "chunk_id": "ab2032a3b1b6fb7e3f44cb503bd6628d9050a03ccff762ffae90d4221d0e5e9c",
+                        "source": "expense_reimbursement.md",
+                        "text": "# Expense Reimbursement\n\nDepartment: HR\n\n## Policy\n\nExpense claims must be submitted within 30 days of the expense date.\n\n## Procedure\n\nUpload valid receipts and obtain manager approval.",
+                        "rrf_score": 0.030776515151515152,
+                        "bm25_rank": 4,
+                        "vector_rank": 6,
+                        "rank": 4
+                    },
+                    {
+                        "chunk_id": "d16e075f85b02cc813101ea68c6848e7582de2b3ac108d1cc9e4f136572e48d6",
+                        "source": "employee_onboarding.md",
+                        "text": "# Employee Onboarding\n\nDepartment: HR\n\n## Policy\n\nNew employees must complete mandatory onboarding training within 14 days.\n\n## Procedure\n\nComplete the assigned training modules in the learning portal.",
+                        "rrf_score": 0.030536130536130537,
+                        "bm25_rank": 6,
+                        "vector_rank": 5,
+                        "rank": 5
+                    },
+                    {
+                        "chunk_id": "4248f8001962cd326a99d938889f570eb1154b1bf75cba6743718500df504826",
+                        "source": "device_security.md",
+                        "text": "# Device Security\n\nDepartment: IT\n\n## Policy\n\nCompany laptops must automatically lock after 5 minutes of inactivity.\n\n## Procedure\n\nEnable automatic screen locking and lock devices manually when unattended.",
+                        "rrf_score": 0.029211087420042643,
+                        "bm25_rank": 7,
+                        "vector_rank": 10,
+                        "rank": 6
+                    },
+                    {
+                        "chunk_id": "679f48087e945168aa147c812b74d576ea07cb1b1c6945c1649a41405cd63a88",
+                        "source": "working_hours.md",
+                        "text": "# Working Hours\n\nDepartment: HR\n\n## Policy\n\nStandard working hours are 9 AM to 6 PM, Monday through Friday.\n\n## Procedure\n\nEmployees must record their attendance using the attendance portal.",
+                        "rrf_score": 0.015625,
+                        "bm25_rank": null,
+                        "vector_rank": 4,
+                        "rank": 7
+                    },
+                    {
+                        "chunk_id": "4bbe06746e19a6b7ff931ff7eee9953d75892faa4768d6bd7deafb31cd779a3f",
+                        "source": "incident_reporting.md",
+                        "text": "# Incident Reporting\n\nDepartment: IT\n\n## Policy\n\nSecurity incidents must be reported within 1 hour of discovery.\n\n## Procedure\n\nContact the IT security helpdesk and provide incident details.",
+                        "rrf_score": 0.015384615384615385,
+                        "bm25_rank": 5,
+                        "vector_rank": null,
+                        "rank": 8
+                    },
+                    {
+                        "chunk_id": "1f8e4ef483f45cec3b891bec7b0677441767ebca797ab33cb173c1877952e782",
+                        "source": "data_backup.md",
+                        "text": "# Data Backup\n\nDepartment: IT\n\n## Policy\n\nCritical company data must be backed up daily.\n\n## Procedure\n\nUse the approved company backup system and verify backup completion.",
+                        "rrf_score": 0.014925373134328358,
+                        "bm25_rank": null,
+                        "vector_rank": 7,
+                        "rank": 9
+                    },
+                    {
+                        "chunk_id": "426fb6727cf599a6f3fc22c5ef3f2e539c5072c6084ba44cf350802c296c2cf0",
+                        "source": "multi_factor_authentication.md",
+                        "text": "# Multi Factor Authentication\n\nDepartment: IT\n\n## Policy\n\nMulti-factor authentication is mandatory for all employee accounts.\n\n## Procedure\n\nRegister an approved authentication application through the IT portal.",
+                        "rrf_score": 0.014705882352941176,
+                        "bm25_rank": null,
+                        "vector_rank": 8,
+                        "rank": 10
+                    }
+                ],
+                "hybrid_reranked": [
+                    {
+                        "chunk_id": "1d14526aee342bc99a178f18c0cfad92106f78d3d78237dd367a3e5d79b74c1e",
+                        "source": "annual_leave.md",
+                        "text": "# Annual Leave\n\nDepartment: HR\n\n## Policy\n\nFull-time employees receive 18 days of paid annual leave per calendar year.\n\n## Procedure\n\nSubmit leave requests through the HR portal for manager approval.",
+                        "rrf_score": 0.03278688524590164,
+                        "bm25_rank": 1,
+                        "vector_rank": 1,
+                        "rank": 1,
+                        "original_rrf_rank": 1,
+                        "reranker_score": 9.610979080200195
+                    },
+                    {
+                        "chunk_id": "e11369ae85ffaf72aa3ef6590949eaee23612ea515308809aad4960f41795bdc",
+                        "source": "sick_leave.md",
+                        "text": "# Sick Leave\n\nDepartment: HR\n\n## Policy\n\nEmployees receive 10 days of paid sick leave per calendar year.\n\n## Procedure\n\nNotify your manager and submit the leave request through the HR portal.",
+                        "rrf_score": 0.03225806451612903,
+                        "bm25_rank": 2,
+                        "vector_rank": 2,
+                        "rank": 2,
+                        "original_rrf_rank": 2,
+                        "reranker_score": 7.108941555023193
+                    },
+                    {
+                        "chunk_id": "08fe7d8e813026f4809e8b78a6fdd5ef0571b419c9e488bb60019c2a4abaf862",
+                        "source": "remote_work.md",
+                        "text": "# Remote Work\n\nDepartment: HR\n\n## Policy\n\nEmployees may work remotely up to 2 days per week.\n\n## Procedure\n\nObtain manager approval before scheduling remote working days.",
+                        "rrf_score": 0.031746031746031744,
+                        "bm25_rank": 3,
+                        "vector_rank": 3,
+                        "rank": 3,
+                        "original_rrf_rank": 3,
+                        "reranker_score": -5.4407124519348145
+                    },
+                    {
+                        "chunk_id": "d16e075f85b02cc813101ea68c6848e7582de2b3ac108d1cc9e4f136572e48d6",
+                        "source": "employee_onboarding.md",
+                        "text": "# Employee Onboarding\n\nDepartment: HR\n\n## Policy\n\nNew employees must complete mandatory onboarding training within 14 days.\n\n## Procedure\n\nComplete the assigned training modules in the learning portal.",
+                        "rrf_score": 0.030536130536130537,
+                        "bm25_rank": 6,
+                        "vector_rank": 5,
+                        "rank": 4,
+                        "original_rrf_rank": 5,
+                        "reranker_score": -8.287726402282715
+                    },
+                    {
+                        "chunk_id": "ab2032a3b1b6fb7e3f44cb503bd6628d9050a03ccff762ffae90d4221d0e5e9c",
+                        "source": "expense_reimbursement.md",
+                        "text": "# Expense Reimbursement\n\nDepartment: HR\n\n## Policy\n\nExpense claims must be submitted within 30 days of the expense date.\n\n## Procedure\n\nUpload valid receipts and obtain manager approval.",
+                        "rrf_score": 0.030776515151515152,
+                        "bm25_rank": 4,
+                        "vector_rank": 6,
+                        "rank": 5,
+                        "original_rrf_rank": 4,
+                        "reranker_score": -8.354574203491211
+                    },
+                    {
+                        "chunk_id": "679f48087e945168aa147c812b74d576ea07cb1b1c6945c1649a41405cd63a88",
+                        "source": "working_hours.md",
+                        "text": "# Working Hours\n\nDepartment: HR\n\n## Policy\n\nStandard working hours are 9 AM to 6 PM, Monday through Friday.\n\n## Procedure\n\nEmployees must record their attendance using the attendance portal.",
+                        "rrf_score": 0.015625,
+                        "bm25_rank": null,
+                        "vector_rank": 4,
+                        "rank": 6,
+                        "original_rrf_rank": 7,
+                        "reranker_score": -10.83812141418457
+                    },
+                    {
+                        "chunk_id": "4248f8001962cd326a99d938889f570eb1154b1bf75cba6743718500df504826",
+                        "source": "device_security.md",
+                        "text": "# Device Security\n\nDepartment: IT\n\n## Policy\n\nCompany laptops must automatically lock after 5 minutes of inactivity.\n\n## Procedure\n\nEnable automatic screen locking and lock devices manually when unattended.",
+                        "rrf_score": 0.029211087420042643,
+                        "bm25_rank": 7,
+                        "vector_rank": 10,
+                        "rank": 7,
+                        "original_rrf_rank": 6,
+                        "reranker_score": -11.303900718688965
+                    },
+                    {
+                        "chunk_id": "426fb6727cf599a6f3fc22c5ef3f2e539c5072c6084ba44cf350802c296c2cf0",
+                        "source": "multi_factor_authentication.md",
+                        "text": "# Multi Factor Authentication\n\nDepartment: IT\n\n## Policy\n\nMulti-factor authentication is mandatory for all employee accounts.\n\n## Procedure\n\nRegister an approved authentication application through the IT portal.",
+                        "rrf_score": 0.014705882352941176,
+                        "bm25_rank": null,
+                        "vector_rank": 8,
+                        "rank": 8,
+                        "original_rrf_rank": 10,
+                        "reranker_score": -11.306739807128906
+                    },
+                    {
+                        "chunk_id": "4bbe06746e19a6b7ff931ff7eee9953d75892faa4768d6bd7deafb31cd779a3f",
+                        "source": "incident_reporting.md",
+                        "text": "# Incident Reporting\n\nDepartment: IT\n\n## Policy\n\nSecurity incidents must be reported within 1 hour of discovery.\n\n## Procedure\n\nContact the IT security helpdesk and provide incident details.",
+                        "rrf_score": 0.015384615384615385,
+                        "bm25_rank": 5,
+                        "vector_rank": null,
+                        "rank": 9,
+                        "original_rrf_rank": 8,
+                        "reranker_score": -11.329427719116211
+                    },
+                    {
+                        "chunk_id": "1f8e4ef483f45cec3b891bec7b0677441767ebca797ab33cb173c1877952e782",
+                        "source": "data_backup.md",
+                        "text": "# Data Backup\n\nDepartment: IT\n\n## Policy\n\nCritical company data must be backed up daily.\n\n## Procedure\n\nUse the approved company backup system and verify backup completion.",
+                        "rrf_score": 0.014925373134328358,
+                        "bm25_rank": null,
+                        "vector_rank": 7,
+                        "rank": 10,
+                        "original_rrf_rank": 9,
+                        "reranker_score": -11.356725692749023
+                    }
+                ]
+            },
+            "metrics": {
+                "bm25": {
+                    "hit_at_1": true,
+                    "hit_at_3": true,
+                    "reciprocal_rank_at_3": 1.0,
+                    "candidate_hit_at_10": true
+                },
+                "vector": {
+                    "hit_at_1": true,
+                    "hit_at_3": true,
+                    "reciprocal_rank_at_3": 1.0,
+                    "candidate_hit_at_10": true
+                },
+                "hybrid_rrf": {
+                    "hit_at_1": true,
+                    "hit_at_3": true,
+                    "reciprocal_rank_at_3": 1.0,
+                    "candidate_hit_at_10": true
+                },
+                "hybrid_reranked": {
+                    "hit_at_1": true,
+                    "hit_at_3": true,
+                    "reciprocal_rank_at_3": 1.0,
+                    "candidate_hit_at_10": true
+                }
+            },
+            "retrieval_seconds": 0.0153,
+            "reranking_seconds": 0.124
+        },
+        {
+            "query": "How many days per week may employees work remotely?",
+            "expected_source": "remote_work.md",
+            "results": {
+                "bm25": [
+                    {
+                        "chunk_id": "08fe7d8e813026f4809e8b78a6fdd5ef0571b419c9e488bb60019c2a4abaf862",
+                        "source": "remote_work.md",
+                        "text": "# Remote Work\n\nDepartment: HR\n\n## Policy\n\nEmployees may work remotely up to 2 days per week.\n\n## Procedure\n\nObtain manager approval before scheduling remote working days.",
+                        "bm25_score": 10.127634915044332,
+                        "rank": 1
+                    },
+                    {
+                        "chunk_id": "cc66dae11e25117a49cf3fe8f96024e21bf9ff60a2b31a9eb12a58ef5ffb7346",
+                        "source": "software_installation.md",
+                        "text": "# Software Installation\n\nDepartment: IT\n\n## Policy\n\nEmployees may install only IT-approved software on company devices.\n\n## Procedure\n\nSubmit software installation requests through the IT service portal.",
+                        "bm25_score": 1.4520566156015482,
+                        "rank": 2
+                    },
+                    {
+                        "chunk_id": "1d14526aee342bc99a178f18c0cfad92106f78d3d78237dd367a3e5d79b74c1e",
+                        "source": "annual_leave.md",
+                        "text": "# Annual Leave\n\nDepartment: HR\n\n## Policy\n\nFull-time employees receive 18 days of paid annual leave per calendar year.\n\n## Procedure\n\nSubmit leave requests through the HR portal for manager approval.",
+                        "bm25_score": 1.2364251459871465,
+                        "rank": 3
+                    },
+                    {
+                        "chunk_id": "e11369ae85ffaf72aa3ef6590949eaee23612ea515308809aad4960f41795bdc",
+                        "source": "sick_leave.md",
+                        "text": "# Sick Leave\n\nDepartment: HR\n\n## Policy\n\nEmployees receive 10 days of paid sick leave per calendar year.\n\n## Procedure\n\nNotify your manager and submit the leave request through the HR portal.",
+                        "bm25_score": 1.2364251459871465,
+                        "rank": 4
+                    },
+                    {
+                        "chunk_id": "ab2032a3b1b6fb7e3f44cb503bd6628d9050a03ccff762ffae90d4221d0e5e9c",
+                        "source": "expense_reimbursement.md",
+                        "text": "# Expense Reimbursement\n\nDepartment: HR\n\n## Policy\n\nExpense claims must be submitted within 30 days of the expense date.\n\n## Procedure\n\nUpload valid receipts and obtain manager approval.",
+                        "bm25_score": 0.31382298921676255,
+                        "rank": 5
+                    },
+                    {
+                        "chunk_id": "d16e075f85b02cc813101ea68c6848e7582de2b3ac108d1cc9e4f136572e48d6",
+                        "source": "employee_onboarding.md",
+                        "text": "# Employee Onboarding\n\nDepartment: HR\n\n## Policy\n\nNew employees must complete mandatory onboarding training within 14 days.\n\n## Procedure\n\nComplete the assigned training modules in the learning portal.",
+                        "bm25_score": 0.31382298921676255,
+                        "rank": 6
+                    }
+                ],
+                "vector": [
+                    {
+                        "chunk_id": "08fe7d8e813026f4809e8b78a6fdd5ef0571b419c9e488bb60019c2a4abaf862",
+                        "source": "remote_work.md",
+                        "text": "# Remote Work\n\nDepartment: HR\n\n## Policy\n\nEmployees may work remotely up to 2 days per week.\n\n## Procedure\n\nObtain manager approval before scheduling remote working days.",
+                        "vector_score": 0.9105477333068848,
+                        "rank": 1
+                    },
+                    {
+                        "chunk_id": "679f48087e945168aa147c812b74d576ea07cb1b1c6945c1649a41405cd63a88",
+                        "source": "working_hours.md",
+                        "text": "# Working Hours\n\nDepartment: HR\n\n## Policy\n\nStandard working hours are 9 AM to 6 PM, Monday through Friday.\n\n## Procedure\n\nEmployees must record their attendance using the attendance portal.",
+                        "vector_score": 0.7964769005775452,
+                        "rank": 2
+                    },
+                    {
+                        "chunk_id": "1d14526aee342bc99a178f18c0cfad92106f78d3d78237dd367a3e5d79b74c1e",
+                        "source": "annual_leave.md",
+                        "text": "# Annual Leave\n\nDepartment: HR\n\n## Policy\n\nFull-time employees receive 18 days of paid annual leave per calendar year.\n\n## Procedure\n\nSubmit leave requests through the HR portal for manager approval.",
+                        "vector_score": 0.7801065444946289,
+                        "rank": 3
+                    },
+                    {
+                        "chunk_id": "e11369ae85ffaf72aa3ef6590949eaee23612ea515308809aad4960f41795bdc",
+                        "source": "sick_leave.md",
+                        "text": "# Sick Leave\n\nDepartment: HR\n\n## Policy\n\nEmployees receive 10 days of paid sick leave per calendar year.\n\n## Procedure\n\nNotify your manager and submit the leave request through the HR portal.",
+                        "vector_score": 0.7681794166564941,
+                        "rank": 4
+                    },
+                    {
+                        "chunk_id": "d16e075f85b02cc813101ea68c6848e7582de2b3ac108d1cc9e4f136572e48d6",
+                        "source": "employee_onboarding.md",
+                        "text": "# Employee Onboarding\n\nDepartment: HR\n\n## Policy\n\nNew employees must complete mandatory onboarding training within 14 days.\n\n## Procedure\n\nComplete the assigned training modules in the learning portal.",
+                        "vector_score": 0.7497254014015198,
+                        "rank": 5
+                    },
+                    {
+                        "chunk_id": "426fb6727cf599a6f3fc22c5ef3f2e539c5072c6084ba44cf350802c296c2cf0",
+                        "source": "multi_factor_authentication.md",
+                        "text": "# Multi Factor Authentication\n\nDepartment: IT\n\n## Policy\n\nMulti-factor authentication is mandatory for all employee accounts.\n\n## Procedure\n\nRegister an approved authentication application through the IT portal.",
+                        "vector_score": 0.7327630519866943,
+                        "rank": 6
+                    },
+                    {
+                        "chunk_id": "cc66dae11e25117a49cf3fe8f96024e21bf9ff60a2b31a9eb12a58ef5ffb7346",
+                        "source": "software_installation.md",
+                        "text": "# Software Installation\n\nDepartment: IT\n\n## Policy\n\nEmployees may install only IT-approved software on company devices.\n\n## Procedure\n\nSubmit software installation requests through the IT service portal.",
+                        "vector_score": 0.7287685871124268,
+                        "rank": 7
+                    },
+                    {
+                        "chunk_id": "2d151139dd9d206a378660c09ea1f547c602fac390961d9bbeaae5371bd9a774",
+                        "source": "password_security.md",
+                        "text": "# Password Security\n\nDepartment: IT\n\n## Policy\n\nEmployee passwords must contain at least 12 characters.\n\n## Procedure\n\nUse the approved password management system and never share passwords.",
+                        "vector_score": 0.7219125032424927,
+                        "rank": 8
+                    },
+                    {
+                        "chunk_id": "ab2032a3b1b6fb7e3f44cb503bd6628d9050a03ccff762ffae90d4221d0e5e9c",
+                        "source": "expense_reimbursement.md",
+                        "text": "# Expense Reimbursement\n\nDepartment: HR\n\n## Policy\n\nExpense claims must be submitted within 30 days of the expense date.\n\n## Procedure\n\nUpload valid receipts and obtain manager approval.",
+                        "vector_score": 0.720615804195404,
+                        "rank": 9
+                    },
+                    {
+                        "chunk_id": "1f8e4ef483f45cec3b891bec7b0677441767ebca797ab33cb173c1877952e782",
+                        "source": "data_backup.md",
+                        "text": "# Data Backup\n\nDepartment: IT\n\n## Policy\n\nCritical company data must be backed up daily.\n\n## Procedure\n\nUse the approved company backup system and verify backup completion.",
+                        "vector_score": 0.7196264863014221,
+                        "rank": 10
+                    }
+                ],
+                "hybrid_rrf": [
+                    {
+                        "chunk_id": "08fe7d8e813026f4809e8b78a6fdd5ef0571b419c9e488bb60019c2a4abaf862",
+                        "source": "remote_work.md",
+                        "text": "# Remote Work\n\nDepartment: HR\n\n## Policy\n\nEmployees may work remotely up to 2 days per week.\n\n## Procedure\n\nObtain manager approval before scheduling remote working days.",
+                        "rrf_score": 0.03278688524590164,
+                        "bm25_rank": 1,
+                        "vector_rank": 1,
+                        "rank": 1
+                    },
+                    {
+                        "chunk_id": "1d14526aee342bc99a178f18c0cfad92106f78d3d78237dd367a3e5d79b74c1e",
+                        "source": "annual_leave.md",
+                        "text": "# Annual Leave\n\nDepartment: HR\n\n## Policy\n\nFull-time employees receive 18 days of paid annual leave per calendar year.\n\n## Procedure\n\nSubmit leave requests through the HR portal for manager approval.",
+                        "rrf_score": 0.031746031746031744,
+                        "bm25_rank": 3,
+                        "vector_rank": 3,
+                        "rank": 2
+                    },
+                    {
+                        "chunk_id": "e11369ae85ffaf72aa3ef6590949eaee23612ea515308809aad4960f41795bdc",
+                        "source": "sick_leave.md",
+                        "text": "# Sick Leave\n\nDepartment: HR\n\n## Policy\n\nEmployees receive 10 days of paid sick leave per calendar year.\n\n## Procedure\n\nNotify your manager and submit the leave request through the HR portal.",
+                        "rrf_score": 0.03125,
+                        "bm25_rank": 4,
+                        "vector_rank": 4,
+                        "rank": 3
+                    },
+                    {
+                        "chunk_id": "cc66dae11e25117a49cf3fe8f96024e21bf9ff60a2b31a9eb12a58ef5ffb7346",
+                        "source": "software_installation.md",
+                        "text": "# Software Installation\n\nDepartment: IT\n\n## Policy\n\nEmployees may install only IT-approved software on company devices.\n\n## Procedure\n\nSubmit software installation requests through the IT service portal.",
+                        "rrf_score": 0.031054405392392875,
+                        "bm25_rank": 2,
+                        "vector_rank": 7,
+                        "rank": 4
+                    },
+                    {
+                        "chunk_id": "d16e075f85b02cc813101ea68c6848e7582de2b3ac108d1cc9e4f136572e48d6",
+                        "source": "employee_onboarding.md",
+                        "text": "# Employee Onboarding\n\nDepartment: HR\n\n## Policy\n\nNew employees must complete mandatory onboarding training within 14 days.\n\n## Procedure\n\nComplete the assigned training modules in the learning portal.",
+                        "rrf_score": 0.030536130536130537,
+                        "bm25_rank": 6,
+                        "vector_rank": 5,
+                        "rank": 5
+                    },
+                    {
+                        "chunk_id": "ab2032a3b1b6fb7e3f44cb503bd6628d9050a03ccff762ffae90d4221d0e5e9c",
+                        "source": "expense_reimbursement.md",
+                        "text": "# Expense Reimbursement\n\nDepartment: HR\n\n## Policy\n\nExpense claims must be submitted within 30 days of the expense date.\n\n## Procedure\n\nUpload valid receipts and obtain manager approval.",
+                        "rrf_score": 0.029877369007803793,
+                        "bm25_rank": 5,
+                        "vector_rank": 9,
+                        "rank": 6
+                    },
+                    {
+                        "chunk_id": "679f48087e945168aa147c812b74d576ea07cb1b1c6945c1649a41405cd63a88",
+                        "source": "working_hours.md",
+                        "text": "# Working Hours\n\nDepartment: HR\n\n## Policy\n\nStandard working hours are 9 AM to 6 PM, Monday through Friday.\n\n## Procedure\n\nEmployees must record their attendance using the attendance portal.",
+                        "rrf_score": 0.016129032258064516,
+                        "bm25_rank": null,
+                        "vector_rank": 2,
+                        "rank": 7
+                    },
+                    {
+                        "chunk_id": "426fb6727cf599a6f3fc22c5ef3f2e539c5072c6084ba44cf350802c296c2cf0",
+                        "source": "multi_factor_authentication.md",
+                        "text": "# Multi Factor Authentication\n\nDepartment: IT\n\n## Policy\n\nMulti-factor authentication is mandatory for all employee accounts.\n\n## Procedure\n\nRegister an approved authentication application through the IT portal.",
+                        "rrf_score": 0.015151515151515152,
+                        "bm25_rank": null,
+                        "vector_rank": 6,
+                        "rank": 8
+                    },
+                    {
+                        "chunk_id": "2d151139dd9d206a378660c09ea1f547c602fac390961d9bbeaae5371bd9a774",
+                        "source": "password_security.md",
+                        "text": "# Password Security\n\nDepartment: IT\n\n## Policy\n\nEmployee passwords must contain at least 12 characters.\n\n## Procedure\n\nUse the approved password management system and never share passwords.",
+                        "rrf_score": 0.014705882352941176,
+                        "bm25_rank": null,
+                        "vector_rank": 8,
+                        "rank": 9
+                    },
+                    {
+                        "chunk_id": "1f8e4ef483f45cec3b891bec7b0677441767ebca797ab33cb173c1877952e782",
+                        "source": "data_backup.md",
+                        "text": "# Data Backup\n\nDepartment: IT\n\n## Policy\n\nCritical company data must be backed up daily.\n\n## Procedure\n\nUse the approved company backup system and verify backup completion.",
+                        "rrf_score": 0.014285714285714285,
+                        "bm25_rank": null,
+                        "vector_rank": 10,
+                        "rank": 10
+                    }
+                ],
+                "hybrid_reranked": [
+                    {
+                        "chunk_id": "08fe7d8e813026f4809e8b78a6fdd5ef0571b419c9e488bb60019c2a4abaf862",
+                        "source": "remote_work.md",
+                        "text": "# Remote Work\n\nDepartment: HR\n\n## Policy\n\nEmployees may work remotely up to 2 days per week.\n\n## Procedure\n\nObtain manager approval before scheduling remote working days.",
+                        "rrf_score": 0.03278688524590164,
+                        "bm25_rank": 1,
+                        "vector_rank": 1,
+                        "rank": 1,
+                        "original_rrf_rank": 1,
+                        "reranker_score": 9.79832935333252
+                    },
+                    {
+                        "chunk_id": "1d14526aee342bc99a178f18c0cfad92106f78d3d78237dd367a3e5d79b74c1e",
+                        "source": "annual_leave.md",
+                        "text": "# Annual Leave\n\nDepartment: HR\n\n## Policy\n\nFull-time employees receive 18 days of paid annual leave per calendar year.\n\n## Procedure\n\nSubmit leave requests through the HR portal for manager approval.",
+                        "rrf_score": 0.031746031746031744,
+                        "bm25_rank": 3,
+                        "vector_rank": 3,
+                        "rank": 2,
+                        "original_rrf_rank": 2,
+                        "reranker_score": -4.406001567840576
+                    },
+                    {
+                        "chunk_id": "d16e075f85b02cc813101ea68c6848e7582de2b3ac108d1cc9e4f136572e48d6",
+                        "source": "employee_onboarding.md",
+                        "text": "# Employee Onboarding\n\nDepartment: HR\n\n## Policy\n\nNew employees must complete mandatory onboarding training within 14 days.\n\n## Procedure\n\nComplete the assigned training modules in the learning portal.",
+                        "rrf_score": 0.030536130536130537,
+                        "bm25_rank": 6,
+                        "vector_rank": 5,
+                        "rank": 3,
+                        "original_rrf_rank": 5,
+                        "reranker_score": -4.849717140197754
+                    },
+                    {
+                        "chunk_id": "e11369ae85ffaf72aa3ef6590949eaee23612ea515308809aad4960f41795bdc",
+                        "source": "sick_leave.md",
+                        "text": "# Sick Leave\n\nDepartment: HR\n\n## Policy\n\nEmployees receive 10 days of paid sick leave per calendar year.\n\n## Procedure\n\nNotify your manager and submit the leave request through the HR portal.",
+                        "rrf_score": 0.03125,
+                        "bm25_rank": 4,
+                        "vector_rank": 4,
+                        "rank": 4,
+                        "original_rrf_rank": 3,
+                        "reranker_score": -5.038492202758789
+                    },
+                    {
+                        "chunk_id": "679f48087e945168aa147c812b74d576ea07cb1b1c6945c1649a41405cd63a88",
+                        "source": "working_hours.md",
+                        "text": "# Working Hours\n\nDepartment: HR\n\n## Policy\n\nStandard working hours are 9 AM to 6 PM, Monday through Friday.\n\n## Procedure\n\nEmployees must record their attendance using the attendance portal.",
+                        "rrf_score": 0.016129032258064516,
+                        "bm25_rank": null,
+                        "vector_rank": 2,
+                        "rank": 5,
+                        "original_rrf_rank": 7,
+                        "reranker_score": -7.938984394073486
+                    },
+                    {
+                        "chunk_id": "ab2032a3b1b6fb7e3f44cb503bd6628d9050a03ccff762ffae90d4221d0e5e9c",
+                        "source": "expense_reimbursement.md",
+                        "text": "# Expense Reimbursement\n\nDepartment: HR\n\n## Policy\n\nExpense claims must be submitted within 30 days of the expense date.\n\n## Procedure\n\nUpload valid receipts and obtain manager approval.",
+                        "rrf_score": 0.029877369007803793,
+                        "bm25_rank": 5,
+                        "vector_rank": 9,
+                        "rank": 6,
+                        "original_rrf_rank": 6,
+                        "reranker_score": -9.810688972473145
+                    },
+                    {
+                        "chunk_id": "cc66dae11e25117a49cf3fe8f96024e21bf9ff60a2b31a9eb12a58ef5ffb7346",
+                        "source": "software_installation.md",
+                        "text": "# Software Installation\n\nDepartment: IT\n\n## Policy\n\nEmployees may install only IT-approved software on company devices.\n\n## Procedure\n\nSubmit software installation requests through the IT service portal.",
+                        "rrf_score": 0.031054405392392875,
+                        "bm25_rank": 2,
+                        "vector_rank": 7,
+                        "rank": 7,
+                        "original_rrf_rank": 4,
+                        "reranker_score": -11.061468124389648
+                    },
+                    {
+                        "chunk_id": "2d151139dd9d206a378660c09ea1f547c602fac390961d9bbeaae5371bd9a774",
+                        "source": "password_security.md",
+                        "text": "# Password Security\n\nDepartment: IT\n\n## Policy\n\nEmployee passwords must contain at least 12 characters.\n\n## Procedure\n\nUse the approved password management system and never share passwords.",
+                        "rrf_score": 0.014705882352941176,
+                        "bm25_rank": null,
+                        "vector_rank": 8,
+                        "rank": 8,
+                        "original_rrf_rank": 9,
+                        "reranker_score": -11.235658645629883
+                    },
+                    {
+                        "chunk_id": "1f8e4ef483f45cec3b891bec7b0677441767ebca797ab33cb173c1877952e782",
+                        "source": "data_backup.md",
+                        "text": "# Data Backup\n\nDepartment: IT\n\n## Policy\n\nCritical company data must be backed up daily.\n\n## Procedure\n\nUse the approved company backup system and verify backup completion.",
+                        "rrf_score": 0.014285714285714285,
+                        "bm25_rank": null,
+                        "vector_rank": 10,
+                        "rank": 9,
+                        "original_rrf_rank": 10,
+                        "reranker_score": -11.30251407623291
+                    },
+                    {
+                        "chunk_id": "426fb6727cf599a6f3fc22c5ef3f2e539c5072c6084ba44cf350802c296c2cf0",
+                        "source": "multi_factor_authentication.md",
+                        "text": "# Multi Factor Authentication\n\nDepartment: IT\n\n## Policy\n\nMulti-factor authentication is mandatory for all employee accounts.\n\n## Procedure\n\nRegister an approved authentication application through the IT portal.",
+                        "rrf_score": 0.015151515151515152,
+                        "bm25_rank": null,
+                        "vector_rank": 6,
+                        "rank": 10,
+                        "original_rrf_rank": 8,
+                        "reranker_score": -11.320229530334473
+                    }
+                ]
+            },
+            "metrics": {
+                "bm25": {
+                    "hit_at_1": true,
+                    "hit_at_3": true,
+                    "reciprocal_rank_at_3": 1.0,
+                    "candidate_hit_at_10": true
+                },
+                "vector": {
+                    "hit_at_1": true,
+                    "hit_at_3": true,
+                    "reciprocal_rank_at_3": 1.0,
+                    "candidate_hit_at_10": true
+                },
+                "hybrid_rrf": {
+                    "hit_at_1": true,
+                    "hit_at_3": true,
+                    "reciprocal_rank_at_3": 1.0,
+                    "candidate_hit_at_10": true
+                },
+                "hybrid_reranked": {
+                    "hit_at_1": true,
+                    "hit_at_3": true,
+                    "reciprocal_rank_at_3": 1.0,
+                    "candidate_hit_at_10": true
+                }
+            },
+            "retrieval_seconds": 0.0051,
+            "reranking_seconds": 0.0853
+        },
+        {
+            "query": "What is the deadline for submitting expense claims?",
+            "expected_source": "expense_reimbursement.md",
+            "results": {
+                "bm25": [
+                    {
+                        "chunk_id": "ab2032a3b1b6fb7e3f44cb503bd6628d9050a03ccff762ffae90d4221d0e5e9c",
+                        "source": "expense_reimbursement.md",
+                        "text": "# Expense Reimbursement\n\nDepartment: HR\n\n## Policy\n\nExpense claims must be submitted within 30 days of the expense date.\n\n## Procedure\n\nUpload valid receipts and obtain manager approval.",
+                        "bm25_score": 5.891867814830469,
+                        "rank": 1
+                    },
+                    {
+                        "chunk_id": "426fb6727cf599a6f3fc22c5ef3f2e539c5072c6084ba44cf350802c296c2cf0",
+                        "source": "multi_factor_authentication.md",
+                        "text": "# Multi Factor Authentication\n\nDepartment: IT\n\n## Policy\n\nMulti-factor authentication is mandatory for all employee accounts.\n\n## Procedure\n\nRegister an approved authentication application through the IT portal.",
+                        "bm25_score": 3.926932962042039,
+                        "rank": 2
+                    },
+                    {
+                        "chunk_id": "1d14526aee342bc99a178f18c0cfad92106f78d3d78237dd367a3e5d79b74c1e",
+                        "source": "annual_leave.md",
+                        "text": "# Annual Leave\n\nDepartment: HR\n\n## Policy\n\nFull-time employees receive 18 days of paid annual leave per calendar year.\n\n## Procedure\n\nSubmit leave requests through the HR portal for manager approval.",
+                        "bm25_score": 1.7423274848134862,
+                        "rank": 3
+                    },
+                    {
+                        "chunk_id": "d16e075f85b02cc813101ea68c6848e7582de2b3ac108d1cc9e4f136572e48d6",
+                        "source": "employee_onboarding.md",
+                        "text": "# Employee Onboarding\n\nDepartment: HR\n\n## Policy\n\nNew employees must complete mandatory onboarding training within 14 days.\n\n## Procedure\n\nComplete the assigned training modules in the learning portal.",
+                        "bm25_score": 0.5893018066421198,
+                        "rank": 4
+                    },
+                    {
+                        "chunk_id": "e11369ae85ffaf72aa3ef6590949eaee23612ea515308809aad4960f41795bdc",
+                        "source": "sick_leave.md",
+                        "text": "# Sick Leave\n\nDepartment: HR\n\n## Policy\n\nEmployees receive 10 days of paid sick leave per calendar year.\n\n## Procedure\n\nNotify your manager and submit the leave request through the HR portal.",
+                        "bm25_score": 0.5609649432773163,
+                        "rank": 5
+                    },
+                    {
+                        "chunk_id": "1f8e4ef483f45cec3b891bec7b0677441767ebca797ab33cb173c1877952e782",
+                        "source": "data_backup.md",
+                        "text": "# Data Backup\n\nDepartment: IT\n\n## Policy\n\nCritical company data must be backed up daily.\n\n## Procedure\n\nUse the approved company backup system and verify backup completion.",
+                        "bm25_score": 0.42138035538490043,
+                        "rank": 6
+                    },
+                    {
+                        "chunk_id": "2d151139dd9d206a378660c09ea1f547c602fac390961d9bbeaae5371bd9a774",
+                        "source": "password_security.md",
+                        "text": "# Password Security\n\nDepartment: IT\n\n## Policy\n\nEmployee passwords must contain at least 12 characters.\n\n## Procedure\n\nUse the approved password management system and never share passwords.",
+                        "bm25_score": 0.42138035538490043,
+                        "rank": 7
+                    },
+                    {
+                        "chunk_id": "4bbe06746e19a6b7ff931ff7eee9953d75892faa4768d6bd7deafb31cd779a3f",
+                        "source": "incident_reporting.md",
+                        "text": "# Incident Reporting\n\nDepartment: IT\n\n## Policy\n\nSecurity incidents must be reported within 1 hour of discovery.\n\n## Procedure\n\nContact the IT security helpdesk and provide incident details.",
+                        "bm25_score": 0.4139051454010684,
+                        "rank": 8
+                    },
+                    {
+                        "chunk_id": "cc66dae11e25117a49cf3fe8f96024e21bf9ff60a2b31a9eb12a58ef5ffb7346",
+                        "source": "software_installation.md",
+                        "text": "# Software Installation\n\nDepartment: IT\n\n## Policy\n\nEmployees may install only IT-approved software on company devices.\n\n## Procedure\n\nSubmit software installation requests through the IT service portal.",
+                        "bm25_score": 0.4139051454010684,
+                        "rank": 9
+                    },
+                    {
+                        "chunk_id": "679f48087e945168aa147c812b74d576ea07cb1b1c6945c1649a41405cd63a88",
+                        "source": "working_hours.md",
+                        "text": "# Working Hours\n\nDepartment: HR\n\n## Policy\n\nStandard working hours are 9 AM to 6 PM, Monday through Friday.\n\n## Procedure\n\nEmployees must record their attendance using the attendance portal.",
+                        "bm25_score": 0.39972311630737706,
+                        "rank": 10
+                    }
+                ],
+                "vector": [
+                    {
+                        "chunk_id": "ab2032a3b1b6fb7e3f44cb503bd6628d9050a03ccff762ffae90d4221d0e5e9c",
+                        "source": "expense_reimbursement.md",
+                        "text": "# Expense Reimbursement\n\nDepartment: HR\n\n## Policy\n\nExpense claims must be submitted within 30 days of the expense date.\n\n## Procedure\n\nUpload valid receipts and obtain manager approval.",
+                        "vector_score": 0.8604267835617065,
+                        "rank": 1
+                    },
+                    {
+                        "chunk_id": "e11369ae85ffaf72aa3ef6590949eaee23612ea515308809aad4960f41795bdc",
+                        "source": "sick_leave.md",
+                        "text": "# Sick Leave\n\nDepartment: HR\n\n## Policy\n\nEmployees receive 10 days of paid sick leave per calendar year.\n\n## Procedure\n\nNotify your manager and submit the leave request through the HR portal.",
+                        "vector_score": 0.736976683139801,
+                        "rank": 2
+                    },
+                    {
+                        "chunk_id": "1d14526aee342bc99a178f18c0cfad92106f78d3d78237dd367a3e5d79b74c1e",
+                        "source": "annual_leave.md",
+                        "text": "# Annual Leave\n\nDepartment: HR\n\n## Policy\n\nFull-time employees receive 18 days of paid annual leave per calendar year.\n\n## Procedure\n\nSubmit leave requests through the HR portal for manager approval.",
+                        "vector_score": 0.7323458194732666,
+                        "rank": 3
+                    },
+                    {
+                        "chunk_id": "08fe7d8e813026f4809e8b78a6fdd5ef0571b419c9e488bb60019c2a4abaf862",
+                        "source": "remote_work.md",
+                        "text": "# Remote Work\n\nDepartment: HR\n\n## Policy\n\nEmployees may work remotely up to 2 days per week.\n\n## Procedure\n\nObtain manager approval before scheduling remote working days.",
+                        "vector_score": 0.7232342958450317,
+                        "rank": 4
+                    },
+                    {
+                        "chunk_id": "679f48087e945168aa147c812b74d576ea07cb1b1c6945c1649a41405cd63a88",
+                        "source": "working_hours.md",
+                        "text": "# Working Hours\n\nDepartment: HR\n\n## Policy\n\nStandard working hours are 9 AM to 6 PM, Monday through Friday.\n\n## Procedure\n\nEmployees must record their attendance using the attendance portal.",
+                        "vector_score": 0.7223538160324097,
+                        "rank": 5
+                    },
+                    {
+                        "chunk_id": "4bbe06746e19a6b7ff931ff7eee9953d75892faa4768d6bd7deafb31cd779a3f",
+                        "source": "incident_reporting.md",
+                        "text": "# Incident Reporting\n\nDepartment: IT\n\n## Policy\n\nSecurity incidents must be reported within 1 hour of discovery.\n\n## Procedure\n\nContact the IT security helpdesk and provide incident details.",
+                        "vector_score": 0.7213189601898193,
+                        "rank": 6
+                    },
+                    {
+                        "chunk_id": "d16e075f85b02cc813101ea68c6848e7582de2b3ac108d1cc9e4f136572e48d6",
+                        "source": "employee_onboarding.md",
+                        "text": "# Employee Onboarding\n\nDepartment: HR\n\n## Policy\n\nNew employees must complete mandatory onboarding training within 14 days.\n\n## Procedure\n\nComplete the assigned training modules in the learning portal.",
+                        "vector_score": 0.72028648853302,
+                        "rank": 7
+                    },
+                    {
+                        "chunk_id": "426fb6727cf599a6f3fc22c5ef3f2e539c5072c6084ba44cf350802c296c2cf0",
+                        "source": "multi_factor_authentication.md",
+                        "text": "# Multi Factor Authentication\n\nDepartment: IT\n\n## Policy\n\nMulti-factor authentication is mandatory for all employee accounts.\n\n## Procedure\n\nRegister an approved authentication application through the IT portal.",
+                        "vector_score": 0.697402834892273,
+                        "rank": 8
+                    },
+                    {
+                        "chunk_id": "1f8e4ef483f45cec3b891bec7b0677441767ebca797ab33cb173c1877952e782",
+                        "source": "data_backup.md",
+                        "text": "# Data Backup\n\nDepartment: IT\n\n## Policy\n\nCritical company data must be backed up daily.\n\n## Procedure\n\nUse the approved company backup system and verify backup completion.",
+                        "vector_score": 0.6970956921577454,
+                        "rank": 9
+                    },
+                    {
+                        "chunk_id": "cc66dae11e25117a49cf3fe8f96024e21bf9ff60a2b31a9eb12a58ef5ffb7346",
+                        "source": "software_installation.md",
+                        "text": "# Software Installation\n\nDepartment: IT\n\n## Policy\n\nEmployees may install only IT-approved software on company devices.\n\n## Procedure\n\nSubmit software installation requests through the IT service portal.",
+                        "vector_score": 0.6934388875961304,
+                        "rank": 10
+                    }
+                ],
+                "hybrid_rrf": [
+                    {
+                        "chunk_id": "ab2032a3b1b6fb7e3f44cb503bd6628d9050a03ccff762ffae90d4221d0e5e9c",
+                        "source": "expense_reimbursement.md",
+                        "text": "# Expense Reimbursement\n\nDepartment: HR\n\n## Policy\n\nExpense claims must be submitted within 30 days of the expense date.\n\n## Procedure\n\nUpload valid receipts and obtain manager approval.",
+                        "rrf_score": 0.03278688524590164,
+                        "bm25_rank": 1,
+                        "vector_rank": 1,
+                        "rank": 1
+                    },
+                    {
+                        "chunk_id": "1d14526aee342bc99a178f18c0cfad92106f78d3d78237dd367a3e5d79b74c1e",
+                        "source": "annual_leave.md",
+                        "text": "# Annual Leave\n\nDepartment: HR\n\n## Policy\n\nFull-time employees receive 18 days of paid annual leave per calendar year.\n\n## Procedure\n\nSubmit leave requests through the HR portal for manager approval.",
+                        "rrf_score": 0.031746031746031744,
+                        "bm25_rank": 3,
+                        "vector_rank": 3,
+                        "rank": 2
+                    },
+                    {
+                        "chunk_id": "e11369ae85ffaf72aa3ef6590949eaee23612ea515308809aad4960f41795bdc",
+                        "source": "sick_leave.md",
+                        "text": "# Sick Leave\n\nDepartment: HR\n\n## Policy\n\nEmployees receive 10 days of paid sick leave per calendar year.\n\n## Procedure\n\nNotify your manager and submit the leave request through the HR portal.",
+                        "rrf_score": 0.0315136476426799,
+                        "bm25_rank": 5,
+                        "vector_rank": 2,
+                        "rank": 3
+                    },
+                    {
+                        "chunk_id": "426fb6727cf599a6f3fc22c5ef3f2e539c5072c6084ba44cf350802c296c2cf0",
+                        "source": "multi_factor_authentication.md",
+                        "text": "# Multi Factor Authentication\n\nDepartment: IT\n\n## Policy\n\nMulti-factor authentication is mandatory for all employee accounts.\n\n## Procedure\n\nRegister an approved authentication application through the IT portal.",
+                        "rrf_score": 0.030834914611005692,
+                        "bm25_rank": 2,
+                        "vector_rank": 8,
+                        "rank": 4
+                    },
+                    {
+                        "chunk_id": "d16e075f85b02cc813101ea68c6848e7582de2b3ac108d1cc9e4f136572e48d6",
+                        "source": "employee_onboarding.md",
+                        "text": "# Employee Onboarding\n\nDepartment: HR\n\n## Policy\n\nNew employees must complete mandatory onboarding training within 14 days.\n\n## Procedure\n\nComplete the assigned training modules in the learning portal.",
+                        "rrf_score": 0.03055037313432836,
+                        "bm25_rank": 4,
+                        "vector_rank": 7,
+                        "rank": 5
+                    },
+                    {
+                        "chunk_id": "4bbe06746e19a6b7ff931ff7eee9953d75892faa4768d6bd7deafb31cd779a3f",
+                        "source": "incident_reporting.md",
+                        "text": "# Incident Reporting\n\nDepartment: IT\n\n## Policy\n\nSecurity incidents must be reported within 1 hour of discovery.\n\n## Procedure\n\nContact the IT security helpdesk and provide incident details.",
+                        "rrf_score": 0.029857397504456328,
+                        "bm25_rank": 8,
+                        "vector_rank": 6,
+                        "rank": 6
+                    },
+                    {
+                        "chunk_id": "679f48087e945168aa147c812b74d576ea07cb1b1c6945c1649a41405cd63a88",
+                        "source": "working_hours.md",
+                        "text": "# Working Hours\n\nDepartment: HR\n\n## Policy\n\nStandard working hours are 9 AM to 6 PM, Monday through Friday.\n\n## Procedure\n\nEmployees must record their attendance using the attendance portal.",
+                        "rrf_score": 0.02967032967032967,
+                        "bm25_rank": 10,
+                        "vector_rank": 5,
+                        "rank": 7
+                    },
+                    {
+                        "chunk_id": "1f8e4ef483f45cec3b891bec7b0677441767ebca797ab33cb173c1877952e782",
+                        "source": "data_backup.md",
+                        "text": "# Data Backup\n\nDepartment: IT\n\n## Policy\n\nCritical company data must be backed up daily.\n\n## Procedure\n\nUse the approved company backup system and verify backup completion.",
+                        "rrf_score": 0.02964426877470356,
+                        "bm25_rank": 6,
+                        "vector_rank": 9,
+                        "rank": 8
+                    },
+                    {
+                        "chunk_id": "cc66dae11e25117a49cf3fe8f96024e21bf9ff60a2b31a9eb12a58ef5ffb7346",
+                        "source": "software_installation.md",
+                        "text": "# Software Installation\n\nDepartment: IT\n\n## Policy\n\nEmployees may install only IT-approved software on company devices.\n\n## Procedure\n\nSubmit software installation requests through the IT service portal.",
+                        "rrf_score": 0.02877846790890269,
+                        "bm25_rank": 9,
+                        "vector_rank": 10,
+                        "rank": 9
+                    },
+                    {
+                        "chunk_id": "08fe7d8e813026f4809e8b78a6fdd5ef0571b419c9e488bb60019c2a4abaf862",
+                        "source": "remote_work.md",
+                        "text": "# Remote Work\n\nDepartment: HR\n\n## Policy\n\nEmployees may work remotely up to 2 days per week.\n\n## Procedure\n\nObtain manager approval before scheduling remote working days.",
+                        "rrf_score": 0.015625,
+                        "bm25_rank": null,
+                        "vector_rank": 4,
+                        "rank": 10
+                    }
+                ],
+                "hybrid_reranked": [
+                    {
+                        "chunk_id": "ab2032a3b1b6fb7e3f44cb503bd6628d9050a03ccff762ffae90d4221d0e5e9c",
+                        "source": "expense_reimbursement.md",
+                        "text": "# Expense Reimbursement\n\nDepartment: HR\n\n## Policy\n\nExpense claims must be submitted within 30 days of the expense date.\n\n## Procedure\n\nUpload valid receipts and obtain manager approval.",
+                        "rrf_score": 0.03278688524590164,
+                        "bm25_rank": 1,
+                        "vector_rank": 1,
+                        "rank": 1,
+                        "original_rrf_rank": 1,
+                        "reranker_score": 7.300544738769531
+                    },
+                    {
+                        "chunk_id": "4bbe06746e19a6b7ff931ff7eee9953d75892faa4768d6bd7deafb31cd779a3f",
+                        "source": "incident_reporting.md",
+                        "text": "# Incident Reporting\n\nDepartment: IT\n\n## Policy\n\nSecurity incidents must be reported within 1 hour of discovery.\n\n## Procedure\n\nContact the IT security helpdesk and provide incident details.",
+                        "rrf_score": 0.029857397504456328,
+                        "bm25_rank": 8,
+                        "vector_rank": 6,
+                        "rank": 2,
+                        "original_rrf_rank": 6,
+                        "reranker_score": -10.147407531738281
+                    },
+                    {
+                        "chunk_id": "1d14526aee342bc99a178f18c0cfad92106f78d3d78237dd367a3e5d79b74c1e",
+                        "source": "annual_leave.md",
+                        "text": "# Annual Leave\n\nDepartment: HR\n\n## Policy\n\nFull-time employees receive 18 days of paid annual leave per calendar year.\n\n## Procedure\n\nSubmit leave requests through the HR portal for manager approval.",
+                        "rrf_score": 0.031746031746031744,
+                        "bm25_rank": 3,
+                        "vector_rank": 3,
+                        "rank": 3,
+                        "original_rrf_rank": 2,
+                        "reranker_score": -10.182472229003906
+                    },
+                    {
+                        "chunk_id": "e11369ae85ffaf72aa3ef6590949eaee23612ea515308809aad4960f41795bdc",
+                        "source": "sick_leave.md",
+                        "text": "# Sick Leave\n\nDepartment: HR\n\n## Policy\n\nEmployees receive 10 days of paid sick leave per calendar year.\n\n## Procedure\n\nNotify your manager and submit the leave request through the HR portal.",
+                        "rrf_score": 0.0315136476426799,
+                        "bm25_rank": 5,
+                        "vector_rank": 2,
+                        "rank": 4,
+                        "original_rrf_rank": 3,
+                        "reranker_score": -10.675579071044922
+                    },
+                    {
+                        "chunk_id": "d16e075f85b02cc813101ea68c6848e7582de2b3ac108d1cc9e4f136572e48d6",
+                        "source": "employee_onboarding.md",
+                        "text": "# Employee Onboarding\n\nDepartment: HR\n\n## Policy\n\nNew employees must complete mandatory onboarding training within 14 days.\n\n## Procedure\n\nComplete the assigned training modules in the learning portal.",
+                        "rrf_score": 0.03055037313432836,
+                        "bm25_rank": 4,
+                        "vector_rank": 7,
+                        "rank": 5,
+                        "original_rrf_rank": 5,
+                        "reranker_score": -10.820463180541992
+                    },
+                    {
+                        "chunk_id": "679f48087e945168aa147c812b74d576ea07cb1b1c6945c1649a41405cd63a88",
+                        "source": "working_hours.md",
+                        "text": "# Working Hours\n\nDepartment: HR\n\n## Policy\n\nStandard working hours are 9 AM to 6 PM, Monday through Friday.\n\n## Procedure\n\nEmployees must record their attendance using the attendance portal.",
+                        "rrf_score": 0.02967032967032967,
+                        "bm25_rank": 10,
+                        "vector_rank": 5,
+                        "rank": 6,
+                        "original_rrf_rank": 7,
+                        "reranker_score": -11.15627670288086
+                    },
+                    {
+                        "chunk_id": "08fe7d8e813026f4809e8b78a6fdd5ef0571b419c9e488bb60019c2a4abaf862",
+                        "source": "remote_work.md",
+                        "text": "# Remote Work\n\nDepartment: HR\n\n## Policy\n\nEmployees may work remotely up to 2 days per week.\n\n## Procedure\n\nObtain manager approval before scheduling remote working days.",
+                        "rrf_score": 0.015625,
+                        "bm25_rank": null,
+                        "vector_rank": 4,
+                        "rank": 7,
+                        "original_rrf_rank": 10,
+                        "reranker_score": -11.201881408691406
+                    },
+                    {
+                        "chunk_id": "cc66dae11e25117a49cf3fe8f96024e21bf9ff60a2b31a9eb12a58ef5ffb7346",
+                        "source": "software_installation.md",
+                        "text": "# Software Installation\n\nDepartment: IT\n\n## Policy\n\nEmployees may install only IT-approved software on company devices.\n\n## Procedure\n\nSubmit software installation requests through the IT service portal.",
+                        "rrf_score": 0.02877846790890269,
+                        "bm25_rank": 9,
+                        "vector_rank": 10,
+                        "rank": 8,
+                        "original_rrf_rank": 9,
+                        "reranker_score": -11.267942428588867
+                    },
+                    {
+                        "chunk_id": "426fb6727cf599a6f3fc22c5ef3f2e539c5072c6084ba44cf350802c296c2cf0",
+                        "source": "multi_factor_authentication.md",
+                        "text": "# Multi Factor Authentication\n\nDepartment: IT\n\n## Policy\n\nMulti-factor authentication is mandatory for all employee accounts.\n\n## Procedure\n\nRegister an approved authentication application through the IT portal.",
+                        "rrf_score": 0.030834914611005692,
+                        "bm25_rank": 2,
+                        "vector_rank": 8,
+                        "rank": 9,
+                        "original_rrf_rank": 4,
+                        "reranker_score": -11.296544075012207
+                    },
+                    {
+                        "chunk_id": "1f8e4ef483f45cec3b891bec7b0677441767ebca797ab33cb173c1877952e782",
+                        "source": "data_backup.md",
+                        "text": "# Data Backup\n\nDepartment: IT\n\n## Policy\n\nCritical company data must be backed up daily.\n\n## Procedure\n\nUse the approved company backup system and verify backup completion.",
+                        "rrf_score": 0.02964426877470356,
+                        "bm25_rank": 6,
+                        "vector_rank": 9,
+                        "rank": 10,
+                        "original_rrf_rank": 8,
+                        "reranker_score": -11.339516639709473
+                    }
+                ]
+            },
+            "metrics": {
+                "bm25": {
+                    "hit_at_1": true,
+                    "hit_at_3": true,
+                    "reciprocal_rank_at_3": 1.0,
+                    "candidate_hit_at_10": true
+                },
+                "vector": {
+                    "hit_at_1": true,
+                    "hit_at_3": true,
+                    "reciprocal_rank_at_3": 1.0,
+                    "candidate_hit_at_10": true
+                },
+                "hybrid_rrf": {
+                    "hit_at_1": true,
+                    "hit_at_3": true,
+                    "reciprocal_rank_at_3": 1.0,
+                    "candidate_hit_at_10": true
+                },
+                "hybrid_reranked": {
+                    "hit_at_1": true,
+                    "hit_at_3": true,
+                    "reciprocal_rank_at_3": 1.0,
+                    "candidate_hit_at_10": true
+                }
+            },
+            "retrieval_seconds": 0.0061,
+            "reranking_seconds": 0.0831
+        },
+        {
+            "query": "What is the minimum employee password length?",
+            "expected_source": "password_security.md",
+            "results": {
+                "bm25": [
+                    {
+                        "chunk_id": "2d151139dd9d206a378660c09ea1f547c602fac390961d9bbeaae5371bd9a774",
+                        "source": "password_security.md",
+                        "text": "# Password Security\n\nDepartment: IT\n\n## Policy\n\nEmployee passwords must contain at least 12 characters.\n\n## Procedure\n\nUse the approved password management system and never share passwords.",
+                        "bm25_score": 4.421825178481517,
+                        "rank": 1
+                    },
+                    {
+                        "chunk_id": "426fb6727cf599a6f3fc22c5ef3f2e539c5072c6084ba44cf350802c296c2cf0",
+                        "source": "multi_factor_authentication.md",
+                        "text": "# Multi Factor Authentication\n\nDepartment: IT\n\n## Policy\n\nMulti-factor authentication is mandatory for all employee accounts.\n\n## Procedure\n\nRegister an approved authentication application through the IT portal.",
+                        "bm25_score": 3.4852143217171894,
+                        "rank": 2
+                    },
+                    {
+                        "chunk_id": "d16e075f85b02cc813101ea68c6848e7582de2b3ac108d1cc9e4f136572e48d6",
+                        "source": "employee_onboarding.md",
+                        "text": "# Employee Onboarding\n\nDepartment: HR\n\n## Policy\n\nNew employees must complete mandatory onboarding training within 14 days.\n\n## Procedure\n\nComplete the assigned training modules in the learning portal.",
+                        "bm25_score": 1.5996397819188186,
+                        "rank": 3
+                    },
+                    {
+                        "chunk_id": "e11369ae85ffaf72aa3ef6590949eaee23612ea515308809aad4960f41795bdc",
+                        "source": "sick_leave.md",
+                        "text": "# Sick Leave\n\nDepartment: HR\n\n## Policy\n\nEmployees receive 10 days of paid sick leave per calendar year.\n\n## Procedure\n\nNotify your manager and submit the leave request through the HR portal.",
+                        "bm25_score": 0.5609649432773163,
+                        "rank": 4
+                    },
+                    {
+                        "chunk_id": "1f8e4ef483f45cec3b891bec7b0677441767ebca797ab33cb173c1877952e782",
+                        "source": "data_backup.md",
+                        "text": "# Data Backup\n\nDepartment: IT\n\n## Policy\n\nCritical company data must be backed up daily.\n\n## Procedure\n\nUse the approved company backup system and verify backup completion.",
+                        "bm25_score": 0.42138035538490043,
+                        "rank": 5
+                    },
+                    {
+                        "chunk_id": "4bbe06746e19a6b7ff931ff7eee9953d75892faa4768d6bd7deafb31cd779a3f",
+                        "source": "incident_reporting.md",
+                        "text": "# Incident Reporting\n\nDepartment: IT\n\n## Policy\n\nSecurity incidents must be reported within 1 hour of discovery.\n\n## Procedure\n\nContact the IT security helpdesk and provide incident details.",
+                        "bm25_score": 0.4139051454010684,
+                        "rank": 6
+                    },
+                    {
+                        "chunk_id": "ab2032a3b1b6fb7e3f44cb503bd6628d9050a03ccff762ffae90d4221d0e5e9c",
+                        "source": "expense_reimbursement.md",
+                        "text": "# Expense Reimbursement\n\nDepartment: HR\n\n## Policy\n\nExpense claims must be submitted within 30 days of the expense date.\n\n## Procedure\n\nUpload valid receipts and obtain manager approval.",
+                        "bm25_score": 0.4139051454010684,
+                        "rank": 7
+                    },
+                    {
+                        "chunk_id": "cc66dae11e25117a49cf3fe8f96024e21bf9ff60a2b31a9eb12a58ef5ffb7346",
+                        "source": "software_installation.md",
+                        "text": "# Software Installation\n\nDepartment: IT\n\n## Policy\n\nEmployees may install only IT-approved software on company devices.\n\n## Procedure\n\nSubmit software installation requests through the IT service portal.",
+                        "bm25_score": 0.4139051454010684,
+                        "rank": 8
+                    },
+                    {
+                        "chunk_id": "679f48087e945168aa147c812b74d576ea07cb1b1c6945c1649a41405cd63a88",
+                        "source": "working_hours.md",
+                        "text": "# Working Hours\n\nDepartment: HR\n\n## Policy\n\nStandard working hours are 9 AM to 6 PM, Monday through Friday.\n\n## Procedure\n\nEmployees must record their attendance using the attendance portal.",
+                        "bm25_score": 0.39972311630737706,
+                        "rank": 9
+                    },
+                    {
+                        "chunk_id": "1d14526aee342bc99a178f18c0cfad92106f78d3d78237dd367a3e5d79b74c1e",
+                        "source": "annual_leave.md",
+                        "text": "# Annual Leave\n\nDepartment: HR\n\n## Policy\n\nFull-time employees receive 18 days of paid annual leave per calendar year.\n\n## Procedure\n\nSubmit leave requests through the HR portal for manager approval.",
+                        "bm25_score": 0.3864807553990344,
+                        "rank": 10
+                    }
+                ],
+                "vector": [
+                    {
+                        "chunk_id": "2d151139dd9d206a378660c09ea1f547c602fac390961d9bbeaae5371bd9a774",
+                        "source": "password_security.md",
+                        "text": "# Password Security\n\nDepartment: IT\n\n## Policy\n\nEmployee passwords must contain at least 12 characters.\n\n## Procedure\n\nUse the approved password management system and never share passwords.",
+                        "vector_score": 0.8602877855300903,
+                        "rank": 1
+                    },
+                    {
+                        "chunk_id": "426fb6727cf599a6f3fc22c5ef3f2e539c5072c6084ba44cf350802c296c2cf0",
+                        "source": "multi_factor_authentication.md",
+                        "text": "# Multi Factor Authentication\n\nDepartment: IT\n\n## Policy\n\nMulti-factor authentication is mandatory for all employee accounts.\n\n## Procedure\n\nRegister an approved authentication application through the IT portal.",
+                        "vector_score": 0.7890200018882751,
+                        "rank": 2
+                    },
+                    {
+                        "chunk_id": "4248f8001962cd326a99d938889f570eb1154b1bf75cba6743718500df504826",
+                        "source": "device_security.md",
+                        "text": "# Device Security\n\nDepartment: IT\n\n## Policy\n\nCompany laptops must automatically lock after 5 minutes of inactivity.\n\n## Procedure\n\nEnable automatic screen locking and lock devices manually when unattended.",
+                        "vector_score": 0.7627096772193909,
+                        "rank": 3
+                    },
+                    {
+                        "chunk_id": "d16e075f85b02cc813101ea68c6848e7582de2b3ac108d1cc9e4f136572e48d6",
+                        "source": "employee_onboarding.md",
+                        "text": "# Employee Onboarding\n\nDepartment: HR\n\n## Policy\n\nNew employees must complete mandatory onboarding training within 14 days.\n\n## Procedure\n\nComplete the assigned training modules in the learning portal.",
+                        "vector_score": 0.7527512311935425,
+                        "rank": 4
+                    },
+                    {
+                        "chunk_id": "679f48087e945168aa147c812b74d576ea07cb1b1c6945c1649a41405cd63a88",
+                        "source": "working_hours.md",
+                        "text": "# Working Hours\n\nDepartment: HR\n\n## Policy\n\nStandard working hours are 9 AM to 6 PM, Monday through Friday.\n\n## Procedure\n\nEmployees must record their attendance using the attendance portal.",
+                        "vector_score": 0.7521620988845825,
+                        "rank": 5
+                    },
+                    {
+                        "chunk_id": "cc66dae11e25117a49cf3fe8f96024e21bf9ff60a2b31a9eb12a58ef5ffb7346",
+                        "source": "software_installation.md",
+                        "text": "# Software Installation\n\nDepartment: IT\n\n## Policy\n\nEmployees may install only IT-approved software on company devices.\n\n## Procedure\n\nSubmit software installation requests through the IT service portal.",
+                        "vector_score": 0.750325083732605,
+                        "rank": 6
+                    },
+                    {
+                        "chunk_id": "08fe7d8e813026f4809e8b78a6fdd5ef0571b419c9e488bb60019c2a4abaf862",
+                        "source": "remote_work.md",
+                        "text": "# Remote Work\n\nDepartment: HR\n\n## Policy\n\nEmployees may work remotely up to 2 days per week.\n\n## Procedure\n\nObtain manager approval before scheduling remote working days.",
+                        "vector_score": 0.7460355758666992,
+                        "rank": 7
+                    },
+                    {
+                        "chunk_id": "e11369ae85ffaf72aa3ef6590949eaee23612ea515308809aad4960f41795bdc",
+                        "source": "sick_leave.md",
+                        "text": "# Sick Leave\n\nDepartment: HR\n\n## Policy\n\nEmployees receive 10 days of paid sick leave per calendar year.\n\n## Procedure\n\nNotify your manager and submit the leave request through the HR portal.",
+                        "vector_score": 0.7397266626358032,
+                        "rank": 8
+                    },
+                    {
+                        "chunk_id": "1d14526aee342bc99a178f18c0cfad92106f78d3d78237dd367a3e5d79b74c1e",
+                        "source": "annual_leave.md",
+                        "text": "# Annual Leave\n\nDepartment: HR\n\n## Policy\n\nFull-time employees receive 18 days of paid annual leave per calendar year.\n\n## Procedure\n\nSubmit leave requests through the HR portal for manager approval.",
+                        "vector_score": 0.7370415925979614,
+                        "rank": 9
+                    },
+                    {
+                        "chunk_id": "4bbe06746e19a6b7ff931ff7eee9953d75892faa4768d6bd7deafb31cd779a3f",
+                        "source": "incident_reporting.md",
+                        "text": "# Incident Reporting\n\nDepartment: IT\n\n## Policy\n\nSecurity incidents must be reported within 1 hour of discovery.\n\n## Procedure\n\nContact the IT security helpdesk and provide incident details.",
+                        "vector_score": 0.7269766926765442,
+                        "rank": 10
+                    }
+                ],
+                "hybrid_rrf": [
+                    {
+                        "chunk_id": "2d151139dd9d206a378660c09ea1f547c602fac390961d9bbeaae5371bd9a774",
+                        "source": "password_security.md",
+                        "text": "# Password Security\n\nDepartment: IT\n\n## Policy\n\nEmployee passwords must contain at least 12 characters.\n\n## Procedure\n\nUse the approved password management system and never share passwords.",
+                        "rrf_score": 0.03278688524590164,
+                        "bm25_rank": 1,
+                        "vector_rank": 1,
+                        "rank": 1
+                    },
+                    {
+                        "chunk_id": "426fb6727cf599a6f3fc22c5ef3f2e539c5072c6084ba44cf350802c296c2cf0",
+                        "source": "multi_factor_authentication.md",
+                        "text": "# Multi Factor Authentication\n\nDepartment: IT\n\n## Policy\n\nMulti-factor authentication is mandatory for all employee accounts.\n\n## Procedure\n\nRegister an approved authentication application through the IT portal.",
+                        "rrf_score": 0.03225806451612903,
+                        "bm25_rank": 2,
+                        "vector_rank": 2,
+                        "rank": 2
+                    },
+                    {
+                        "chunk_id": "d16e075f85b02cc813101ea68c6848e7582de2b3ac108d1cc9e4f136572e48d6",
+                        "source": "employee_onboarding.md",
+                        "text": "# Employee Onboarding\n\nDepartment: HR\n\n## Policy\n\nNew employees must complete mandatory onboarding training within 14 days.\n\n## Procedure\n\nComplete the assigned training modules in the learning portal.",
+                        "rrf_score": 0.03149801587301587,
+                        "bm25_rank": 3,
+                        "vector_rank": 4,
+                        "rank": 3
+                    },
+                    {
+                        "chunk_id": "e11369ae85ffaf72aa3ef6590949eaee23612ea515308809aad4960f41795bdc",
+                        "source": "sick_leave.md",
+                        "text": "# Sick Leave\n\nDepartment: HR\n\n## Policy\n\nEmployees receive 10 days of paid sick leave per calendar year.\n\n## Procedure\n\nNotify your manager and submit the leave request through the HR portal.",
+                        "rrf_score": 0.030330882352941176,
+                        "bm25_rank": 4,
+                        "vector_rank": 8,
+                        "rank": 4
+                    },
+                    {
+                        "chunk_id": "679f48087e945168aa147c812b74d576ea07cb1b1c6945c1649a41405cd63a88",
+                        "source": "working_hours.md",
+                        "text": "# Working Hours\n\nDepartment: HR\n\n## Policy\n\nStandard working hours are 9 AM to 6 PM, Monday through Friday.\n\n## Procedure\n\nEmployees must record their attendance using the attendance portal.",
+                        "rrf_score": 0.029877369007803793,
+                        "bm25_rank": 9,
+                        "vector_rank": 5,
+                        "rank": 5
+                    },
+                    {
+                        "chunk_id": "cc66dae11e25117a49cf3fe8f96024e21bf9ff60a2b31a9eb12a58ef5ffb7346",
+                        "source": "software_installation.md",
+                        "text": "# Software Installation\n\nDepartment: IT\n\n## Policy\n\nEmployees may install only IT-approved software on company devices.\n\n## Procedure\n\nSubmit software installation requests through the IT service portal.",
+                        "rrf_score": 0.029857397504456328,
+                        "bm25_rank": 8,
+                        "vector_rank": 6,
+                        "rank": 6
+                    },
+                    {
+                        "chunk_id": "4bbe06746e19a6b7ff931ff7eee9953d75892faa4768d6bd7deafb31cd779a3f",
+                        "source": "incident_reporting.md",
+                        "text": "# Incident Reporting\n\nDepartment: IT\n\n## Policy\n\nSecurity incidents must be reported within 1 hour of discovery.\n\n## Procedure\n\nContact the IT security helpdesk and provide incident details.",
+                        "rrf_score": 0.029437229437229435,
+                        "bm25_rank": 6,
+                        "vector_rank": 10,
+                        "rank": 7
+                    },
+                    {
+                        "chunk_id": "1d14526aee342bc99a178f18c0cfad92106f78d3d78237dd367a3e5d79b74c1e",
+                        "source": "annual_leave.md",
+                        "text": "# Annual Leave\n\nDepartment: HR\n\n## Policy\n\nFull-time employees receive 18 days of paid annual leave per calendar year.\n\n## Procedure\n\nSubmit leave requests through the HR portal for manager approval.",
+                        "rrf_score": 0.02877846790890269,
+                        "bm25_rank": 10,
+                        "vector_rank": 9,
+                        "rank": 8
+                    },
+                    {
+                        "chunk_id": "4248f8001962cd326a99d938889f570eb1154b1bf75cba6743718500df504826",
+                        "source": "device_security.md",
+                        "text": "# Device Security\n\nDepartment: IT\n\n## Policy\n\nCompany laptops must automatically lock after 5 minutes of inactivity.\n\n## Procedure\n\nEnable automatic screen locking and lock devices manually when unattended.",
+                        "rrf_score": 0.015873015873015872,
+                        "bm25_rank": null,
+                        "vector_rank": 3,
+                        "rank": 9
+                    },
+                    {
+                        "chunk_id": "1f8e4ef483f45cec3b891bec7b0677441767ebca797ab33cb173c1877952e782",
+                        "source": "data_backup.md",
+                        "text": "# Data Backup\n\nDepartment: IT\n\n## Policy\n\nCritical company data must be backed up daily.\n\n## Procedure\n\nUse the approved company backup system and verify backup completion.",
+                        "rrf_score": 0.015384615384615385,
+                        "bm25_rank": 5,
+                        "vector_rank": null,
+                        "rank": 10
+                    }
+                ],
+                "hybrid_reranked": [
+                    {
+                        "chunk_id": "2d151139dd9d206a378660c09ea1f547c602fac390961d9bbeaae5371bd9a774",
+                        "source": "password_security.md",
+                        "text": "# Password Security\n\nDepartment: IT\n\n## Policy\n\nEmployee passwords must contain at least 12 characters.\n\n## Procedure\n\nUse the approved password management system and never share passwords.",
+                        "rrf_score": 0.03278688524590164,
+                        "bm25_rank": 1,
+                        "vector_rank": 1,
+                        "rank": 1,
+                        "original_rrf_rank": 1,
+                        "reranker_score": -0.9784377813339233
+                    },
+                    {
+                        "chunk_id": "426fb6727cf599a6f3fc22c5ef3f2e539c5072c6084ba44cf350802c296c2cf0",
+                        "source": "multi_factor_authentication.md",
+                        "text": "# Multi Factor Authentication\n\nDepartment: IT\n\n## Policy\n\nMulti-factor authentication is mandatory for all employee accounts.\n\n## Procedure\n\nRegister an approved authentication application through the IT portal.",
+                        "rrf_score": 0.03225806451612903,
+                        "bm25_rank": 2,
+                        "vector_rank": 2,
+                        "rank": 2,
+                        "original_rrf_rank": 2,
+                        "reranker_score": -10.134252548217773
+                    },
+                    {
+                        "chunk_id": "d16e075f85b02cc813101ea68c6848e7582de2b3ac108d1cc9e4f136572e48d6",
+                        "source": "employee_onboarding.md",
+                        "text": "# Employee Onboarding\n\nDepartment: HR\n\n## Policy\n\nNew employees must complete mandatory onboarding training within 14 days.\n\n## Procedure\n\nComplete the assigned training modules in the learning portal.",
+                        "rrf_score": 0.03149801587301587,
+                        "bm25_rank": 3,
+                        "vector_rank": 4,
+                        "rank": 3,
+                        "original_rrf_rank": 3,
+                        "reranker_score": -10.806121826171875
+                    },
+                    {
+                        "chunk_id": "1d14526aee342bc99a178f18c0cfad92106f78d3d78237dd367a3e5d79b74c1e",
+                        "source": "annual_leave.md",
+                        "text": "# Annual Leave\n\nDepartment: HR\n\n## Policy\n\nFull-time employees receive 18 days of paid annual leave per calendar year.\n\n## Procedure\n\nSubmit leave requests through the HR portal for manager approval.",
+                        "rrf_score": 0.02877846790890269,
+                        "bm25_rank": 10,
+                        "vector_rank": 9,
+                        "rank": 4,
+                        "original_rrf_rank": 8,
+                        "reranker_score": -11.195978164672852
+                    },
+                    {
+                        "chunk_id": "679f48087e945168aa147c812b74d576ea07cb1b1c6945c1649a41405cd63a88",
+                        "source": "working_hours.md",
+                        "text": "# Working Hours\n\nDepartment: HR\n\n## Policy\n\nStandard working hours are 9 AM to 6 PM, Monday through Friday.\n\n## Procedure\n\nEmployees must record their attendance using the attendance portal.",
+                        "rrf_score": 0.029877369007803793,
+                        "bm25_rank": 9,
+                        "vector_rank": 5,
+                        "rank": 5,
+                        "original_rrf_rank": 5,
+                        "reranker_score": -11.304369926452637
+                    },
+                    {
+                        "chunk_id": "e11369ae85ffaf72aa3ef6590949eaee23612ea515308809aad4960f41795bdc",
+                        "source": "sick_leave.md",
+                        "text": "# Sick Leave\n\nDepartment: HR\n\n## Policy\n\nEmployees receive 10 days of paid sick leave per calendar year.\n\n## Procedure\n\nNotify your manager and submit the leave request through the HR portal.",
+                        "rrf_score": 0.030330882352941176,
+                        "bm25_rank": 4,
+                        "vector_rank": 8,
+                        "rank": 6,
+                        "original_rrf_rank": 4,
+                        "reranker_score": -11.325298309326172
+                    },
+                    {
+                        "chunk_id": "4248f8001962cd326a99d938889f570eb1154b1bf75cba6743718500df504826",
+                        "source": "device_security.md",
+                        "text": "# Device Security\n\nDepartment: IT\n\n## Policy\n\nCompany laptops must automatically lock after 5 minutes of inactivity.\n\n## Procedure\n\nEnable automatic screen locking and lock devices manually when unattended.",
+                        "rrf_score": 0.015873015873015872,
+                        "bm25_rank": null,
+                        "vector_rank": 3,
+                        "rank": 7,
+                        "original_rrf_rank": 9,
+                        "reranker_score": -11.353832244873047
+                    },
+                    {
+                        "chunk_id": "4bbe06746e19a6b7ff931ff7eee9953d75892faa4768d6bd7deafb31cd779a3f",
+                        "source": "incident_reporting.md",
+                        "text": "# Incident Reporting\n\nDepartment: IT\n\n## Policy\n\nSecurity incidents must be reported within 1 hour of discovery.\n\n## Procedure\n\nContact the IT security helpdesk and provide incident details.",
+                        "rrf_score": 0.029437229437229435,
+                        "bm25_rank": 6,
+                        "vector_rank": 10,
+                        "rank": 8,
+                        "original_rrf_rank": 7,
+                        "reranker_score": -11.371925354003906
+                    },
+                    {
+                        "chunk_id": "cc66dae11e25117a49cf3fe8f96024e21bf9ff60a2b31a9eb12a58ef5ffb7346",
+                        "source": "software_installation.md",
+                        "text": "# Software Installation\n\nDepartment: IT\n\n## Policy\n\nEmployees may install only IT-approved software on company devices.\n\n## Procedure\n\nSubmit software installation requests through the IT service portal.",
+                        "rrf_score": 0.029857397504456328,
+                        "bm25_rank": 8,
+                        "vector_rank": 6,
+                        "rank": 9,
+                        "original_rrf_rank": 6,
+                        "reranker_score": -11.416412353515625
+                    },
+                    {
+                        "chunk_id": "1f8e4ef483f45cec3b891bec7b0677441767ebca797ab33cb173c1877952e782",
+                        "source": "data_backup.md",
+                        "text": "# Data Backup\n\nDepartment: IT\n\n## Policy\n\nCritical company data must be backed up daily.\n\n## Procedure\n\nUse the approved company backup system and verify backup completion.",
+                        "rrf_score": 0.015384615384615385,
+                        "bm25_rank": 5,
+                        "vector_rank": null,
+                        "rank": 10,
+                        "original_rrf_rank": 10,
+                        "reranker_score": -11.41819953918457
+                    }
+                ]
+            },
+            "metrics": {
+                "bm25": {
+                    "hit_at_1": true,
+                    "hit_at_3": true,
+                    "reciprocal_rank_at_3": 1.0,
+                    "candidate_hit_at_10": true
+                },
+                "vector": {
+                    "hit_at_1": true,
+                    "hit_at_3": true,
+                    "reciprocal_rank_at_3": 1.0,
+                    "candidate_hit_at_10": true
+                },
+                "hybrid_rrf": {
+                    "hit_at_1": true,
+                    "hit_at_3": true,
+                    "reciprocal_rank_at_3": 1.0,
+                    "candidate_hit_at_10": true
+                },
+                "hybrid_reranked": {
+                    "hit_at_1": true,
+                    "hit_at_3": true,
+                    "reciprocal_rank_at_3": 1.0,
+                    "candidate_hit_at_10": true
+                }
+            },
+            "retrieval_seconds": 0.0046,
+            "reranking_seconds": 0.0763
+        },
+        {
+            "query": "How frequently must critical company data be backed up?",
+            "expected_source": "data_backup.md",
+            "results": {
+                "bm25": [
+                    {
+                        "chunk_id": "1f8e4ef483f45cec3b891bec7b0677441767ebca797ab33cb173c1877952e782",
+                        "source": "data_backup.md",
+                        "text": "# Data Backup\n\nDepartment: IT\n\n## Policy\n\nCritical company data must be backed up daily.\n\n## Procedure\n\nUse the approved company backup system and verify backup completion.",
+                        "bm25_score": 11.553369423705616,
+                        "rank": 1
+                    },
+                    {
+                        "chunk_id": "08fe7d8e813026f4809e8b78a6fdd5ef0571b419c9e488bb60019c2a4abaf862",
+                        "source": "remote_work.md",
+                        "text": "# Remote Work\n\nDepartment: HR\n\n## Policy\n\nEmployees may work remotely up to 2 days per week.\n\n## Procedure\n\nObtain manager approval before scheduling remote working days.",
+                        "bm25_score": 1.4782810494619107,
+                        "rank": 2
+                    },
+                    {
+                        "chunk_id": "4bbe06746e19a6b7ff931ff7eee9953d75892faa4768d6bd7deafb31cd779a3f",
+                        "source": "incident_reporting.md",
+                        "text": "# Incident Reporting\n\nDepartment: IT\n\n## Policy\n\nSecurity incidents must be reported within 1 hour of discovery.\n\n## Procedure\n\nContact the IT security helpdesk and provide incident details.",
+                        "bm25_score": 1.424243120677767,
+                        "rank": 3
+                    },
+                    {
+                        "chunk_id": "ab2032a3b1b6fb7e3f44cb503bd6628d9050a03ccff762ffae90d4221d0e5e9c",
+                        "source": "expense_reimbursement.md",
+                        "text": "# Expense Reimbursement\n\nDepartment: HR\n\n## Policy\n\nExpense claims must be submitted within 30 days of the expense date.\n\n## Procedure\n\nUpload valid receipts and obtain manager approval.",
+                        "bm25_score": 1.424243120677767,
+                        "rank": 4
+                    },
+                    {
+                        "chunk_id": "4248f8001962cd326a99d938889f570eb1154b1bf75cba6743718500df504826",
+                        "source": "device_security.md",
+                        "text": "# Device Security\n\nDepartment: IT\n\n## Policy\n\nCompany laptops must automatically lock after 5 minutes of inactivity.\n\n## Procedure\n\nEnable automatic screen locking and lock devices manually when unattended.",
+                        "bm25_score": 1.3994177079868058,
+                        "rank": 5
+                    },
+                    {
+                        "chunk_id": "cc66dae11e25117a49cf3fe8f96024e21bf9ff60a2b31a9eb12a58ef5ffb7346",
+                        "source": "software_installation.md",
+                        "text": "# Software Installation\n\nDepartment: IT\n\n## Policy\n\nEmployees may install only IT-approved software on company devices.\n\n## Procedure\n\nSubmit software installation requests through the IT service portal.",
+                        "bm25_score": 1.0103379752766988,
+                        "rank": 6
+                    },
+                    {
+                        "chunk_id": "2d151139dd9d206a378660c09ea1f547c602fac390961d9bbeaae5371bd9a774",
+                        "source": "password_security.md",
+                        "text": "# Password Security\n\nDepartment: IT\n\n## Policy\n\nEmployee passwords must contain at least 12 characters.\n\n## Procedure\n\nUse the approved password management system and never share passwords.",
+                        "bm25_score": 0.42138035538490043,
+                        "rank": 7
+                    },
+                    {
+                        "chunk_id": "d16e075f85b02cc813101ea68c6848e7582de2b3ac108d1cc9e4f136572e48d6",
+                        "source": "employee_onboarding.md",
+                        "text": "# Employee Onboarding\n\nDepartment: HR\n\n## Policy\n\nNew employees must complete mandatory onboarding training within 14 days.\n\n## Procedure\n\nComplete the assigned training modules in the learning portal.",
+                        "bm25_score": 0.4139051454010684,
+                        "rank": 8
+                    },
+                    {
+                        "chunk_id": "679f48087e945168aa147c812b74d576ea07cb1b1c6945c1649a41405cd63a88",
+                        "source": "working_hours.md",
+                        "text": "# Working Hours\n\nDepartment: HR\n\n## Policy\n\nStandard working hours are 9 AM to 6 PM, Monday through Friday.\n\n## Procedure\n\nEmployees must record their attendance using the attendance portal.",
+                        "bm25_score": 0.39972311630737706,
+                        "rank": 9
+                    }
+                ],
+                "vector": [
+                    {
+                        "chunk_id": "1f8e4ef483f45cec3b891bec7b0677441767ebca797ab33cb173c1877952e782",
+                        "source": "data_backup.md",
+                        "text": "# Data Backup\n\nDepartment: IT\n\n## Policy\n\nCritical company data must be backed up daily.\n\n## Procedure\n\nUse the approved company backup system and verify backup completion.",
+                        "vector_score": 0.882774829864502,
+                        "rank": 1
+                    },
+                    {
+                        "chunk_id": "4248f8001962cd326a99d938889f570eb1154b1bf75cba6743718500df504826",
+                        "source": "device_security.md",
+                        "text": "# Device Security\n\nDepartment: IT\n\n## Policy\n\nCompany laptops must automatically lock after 5 minutes of inactivity.\n\n## Procedure\n\nEnable automatic screen locking and lock devices manually when unattended.",
+                        "vector_score": 0.7489660978317261,
+                        "rank": 2
+                    },
+                    {
+                        "chunk_id": "08fe7d8e813026f4809e8b78a6fdd5ef0571b419c9e488bb60019c2a4abaf862",
+                        "source": "remote_work.md",
+                        "text": "# Remote Work\n\nDepartment: HR\n\n## Policy\n\nEmployees may work remotely up to 2 days per week.\n\n## Procedure\n\nObtain manager approval before scheduling remote working days.",
+                        "vector_score": 0.7485418915748596,
+                        "rank": 3
+                    },
+                    {
+                        "chunk_id": "2d151139dd9d206a378660c09ea1f547c602fac390961d9bbeaae5371bd9a774",
+                        "source": "password_security.md",
+                        "text": "# Password Security\n\nDepartment: IT\n\n## Policy\n\nEmployee passwords must contain at least 12 characters.\n\n## Procedure\n\nUse the approved password management system and never share passwords.",
+                        "vector_score": 0.7444221377372742,
+                        "rank": 4
+                    },
+                    {
+                        "chunk_id": "426fb6727cf599a6f3fc22c5ef3f2e539c5072c6084ba44cf350802c296c2cf0",
+                        "source": "multi_factor_authentication.md",
+                        "text": "# Multi Factor Authentication\n\nDepartment: IT\n\n## Policy\n\nMulti-factor authentication is mandatory for all employee accounts.\n\n## Procedure\n\nRegister an approved authentication application through the IT portal.",
+                        "vector_score": 0.7392674088478088,
+                        "rank": 5
+                    },
+                    {
+                        "chunk_id": "4bbe06746e19a6b7ff931ff7eee9953d75892faa4768d6bd7deafb31cd779a3f",
+                        "source": "incident_reporting.md",
+                        "text": "# Incident Reporting\n\nDepartment: IT\n\n## Policy\n\nSecurity incidents must be reported within 1 hour of discovery.\n\n## Procedure\n\nContact the IT security helpdesk and provide incident details.",
+                        "vector_score": 0.7379919290542603,
+                        "rank": 6
+                    },
+                    {
+                        "chunk_id": "cc66dae11e25117a49cf3fe8f96024e21bf9ff60a2b31a9eb12a58ef5ffb7346",
+                        "source": "software_installation.md",
+                        "text": "# Software Installation\n\nDepartment: IT\n\n## Policy\n\nEmployees may install only IT-approved software on company devices.\n\n## Procedure\n\nSubmit software installation requests through the IT service portal.",
+                        "vector_score": 0.7281736135482788,
+                        "rank": 7
+                    },
+                    {
+                        "chunk_id": "679f48087e945168aa147c812b74d576ea07cb1b1c6945c1649a41405cd63a88",
+                        "source": "working_hours.md",
+                        "text": "# Working Hours\n\nDepartment: HR\n\n## Policy\n\nStandard working hours are 9 AM to 6 PM, Monday through Friday.\n\n## Procedure\n\nEmployees must record their attendance using the attendance portal.",
+                        "vector_score": 0.7265557050704956,
+                        "rank": 8
+                    },
+                    {
+                        "chunk_id": "1d14526aee342bc99a178f18c0cfad92106f78d3d78237dd367a3e5d79b74c1e",
+                        "source": "annual_leave.md",
+                        "text": "# Annual Leave\n\nDepartment: HR\n\n## Policy\n\nFull-time employees receive 18 days of paid annual leave per calendar year.\n\n## Procedure\n\nSubmit leave requests through the HR portal for manager approval.",
+                        "vector_score": 0.718437910079956,
+                        "rank": 9
+                    },
+                    {
+                        "chunk_id": "ab2032a3b1b6fb7e3f44cb503bd6628d9050a03ccff762ffae90d4221d0e5e9c",
+                        "source": "expense_reimbursement.md",
+                        "text": "# Expense Reimbursement\n\nDepartment: HR\n\n## Policy\n\nExpense claims must be submitted within 30 days of the expense date.\n\n## Procedure\n\nUpload valid receipts and obtain manager approval.",
+                        "vector_score": 0.7158868908882141,
+                        "rank": 10
+                    }
+                ],
+                "hybrid_rrf": [
+                    {
+                        "chunk_id": "1f8e4ef483f45cec3b891bec7b0677441767ebca797ab33cb173c1877952e782",
+                        "source": "data_backup.md",
+                        "text": "# Data Backup\n\nDepartment: IT\n\n## Policy\n\nCritical company data must be backed up daily.\n\n## Procedure\n\nUse the approved company backup system and verify backup completion.",
+                        "rrf_score": 0.03278688524590164,
+                        "bm25_rank": 1,
+                        "vector_rank": 1,
+                        "rank": 1
+                    },
+                    {
+                        "chunk_id": "08fe7d8e813026f4809e8b78a6fdd5ef0571b419c9e488bb60019c2a4abaf862",
+                        "source": "remote_work.md",
+                        "text": "# Remote Work\n\nDepartment: HR\n\n## Policy\n\nEmployees may work remotely up to 2 days per week.\n\n## Procedure\n\nObtain manager approval before scheduling remote working days.",
+                        "rrf_score": 0.03200204813108039,
+                        "bm25_rank": 2,
+                        "vector_rank": 3,
+                        "rank": 2
+                    },
+                    {
+                        "chunk_id": "4248f8001962cd326a99d938889f570eb1154b1bf75cba6743718500df504826",
+                        "source": "device_security.md",
+                        "text": "# Device Security\n\nDepartment: IT\n\n## Policy\n\nCompany laptops must automatically lock after 5 minutes of inactivity.\n\n## Procedure\n\nEnable automatic screen locking and lock devices manually when unattended.",
+                        "rrf_score": 0.0315136476426799,
+                        "bm25_rank": 5,
+                        "vector_rank": 2,
+                        "rank": 3
+                    },
+                    {
+                        "chunk_id": "4bbe06746e19a6b7ff931ff7eee9953d75892faa4768d6bd7deafb31cd779a3f",
+                        "source": "incident_reporting.md",
+                        "text": "# Incident Reporting\n\nDepartment: IT\n\n## Policy\n\nSecurity incidents must be reported within 1 hour of discovery.\n\n## Procedure\n\nContact the IT security helpdesk and provide incident details.",
+                        "rrf_score": 0.031024531024531024,
+                        "bm25_rank": 3,
+                        "vector_rank": 6,
+                        "rank": 4
+                    },
+                    {
+                        "chunk_id": "2d151139dd9d206a378660c09ea1f547c602fac390961d9bbeaae5371bd9a774",
+                        "source": "password_security.md",
+                        "text": "# Password Security\n\nDepartment: IT\n\n## Policy\n\nEmployee passwords must contain at least 12 characters.\n\n## Procedure\n\nUse the approved password management system and never share passwords.",
+                        "rrf_score": 0.03055037313432836,
+                        "bm25_rank": 7,
+                        "vector_rank": 4,
+                        "rank": 5
+                    },
+                    {
+                        "chunk_id": "cc66dae11e25117a49cf3fe8f96024e21bf9ff60a2b31a9eb12a58ef5ffb7346",
+                        "source": "software_installation.md",
+                        "text": "# Software Installation\n\nDepartment: IT\n\n## Policy\n\nEmployees may install only IT-approved software on company devices.\n\n## Procedure\n\nSubmit software installation requests through the IT service portal.",
+                        "rrf_score": 0.03007688828584351,
+                        "bm25_rank": 6,
+                        "vector_rank": 7,
+                        "rank": 6
+                    },
+                    {
+                        "chunk_id": "ab2032a3b1b6fb7e3f44cb503bd6628d9050a03ccff762ffae90d4221d0e5e9c",
+                        "source": "expense_reimbursement.md",
+                        "text": "# Expense Reimbursement\n\nDepartment: HR\n\n## Policy\n\nExpense claims must be submitted within 30 days of the expense date.\n\n## Procedure\n\nUpload valid receipts and obtain manager approval.",
+                        "rrf_score": 0.029910714285714284,
+                        "bm25_rank": 4,
+                        "vector_rank": 10,
+                        "rank": 7
+                    },
+                    {
+                        "chunk_id": "679f48087e945168aa147c812b74d576ea07cb1b1c6945c1649a41405cd63a88",
+                        "source": "working_hours.md",
+                        "text": "# Working Hours\n\nDepartment: HR\n\n## Policy\n\nStandard working hours are 9 AM to 6 PM, Monday through Friday.\n\n## Procedure\n\nEmployees must record their attendance using the attendance portal.",
+                        "rrf_score": 0.02919863597612958,
+                        "bm25_rank": 9,
+                        "vector_rank": 8,
+                        "rank": 8
+                    },
+                    {
+                        "chunk_id": "426fb6727cf599a6f3fc22c5ef3f2e539c5072c6084ba44cf350802c296c2cf0",
+                        "source": "multi_factor_authentication.md",
+                        "text": "# Multi Factor Authentication\n\nDepartment: IT\n\n## Policy\n\nMulti-factor authentication is mandatory for all employee accounts.\n\n## Procedure\n\nRegister an approved authentication application through the IT portal.",
+                        "rrf_score": 0.015384615384615385,
+                        "bm25_rank": null,
+                        "vector_rank": 5,
+                        "rank": 9
+                    },
+                    {
+                        "chunk_id": "d16e075f85b02cc813101ea68c6848e7582de2b3ac108d1cc9e4f136572e48d6",
+                        "source": "employee_onboarding.md",
+                        "text": "# Employee Onboarding\n\nDepartment: HR\n\n## Policy\n\nNew employees must complete mandatory onboarding training within 14 days.\n\n## Procedure\n\nComplete the assigned training modules in the learning portal.",
+                        "rrf_score": 0.014705882352941176,
+                        "bm25_rank": 8,
+                        "vector_rank": null,
+                        "rank": 10
+                    }
+                ],
+                "hybrid_reranked": [
+                    {
+                        "chunk_id": "1f8e4ef483f45cec3b891bec7b0677441767ebca797ab33cb173c1877952e782",
+                        "source": "data_backup.md",
+                        "text": "# Data Backup\n\nDepartment: IT\n\n## Policy\n\nCritical company data must be backed up daily.\n\n## Procedure\n\nUse the approved company backup system and verify backup completion.",
+                        "rrf_score": 0.03278688524590164,
+                        "bm25_rank": 1,
+                        "vector_rank": 1,
+                        "rank": 1,
+                        "original_rrf_rank": 1,
+                        "reranker_score": 7.03154182434082
+                    },
+                    {
+                        "chunk_id": "4bbe06746e19a6b7ff931ff7eee9953d75892faa4768d6bd7deafb31cd779a3f",
+                        "source": "incident_reporting.md",
+                        "text": "# Incident Reporting\n\nDepartment: IT\n\n## Policy\n\nSecurity incidents must be reported within 1 hour of discovery.\n\n## Procedure\n\nContact the IT security helpdesk and provide incident details.",
+                        "rrf_score": 0.031024531024531024,
+                        "bm25_rank": 3,
+                        "vector_rank": 6,
+                        "rank": 2,
+                        "original_rrf_rank": 4,
+                        "reranker_score": -8.82760238647461
+                    },
+                    {
+                        "chunk_id": "ab2032a3b1b6fb7e3f44cb503bd6628d9050a03ccff762ffae90d4221d0e5e9c",
+                        "source": "expense_reimbursement.md",
+                        "text": "# Expense Reimbursement\n\nDepartment: HR\n\n## Policy\n\nExpense claims must be submitted within 30 days of the expense date.\n\n## Procedure\n\nUpload valid receipts and obtain manager approval.",
+                        "rrf_score": 0.029910714285714284,
+                        "bm25_rank": 4,
+                        "vector_rank": 10,
+                        "rank": 3,
+                        "original_rrf_rank": 7,
+                        "reranker_score": -8.936271667480469
+                    },
+                    {
+                        "chunk_id": "4248f8001962cd326a99d938889f570eb1154b1bf75cba6743718500df504826",
+                        "source": "device_security.md",
+                        "text": "# Device Security\n\nDepartment: IT\n\n## Policy\n\nCompany laptops must automatically lock after 5 minutes of inactivity.\n\n## Procedure\n\nEnable automatic screen locking and lock devices manually when unattended.",
+                        "rrf_score": 0.0315136476426799,
+                        "bm25_rank": 5,
+                        "vector_rank": 2,
+                        "rank": 4,
+                        "original_rrf_rank": 3,
+                        "reranker_score": -9.76425552368164
+                    },
+                    {
+                        "chunk_id": "08fe7d8e813026f4809e8b78a6fdd5ef0571b419c9e488bb60019c2a4abaf862",
+                        "source": "remote_work.md",
+                        "text": "# Remote Work\n\nDepartment: HR\n\n## Policy\n\nEmployees may work remotely up to 2 days per week.\n\n## Procedure\n\nObtain manager approval before scheduling remote working days.",
+                        "rrf_score": 0.03200204813108039,
+                        "bm25_rank": 2,
+                        "vector_rank": 3,
+                        "rank": 5,
+                        "original_rrf_rank": 2,
+                        "reranker_score": -10.351889610290527
+                    },
+                    {
+                        "chunk_id": "d16e075f85b02cc813101ea68c6848e7582de2b3ac108d1cc9e4f136572e48d6",
+                        "source": "employee_onboarding.md",
+                        "text": "# Employee Onboarding\n\nDepartment: HR\n\n## Policy\n\nNew employees must complete mandatory onboarding training within 14 days.\n\n## Procedure\n\nComplete the assigned training modules in the learning portal.",
+                        "rrf_score": 0.014705882352941176,
+                        "bm25_rank": 8,
+                        "vector_rank": null,
+                        "rank": 6,
+                        "original_rrf_rank": 10,
+                        "reranker_score": -10.997227668762207
+                    },
+                    {
+                        "chunk_id": "679f48087e945168aa147c812b74d576ea07cb1b1c6945c1649a41405cd63a88",
+                        "source": "working_hours.md",
+                        "text": "# Working Hours\n\nDepartment: HR\n\n## Policy\n\nStandard working hours are 9 AM to 6 PM, Monday through Friday.\n\n## Procedure\n\nEmployees must record their attendance using the attendance portal.",
+                        "rrf_score": 0.02919863597612958,
+                        "bm25_rank": 9,
+                        "vector_rank": 8,
+                        "rank": 7,
+                        "original_rrf_rank": 8,
+                        "reranker_score": -11.228693008422852
+                    },
+                    {
+                        "chunk_id": "2d151139dd9d206a378660c09ea1f547c602fac390961d9bbeaae5371bd9a774",
+                        "source": "password_security.md",
+                        "text": "# Password Security\n\nDepartment: IT\n\n## Policy\n\nEmployee passwords must contain at least 12 characters.\n\n## Procedure\n\nUse the approved password management system and never share passwords.",
+                        "rrf_score": 0.03055037313432836,
+                        "bm25_rank": 7,
+                        "vector_rank": 4,
+                        "rank": 8,
+                        "original_rrf_rank": 5,
+                        "reranker_score": -11.252950668334961
+                    },
+                    {
+                        "chunk_id": "426fb6727cf599a6f3fc22c5ef3f2e539c5072c6084ba44cf350802c296c2cf0",
+                        "source": "multi_factor_authentication.md",
+                        "text": "# Multi Factor Authentication\n\nDepartment: IT\n\n## Policy\n\nMulti-factor authentication is mandatory for all employee accounts.\n\n## Procedure\n\nRegister an approved authentication application through the IT portal.",
+                        "rrf_score": 0.015384615384615385,
+                        "bm25_rank": null,
+                        "vector_rank": 5,
+                        "rank": 9,
+                        "original_rrf_rank": 9,
+                        "reranker_score": -11.425468444824219
+                    },
+                    {
+                        "chunk_id": "cc66dae11e25117a49cf3fe8f96024e21bf9ff60a2b31a9eb12a58ef5ffb7346",
+                        "source": "software_installation.md",
+                        "text": "# Software Installation\n\nDepartment: IT\n\n## Policy\n\nEmployees may install only IT-approved software on company devices.\n\n## Procedure\n\nSubmit software installation requests through the IT service portal.",
+                        "rrf_score": 0.03007688828584351,
+                        "bm25_rank": 6,
+                        "vector_rank": 7,
+                        "rank": 10,
+                        "original_rrf_rank": 6,
+                        "reranker_score": -11.45449161529541
+                    }
+                ]
+            },
+            "metrics": {
+                "bm25": {
+                    "hit_at_1": true,
+                    "hit_at_3": true,
+                    "reciprocal_rank_at_3": 1.0,
+                    "candidate_hit_at_10": true
+                },
+                "vector": {
+                    "hit_at_1": true,
+                    "hit_at_3": true,
+                    "reciprocal_rank_at_3": 1.0,
+                    "candidate_hit_at_10": true
+                },
+                "hybrid_rrf": {
+                    "hit_at_1": true,
+                    "hit_at_3": true,
+                    "reciprocal_rank_at_3": 1.0,
+                    "candidate_hit_at_10": true
+                },
+                "hybrid_reranked": {
+                    "hit_at_1": true,
+                    "hit_at_3": true,
+                    "reciprocal_rank_at_3": 1.0,
+                    "candidate_hit_at_10": true
+                }
+            },
+            "retrieval_seconds": 0.0048,
+            "reranking_seconds": 0.089
+        }
+    ]
+}
