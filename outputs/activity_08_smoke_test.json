@@ -1,0 +1,1005 @@
+{
+    "summary": {
+        "threshold": 0.8,
+        "total_tests": 15,
+        "passed_tests": 15,
+        "failed_tests": 0,
+        "answerable_passed": 12,
+        "unanswerable_passed": 3,
+        "generation_calls": 13,
+        "generation_calls_avoided": 2,
+        "citation_validation_failures": 0,
+        "execution_errors": 0,
+        "average_latency_seconds": 3.1913,
+        "pass_rate": 100.0
+    },
+    "results": [
+        {
+            "query": "How many days of paid annual leave do employees receive per year?",
+            "answer": "Full-time employees are entitled to 18 days of paid annual leave per calendar year. [8578e7aef8cd25580444496d03e0a24133ed7cc20a4fc97e079413702ec73791]",
+            "status": "answered",
+            "threshold": 0.8,
+            "retrieved_chunks": [
+                {
+                    "reference": "S1",
+                    "chunk_id": "8578e7aef8cd25580444496d03e0a24133ed7cc20a4fc97e079413702ec73791",
+                    "text": "annual leave - Policy\nFull-time employees receive 18 days of paid annual leave per calendar year.",
+                    "source": "annual_leave.md",
+                    "department": "HR",
+                    "section": "Policy",
+                    "similarity": 0.889016330242157,
+                    "accepted": true
+                },
+                {
+                    "reference": "S2",
+                    "chunk_id": "2095983b1515a4ccdd435f4e382d9d17a7a7d67eb4062bb9860c433982007519",
+                    "text": "sick leave - Policy\nEmployees receive 10 days of paid sick leave per calendar year.",
+                    "source": "sick_leave.md",
+                    "department": "HR",
+                    "section": "Policy",
+                    "similarity": 0.8449915647506714,
+                    "accepted": true
+                },
+                {
+                    "reference": "S3",
+                    "chunk_id": "256fbc3102a629010274f2ceaee139d7b34fba75153a210e20c7ff5fed08ca7b",
+                    "text": "annual leave - Procedure\nSubmit leave requests through the HR portal for manager approval.",
+                    "source": "annual_leave.md",
+                    "department": "HR",
+                    "section": "Procedure",
+                    "similarity": 0.8000696897506714,
+                    "accepted": true
+                },
+                {
+                    "reference": "S4",
+                    "chunk_id": "11ada05a4a9f9b307c40bfe5114ce55a179737f76797ce3e29b9ab7967de5fac",
+                    "text": "remote work - Policy\nEmployees may work remotely up to 2 days per week.",
+                    "source": "remote_work.md",
+                    "department": "HR",
+                    "section": "Policy",
+                    "similarity": 0.7788930535316467,
+                    "accepted": false
+                }
+            ],
+            "cited_sources": [
+                {
+                    "reference": "S1",
+                    "chunk_id": "8578e7aef8cd25580444496d03e0a24133ed7cc20a4fc97e079413702ec73791",
+                    "text": "annual leave - Policy\nFull-time employees receive 18 days of paid annual leave per calendar year.",
+                    "source": "annual_leave.md",
+                    "department": "HR",
+                    "section": "Policy",
+                    "similarity": 0.889016330242157,
+                    "accepted": true
+                }
+            ],
+            "generation_called": true,
+            "citation_references_valid": true,
+            "execution_seconds": 11.1712,
+            "test_id": 1,
+            "expected_source": "annual_leave.md",
+            "expected_pattern": "\\b18\\b",
+            "expected_status": "answered",
+            "test_passed": true
+        },
+        {
+            "query": "How many days of paid sick leave do employees receive per year?",
+            "answer": "Employees receive 10 days of paid sick leave per calendar year. [2095983b1515a4ccdd435f4e382d9d17a7a7d67eb4062bb9860c433982007519]",
+            "status": "answered",
+            "threshold": 0.8,
+            "retrieved_chunks": [
+                {
+                    "reference": "S1",
+                    "chunk_id": "2095983b1515a4ccdd435f4e382d9d17a7a7d67eb4062bb9860c433982007519",
+                    "text": "sick leave - Policy\nEmployees receive 10 days of paid sick leave per calendar year.",
+                    "source": "sick_leave.md",
+                    "department": "HR",
+                    "section": "Policy",
+                    "similarity": 0.8908352255821228,
+                    "accepted": true
+                },
+                {
+                    "reference": "S2",
+                    "chunk_id": "8578e7aef8cd25580444496d03e0a24133ed7cc20a4fc97e079413702ec73791",
+                    "text": "annual leave - Policy\nFull-time employees receive 18 days of paid annual leave per calendar year.",
+                    "source": "annual_leave.md",
+                    "department": "HR",
+                    "section": "Policy",
+                    "similarity": 0.8438565731048584,
+                    "accepted": true
+                },
+                {
+                    "reference": "S3",
+                    "chunk_id": "11ada05a4a9f9b307c40bfe5114ce55a179737f76797ce3e29b9ab7967de5fac",
+                    "text": "remote work - Policy\nEmployees may work remotely up to 2 days per week.",
+                    "source": "remote_work.md",
+                    "department": "HR",
+                    "section": "Policy",
+                    "similarity": 0.7773494124412537,
+                    "accepted": false
+                },
+                {
+                    "reference": "S4",
+                    "chunk_id": "1877e13a75bf236b6c6d65f2fb0804b707c64a3488329d7570d219ac9f816fd8",
+                    "text": "sick leave - Procedure\nNotify your manager and submit the leave request through the HR portal.",
+                    "source": "sick_leave.md",
+                    "department": "HR",
+                    "section": "Procedure",
+                    "similarity": 0.7728158235549927,
+                    "accepted": false
+                }
+            ],
+            "cited_sources": [
+                {
+                    "reference": "S1",
+                    "chunk_id": "2095983b1515a4ccdd435f4e382d9d17a7a7d67eb4062bb9860c433982007519",
+                    "text": "sick leave - Policy\nEmployees receive 10 days of paid sick leave per calendar year.",
+                    "source": "sick_leave.md",
+                    "department": "HR",
+                    "section": "Policy",
+                    "similarity": 0.8908352255821228,
+                    "accepted": true
+                }
+            ],
+            "generation_called": true,
+            "citation_references_valid": true,
+            "execution_seconds": 3.4044,
+            "test_id": 2,
+            "expected_source": "sick_leave.md",
+            "expected_pattern": "\\b10\\b",
+            "expected_status": "answered",
+            "test_passed": true
+        },
+        {
+            "query": "How many days per week may employees work remotely?",
+            "answer": "Employees are permitted to work remotely for a maximum of 2 days per week. [11ada05a4a9f9b307c40bfe5114ce55a179737f76797ce3e29b9ab7967de5fac]",
+            "status": "answered",
+            "threshold": 0.8,
+            "retrieved_chunks": [
+                {
+                    "reference": "S1",
+                    "chunk_id": "11ada05a4a9f9b307c40bfe5114ce55a179737f76797ce3e29b9ab7967de5fac",
+                    "text": "remote work - Policy\nEmployees may work remotely up to 2 days per week.",
+                    "source": "remote_work.md",
+                    "department": "HR",
+                    "section": "Policy",
+                    "similarity": 0.9376007914543152,
+                    "accepted": true
+                },
+                {
+                    "reference": "S2",
+                    "chunk_id": "2d9d358dcbf85463848002b35bcdd5f9c73589dd36034331034818bf6a7ee690",
+                    "text": "remote work - Procedure\nObtain manager approval before scheduling remote working days.",
+                    "source": "remote_work.md",
+                    "department": "HR",
+                    "section": "Procedure",
+                    "similarity": 0.8436293601989746,
+                    "accepted": true
+                },
+                {
+                    "reference": "S3",
+                    "chunk_id": "849085d0cd3190b88c482014de04f1f95e17fd30760fa3da76eb9e01869b477d",
+                    "text": "working hours - Policy\nStandard working hours are 9 AM to 6 PM, Monday through Friday.",
+                    "source": "working_hours.md",
+                    "department": "HR",
+                    "section": "Policy",
+                    "similarity": 0.8011451959609985,
+                    "accepted": true
+                },
+                {
+                    "reference": "S4",
+                    "chunk_id": "2095983b1515a4ccdd435f4e382d9d17a7a7d67eb4062bb9860c433982007519",
+                    "text": "sick leave - Policy\nEmployees receive 10 days of paid sick leave per calendar year.",
+                    "source": "sick_leave.md",
+                    "department": "HR",
+                    "section": "Policy",
+                    "similarity": 0.780402660369873,
+                    "accepted": false
+                }
+            ],
+            "cited_sources": [
+                {
+                    "reference": "S1",
+                    "chunk_id": "11ada05a4a9f9b307c40bfe5114ce55a179737f76797ce3e29b9ab7967de5fac",
+                    "text": "remote work - Policy\nEmployees may work remotely up to 2 days per week.",
+                    "source": "remote_work.md",
+                    "department": "HR",
+                    "section": "Policy",
+                    "similarity": 0.9376007914543152,
+                    "accepted": true
+                }
+            ],
+            "generation_called": true,
+            "citation_references_valid": true,
+            "execution_seconds": 5.636,
+            "test_id": 3,
+            "expected_source": "remote_work.md",
+            "expected_pattern": "\\b(2|two)\\b",
+            "expected_status": "answered",
+            "test_passed": true
+        },
+        {
+            "query": "What are the standard working hours?",
+            "answer": "Standard working hours are 9 AM to 6 PM, Monday through Friday. [849085d0cd3190b88c482014de04f1f95e17fd30760fa3da76eb9e01869b477d]",
+            "status": "answered",
+            "threshold": 0.8,
+            "retrieved_chunks": [
+                {
+                    "reference": "S1",
+                    "chunk_id": "849085d0cd3190b88c482014de04f1f95e17fd30760fa3da76eb9e01869b477d",
+                    "text": "working hours - Policy\nStandard working hours are 9 AM to 6 PM, Monday through Friday.",
+                    "source": "working_hours.md",
+                    "department": "HR",
+                    "section": "Policy",
+                    "similarity": 0.8893254995346069,
+                    "accepted": true
+                },
+                {
+                    "reference": "S2",
+                    "chunk_id": "f33c916aa35e941ef5402c29bf188480c6f7b4b669cb358e04556bf38f5c810b",
+                    "text": "working hours - Procedure\nEmployees must record their attendance using the attendance portal.",
+                    "source": "working_hours.md",
+                    "department": "HR",
+                    "section": "Procedure",
+                    "similarity": 0.7924826741218567,
+                    "accepted": false
+                },
+                {
+                    "reference": "S3",
+                    "chunk_id": "11ada05a4a9f9b307c40bfe5114ce55a179737f76797ce3e29b9ab7967de5fac",
+                    "text": "remote work - Policy\nEmployees may work remotely up to 2 days per week.",
+                    "source": "remote_work.md",
+                    "department": "HR",
+                    "section": "Policy",
+                    "similarity": 0.7779142260551453,
+                    "accepted": false
+                },
+                {
+                    "reference": "S4",
+                    "chunk_id": "8578e7aef8cd25580444496d03e0a24133ed7cc20a4fc97e079413702ec73791",
+                    "text": "annual leave - Policy\nFull-time employees receive 18 days of paid annual leave per calendar year.",
+                    "source": "annual_leave.md",
+                    "department": "HR",
+                    "section": "Policy",
+                    "similarity": 0.7626339197158813,
+                    "accepted": false
+                }
+            ],
+            "cited_sources": [
+                {
+                    "reference": "S1",
+                    "chunk_id": "849085d0cd3190b88c482014de04f1f95e17fd30760fa3da76eb9e01869b477d",
+                    "text": "working hours - Policy\nStandard working hours are 9 AM to 6 PM, Monday through Friday.",
+                    "source": "working_hours.md",
+                    "department": "HR",
+                    "section": "Policy",
+                    "similarity": 0.8893254995346069,
+                    "accepted": true
+                }
+            ],
+            "generation_called": true,
+            "citation_references_valid": true,
+            "execution_seconds": 8.6301,
+            "test_id": 4,
+            "expected_source": "working_hours.md",
+            "expected_pattern": "9(?::00)?\\s*a\\.?m\\.?.*6(?::00)?\\s*p\\.?m\\.?",
+            "expected_status": "answered",
+            "test_passed": true
+        },
+        {
+            "query": "What is the deadline for submitting expense claims?",
+            "answer": "Expense claims must be submitted within 30 days of the expense date. [ec3253599c8caa69b893d2f51f0e3970464e82876036a1c8814692bf88fe2c7b]",
+            "status": "answered",
+            "threshold": 0.8,
+            "retrieved_chunks": [
+                {
+                    "reference": "S1",
+                    "chunk_id": "ec3253599c8caa69b893d2f51f0e3970464e82876036a1c8814692bf88fe2c7b",
+                    "text": "expense reimbursement - Policy\nExpense claims must be submitted within 30 days of the expense date.",
+                    "source": "expense_reimbursement.md",
+                    "department": "HR",
+                    "section": "Policy",
+                    "similarity": 0.8871041536331177,
+                    "accepted": true
+                },
+                {
+                    "reference": "S2",
+                    "chunk_id": "1e723766daeb6017e606ea8d9be0682da86e8812bd3d2ed4f04bce24922490db",
+                    "text": "expense reimbursement - Procedure\nUpload valid receipts and obtain manager approval.",
+                    "source": "expense_reimbursement.md",
+                    "department": "HR",
+                    "section": "Procedure",
+                    "similarity": 0.8115322589874268,
+                    "accepted": true
+                },
+                {
+                    "reference": "S3",
+                    "chunk_id": "eaa7346ea1e44f5b678d0e8f721fdbf1ff466525dba480500019ab9aa21faee5",
+                    "text": "incident reporting - Policy\nSecurity incidents must be reported within 1 hour of discovery.",
+                    "source": "incident_reporting.md",
+                    "department": "IT",
+                    "section": "Policy",
+                    "similarity": 0.7354416251182556,
+                    "accepted": false
+                },
+                {
+                    "reference": "S4",
+                    "chunk_id": "7123c557c2bc83178d2c66e73077ad9c349c719f4fbac375bb4b3cf782b6e70a",
+                    "text": "employee onboarding - Policy\nNew employees must complete mandatory onboarding training within 14 days.",
+                    "source": "employee_onboarding.md",
+                    "department": "HR",
+                    "section": "Policy",
+                    "similarity": 0.7293331623077393,
+                    "accepted": false
+                }
+            ],
+            "cited_sources": [
+                {
+                    "reference": "S1",
+                    "chunk_id": "ec3253599c8caa69b893d2f51f0e3970464e82876036a1c8814692bf88fe2c7b",
+                    "text": "expense reimbursement - Policy\nExpense claims must be submitted within 30 days of the expense date.",
+                    "source": "expense_reimbursement.md",
+                    "department": "HR",
+                    "section": "Policy",
+                    "similarity": 0.8871041536331177,
+                    "accepted": true
+                }
+            ],
+            "generation_called": true,
+            "citation_references_valid": true,
+            "execution_seconds": 1.1488,
+            "test_id": 5,
+            "expected_source": "expense_reimbursement.md",
+            "expected_pattern": "\\b30\\b",
+            "expected_status": "answered",
+            "test_passed": true
+        },
+        {
+            "query": "Within how many days must new employees complete onboarding training?",
+            "answer": "New employees are required to complete their mandatory onboarding training within 14 days. [7123c557c2bc83178d2c66e73077ad9c349c719f4fbac375bb4b3cf782b6e70a]",
+            "status": "answered",
+            "threshold": 0.8,
+            "retrieved_chunks": [
+                {
+                    "reference": "S1",
+                    "chunk_id": "7123c557c2bc83178d2c66e73077ad9c349c719f4fbac375bb4b3cf782b6e70a",
+                    "text": "employee onboarding - Policy\nNew employees must complete mandatory onboarding training within 14 days.",
+                    "source": "employee_onboarding.md",
+                    "department": "HR",
+                    "section": "Policy",
+                    "similarity": 0.9513771533966064,
+                    "accepted": true
+                },
+                {
+                    "reference": "S2",
+                    "chunk_id": "06c9213b71b2a2c1258f44332e963a9009ffea4696ae3f963f766e7693328739",
+                    "text": "employee onboarding - Procedure\nComplete the assigned training modules in the learning portal.",
+                    "source": "employee_onboarding.md",
+                    "department": "HR",
+                    "section": "Procedure",
+                    "similarity": 0.860393762588501,
+                    "accepted": true
+                },
+                {
+                    "reference": "S3",
+                    "chunk_id": "ec3253599c8caa69b893d2f51f0e3970464e82876036a1c8814692bf88fe2c7b",
+                    "text": "expense reimbursement - Policy\nExpense claims must be submitted within 30 days of the expense date.",
+                    "source": "expense_reimbursement.md",
+                    "department": "HR",
+                    "section": "Policy",
+                    "similarity": 0.7810823321342468,
+                    "accepted": false
+                },
+                {
+                    "reference": "S4",
+                    "chunk_id": "f33c916aa35e941ef5402c29bf188480c6f7b4b669cb358e04556bf38f5c810b",
+                    "text": "working hours - Procedure\nEmployees must record their attendance using the attendance portal.",
+                    "source": "working_hours.md",
+                    "department": "HR",
+                    "section": "Procedure",
+                    "similarity": 0.7647181749343872,
+                    "accepted": false
+                }
+            ],
+            "cited_sources": [
+                {
+                    "reference": "S1",
+                    "chunk_id": "7123c557c2bc83178d2c66e73077ad9c349c719f4fbac375bb4b3cf782b6e70a",
+                    "text": "employee onboarding - Policy\nNew employees must complete mandatory onboarding training within 14 days.",
+                    "source": "employee_onboarding.md",
+                    "department": "HR",
+                    "section": "Policy",
+                    "similarity": 0.9513771533966064,
+                    "accepted": true
+                }
+            ],
+            "generation_called": true,
+            "citation_references_valid": true,
+            "execution_seconds": 3.6906,
+            "test_id": 6,
+            "expected_source": "employee_onboarding.md",
+            "expected_pattern": "\\b14\\b",
+            "expected_status": "answered",
+            "test_passed": true
+        },
+        {
+            "query": "What is the minimum employee password length?",
+            "answer": "Employee passwords must be at least 12 characters long. [e2ec7b62d5dff283c3efcabf413d2200e35a2225b18d3b3cfd6bea72c3dc040b]",
+            "status": "answered",
+            "threshold": 0.8,
+            "retrieved_chunks": [
+                {
+                    "reference": "S1",
+                    "chunk_id": "e2ec7b62d5dff283c3efcabf413d2200e35a2225b18d3b3cfd6bea72c3dc040b",
+                    "text": "password security - Policy\nEmployee passwords must contain at least 12 characters.",
+                    "source": "password_security.md",
+                    "department": "IT",
+                    "section": "Policy",
+                    "similarity": 0.8958934545516968,
+                    "accepted": true
+                },
+                {
+                    "reference": "S2",
+                    "chunk_id": "520ead34c38bef8da7e883627adf3fc0071a481726a898b89d15bb18cbbbafa6",
+                    "text": "multi factor authentication - Policy\nMulti-factor authentication is mandatory for all employee accounts.",
+                    "source": "multi_factor_authentication.md",
+                    "department": "IT",
+                    "section": "Policy",
+                    "similarity": 0.8097511529922485,
+                    "accepted": true
+                },
+                {
+                    "reference": "S3",
+                    "chunk_id": "d7c5e85f36d26742a5f20bfa999b91bb15d0bf83b489b334ccf7dfadf89a30d7",
+                    "text": "password security - Procedure\nUse the approved password management system and never share passwords.",
+                    "source": "password_security.md",
+                    "department": "IT",
+                    "section": "Procedure",
+                    "similarity": 0.7823416590690613,
+                    "accepted": false
+                },
+                {
+                    "reference": "S4",
+                    "chunk_id": "858c9a90d733fd66c8d4b0fff59232352dd7835a3b2bea70cde47cb2e30d087f",
+                    "text": "device security - Policy\nCompany laptops must automatically lock after 5 minutes of inactivity.",
+                    "source": "device_security.md",
+                    "department": "IT",
+                    "section": "Policy",
+                    "similarity": 0.7684076428413391,
+                    "accepted": false
+                }
+            ],
+            "cited_sources": [
+                {
+                    "reference": "S1",
+                    "chunk_id": "e2ec7b62d5dff283c3efcabf413d2200e35a2225b18d3b3cfd6bea72c3dc040b",
+                    "text": "password security - Policy\nEmployee passwords must contain at least 12 characters.",
+                    "source": "password_security.md",
+                    "department": "IT",
+                    "section": "Policy",
+                    "similarity": 0.8958934545516968,
+                    "accepted": true
+                }
+            ],
+            "generation_called": true,
+            "citation_references_valid": true,
+            "execution_seconds": 1.078,
+            "test_id": 7,
+            "expected_source": "password_security.md",
+            "expected_pattern": "\\b12\\b",
+            "expected_status": "answered",
+            "test_passed": true
+        },
+        {
+            "query": "Is multi-factor authentication mandatory for employee accounts?",
+            "answer": "Yes, multi-factor authentication is mandatory for all employee accounts. [520ead34c38bef8da7e883627adf3fc0071a481726a898b89d15bb18cbbbafa6]",
+            "status": "answered",
+            "threshold": 0.8,
+            "retrieved_chunks": [
+                {
+                    "reference": "S1",
+                    "chunk_id": "520ead34c38bef8da7e883627adf3fc0071a481726a898b89d15bb18cbbbafa6",
+                    "text": "multi factor authentication - Policy\nMulti-factor authentication is mandatory for all employee accounts.",
+                    "source": "multi_factor_authentication.md",
+                    "department": "IT",
+                    "section": "Policy",
+                    "similarity": 0.9177566766738892,
+                    "accepted": true
+                },
+                {
+                    "reference": "S2",
+                    "chunk_id": "e2ec7b62d5dff283c3efcabf413d2200e35a2225b18d3b3cfd6bea72c3dc040b",
+                    "text": "password security - Policy\nEmployee passwords must contain at least 12 characters.",
+                    "source": "password_security.md",
+                    "department": "IT",
+                    "section": "Policy",
+                    "similarity": 0.8126659393310547,
+                    "accepted": true
+                },
+                {
+                    "reference": "S3",
+                    "chunk_id": "dd8bf1c82c619a8e4eadc3174f9438a2f4d087e83fccb899f9f247b68c8d44b9",
+                    "text": "multi factor authentication - Procedure\nRegister an approved authentication application through the IT portal.",
+                    "source": "multi_factor_authentication.md",
+                    "department": "IT",
+                    "section": "Procedure",
+                    "similarity": 0.7913513779640198,
+                    "accepted": false
+                },
+                {
+                    "reference": "S4",
+                    "chunk_id": "f33c916aa35e941ef5402c29bf188480c6f7b4b669cb358e04556bf38f5c810b",
+                    "text": "working hours - Procedure\nEmployees must record their attendance using the attendance portal.",
+                    "source": "working_hours.md",
+                    "department": "HR",
+                    "section": "Procedure",
+                    "similarity": 0.7545169591903687,
+                    "accepted": false
+                }
+            ],
+            "cited_sources": [
+                {
+                    "reference": "S1",
+                    "chunk_id": "520ead34c38bef8da7e883627adf3fc0071a481726a898b89d15bb18cbbbafa6",
+                    "text": "multi factor authentication - Policy\nMulti-factor authentication is mandatory for all employee accounts.",
+                    "source": "multi_factor_authentication.md",
+                    "department": "IT",
+                    "section": "Policy",
+                    "similarity": 0.9177566766738892,
+                    "accepted": true
+                }
+            ],
+            "generation_called": true,
+            "citation_references_valid": true,
+            "execution_seconds": 4.6004,
+            "test_id": 8,
+            "expected_source": "multi_factor_authentication.md",
+            "expected_pattern": "\\b(mandatory|required|yes)\\b",
+            "expected_status": "answered",
+            "test_passed": true
+        },
+        {
+            "query": "Within how much time must security incidents be reported?",
+            "answer": "Security incidents must be reported within 1 hour of discovery. [eaa7346ea1e44f5b678d0e8f721fdbf1ff466525dba480500019ab9aa21faee5]",
+            "status": "answered",
+            "threshold": 0.8,
+            "retrieved_chunks": [
+                {
+                    "reference": "S1",
+                    "chunk_id": "eaa7346ea1e44f5b678d0e8f721fdbf1ff466525dba480500019ab9aa21faee5",
+                    "text": "incident reporting - Policy\nSecurity incidents must be reported within 1 hour of discovery.",
+                    "source": "incident_reporting.md",
+                    "department": "IT",
+                    "section": "Policy",
+                    "similarity": 0.9397022724151611,
+                    "accepted": true
+                },
+                {
+                    "reference": "S2",
+                    "chunk_id": "71623c2ae38d368dc0317b0f6025e303e9f6dbe4e9d36bf11377cdaa800e5e39",
+                    "text": "incident reporting - Procedure\nContact the IT security helpdesk and provide incident details.",
+                    "source": "incident_reporting.md",
+                    "department": "IT",
+                    "section": "Procedure",
+                    "similarity": 0.8563847541809082,
+                    "accepted": true
+                },
+                {
+                    "reference": "S3",
+                    "chunk_id": "ec3253599c8caa69b893d2f51f0e3970464e82876036a1c8814692bf88fe2c7b",
+                    "text": "expense reimbursement - Policy\nExpense claims must be submitted within 30 days of the expense date.",
+                    "source": "expense_reimbursement.md",
+                    "department": "HR",
+                    "section": "Policy",
+                    "similarity": 0.7956537008285522,
+                    "accepted": false
+                },
+                {
+                    "reference": "S4",
+                    "chunk_id": "858c9a90d733fd66c8d4b0fff59232352dd7835a3b2bea70cde47cb2e30d087f",
+                    "text": "device security - Policy\nCompany laptops must automatically lock after 5 minutes of inactivity.",
+                    "source": "device_security.md",
+                    "department": "IT",
+                    "section": "Policy",
+                    "similarity": 0.7854406833648682,
+                    "accepted": false
+                }
+            ],
+            "cited_sources": [
+                {
+                    "reference": "S1",
+                    "chunk_id": "eaa7346ea1e44f5b678d0e8f721fdbf1ff466525dba480500019ab9aa21faee5",
+                    "text": "incident reporting - Policy\nSecurity incidents must be reported within 1 hour of discovery.",
+                    "source": "incident_reporting.md",
+                    "department": "IT",
+                    "section": "Policy",
+                    "similarity": 0.9397022724151611,
+                    "accepted": true
+                }
+            ],
+            "generation_called": true,
+            "citation_references_valid": true,
+            "execution_seconds": 2.364,
+            "test_id": 9,
+            "expected_source": "incident_reporting.md",
+            "expected_pattern": "\\b(1|one|an)\\s+hour\\b|\\b60\\s+minutes\\b",
+            "expected_status": "answered",
+            "test_passed": true
+        },
+        {
+            "query": "What software may employees install on company devices?",
+            "answer": "Employees are permitted to install only software that has been approved by the IT department on company devices. [b076ceb74f1e655ce126e37e33c91a7a346197f72949cefdb9fe293e06ba9ad9]",
+            "status": "answered",
+            "threshold": 0.8,
+            "retrieved_chunks": [
+                {
+                    "reference": "S1",
+                    "chunk_id": "b076ceb74f1e655ce126e37e33c91a7a346197f72949cefdb9fe293e06ba9ad9",
+                    "text": "software installation - Policy\nEmployees may install only IT-approved software on company devices.",
+                    "source": "software_installation.md",
+                    "department": "IT",
+                    "section": "Policy",
+                    "similarity": 0.9152671694755554,
+                    "accepted": true
+                },
+                {
+                    "reference": "S2",
+                    "chunk_id": "01143c1ff5a32e1ab0fe42e2242448e2f5188c4c3956187bde7c79dca8a6d07c",
+                    "text": "software installation - Procedure\nSubmit software installation requests through the IT service portal.",
+                    "source": "software_installation.md",
+                    "department": "IT",
+                    "section": "Procedure",
+                    "similarity": 0.7979936003684998,
+                    "accepted": false
+                },
+                {
+                    "reference": "S3",
+                    "chunk_id": "11ada05a4a9f9b307c40bfe5114ce55a179737f76797ce3e29b9ab7967de5fac",
+                    "text": "remote work - Policy\nEmployees may work remotely up to 2 days per week.",
+                    "source": "remote_work.md",
+                    "department": "HR",
+                    "section": "Policy",
+                    "similarity": 0.782763659954071,
+                    "accepted": false
+                },
+                {
+                    "reference": "S4",
+                    "chunk_id": "858c9a90d733fd66c8d4b0fff59232352dd7835a3b2bea70cde47cb2e30d087f",
+                    "text": "device security - Policy\nCompany laptops must automatically lock after 5 minutes of inactivity.",
+                    "source": "device_security.md",
+                    "department": "IT",
+                    "section": "Policy",
+                    "similarity": 0.7674911022186279,
+                    "accepted": false
+                }
+            ],
+            "cited_sources": [
+                {
+                    "reference": "S1",
+                    "chunk_id": "b076ceb74f1e655ce126e37e33c91a7a346197f72949cefdb9fe293e06ba9ad9",
+                    "text": "software installation - Policy\nEmployees may install only IT-approved software on company devices.",
+                    "source": "software_installation.md",
+                    "department": "IT",
+                    "section": "Policy",
+                    "similarity": 0.9152671694755554,
+                    "accepted": true
+                }
+            ],
+            "generation_called": true,
+            "citation_references_valid": true,
+            "execution_seconds": 2.1593,
+            "test_id": 10,
+            "expected_source": "software_installation.md",
+            "expected_pattern": "\\b(?:IT[- ]approved|approved by (?:the )?IT(?: department)?)\\b",
+            "expected_status": "answered",
+            "test_passed": true
+        },
+        {
+            "query": "How frequently must critical company data be backed up?",
+            "answer": "Critical company data must be backed up on a daily basis. [3d30ac5f2362792e34206f214172e31186ffb9f46b448e2ebd0bfe09ab3f691a]",
+            "status": "answered",
+            "threshold": 0.8,
+            "retrieved_chunks": [
+                {
+                    "reference": "S1",
+                    "chunk_id": "3d30ac5f2362792e34206f214172e31186ffb9f46b448e2ebd0bfe09ab3f691a",
+                    "text": "data backup - Policy\nCritical company data must be backed up daily.",
+                    "source": "data_backup.md",
+                    "department": "IT",
+                    "section": "Policy",
+                    "similarity": 0.9128808379173279,
+                    "accepted": true
+                },
+                {
+                    "reference": "S2",
+                    "chunk_id": "ac8bb36e4bc48fb01301c979e97d7703664c60d67790d4e966758ecc23b25176",
+                    "text": "data backup - Procedure\nUse the approved company backup system and verify backup completion.",
+                    "source": "data_backup.md",
+                    "department": "IT",
+                    "section": "Procedure",
+                    "similarity": 0.8330909013748169,
+                    "accepted": true
+                },
+                {
+                    "reference": "S3",
+                    "chunk_id": "858c9a90d733fd66c8d4b0fff59232352dd7835a3b2bea70cde47cb2e30d087f",
+                    "text": "device security - Policy\nCompany laptops must automatically lock after 5 minutes of inactivity.",
+                    "source": "device_security.md",
+                    "department": "IT",
+                    "section": "Policy",
+                    "similarity": 0.7619016170501709,
+                    "accepted": false
+                },
+                {
+                    "reference": "S4",
+                    "chunk_id": "eaa7346ea1e44f5b678d0e8f721fdbf1ff466525dba480500019ab9aa21faee5",
+                    "text": "incident reporting - Policy\nSecurity incidents must be reported within 1 hour of discovery.",
+                    "source": "incident_reporting.md",
+                    "department": "IT",
+                    "section": "Policy",
+                    "similarity": 0.7514827847480774,
+                    "accepted": false
+                }
+            ],
+            "cited_sources": [
+                {
+                    "reference": "S1",
+                    "chunk_id": "3d30ac5f2362792e34206f214172e31186ffb9f46b448e2ebd0bfe09ab3f691a",
+                    "text": "data backup - Policy\nCritical company data must be backed up daily.",
+                    "source": "data_backup.md",
+                    "department": "IT",
+                    "section": "Policy",
+                    "similarity": 0.9128808379173279,
+                    "accepted": true
+                }
+            ],
+            "generation_called": true,
+            "citation_references_valid": true,
+            "execution_seconds": 0.7846,
+            "test_id": 11,
+            "expected_source": "data_backup.md",
+            "expected_pattern": "\\b(daily|every day|once a day)\\b",
+            "expected_status": "answered",
+            "test_passed": true
+        },
+        {
+            "query": "After how many minutes of inactivity must company laptops automatically lock?",
+            "answer": "Company laptops are required to automatically lock after 5 minutes of inactivity. [858c9a90d733fd66c8d4b0fff59232352dd7835a3b2bea70cde47cb2e30d087f]",
+            "status": "answered",
+            "threshold": 0.8,
+            "retrieved_chunks": [
+                {
+                    "reference": "S1",
+                    "chunk_id": "858c9a90d733fd66c8d4b0fff59232352dd7835a3b2bea70cde47cb2e30d087f",
+                    "text": "device security - Policy\nCompany laptops must automatically lock after 5 minutes of inactivity.",
+                    "source": "device_security.md",
+                    "department": "IT",
+                    "section": "Policy",
+                    "similarity": 0.923097550868988,
+                    "accepted": true
+                },
+                {
+                    "reference": "S2",
+                    "chunk_id": "ce6925ef8b04d82eb0ab791f1132e34128dd02e3c728007684564e9ea4e14805",
+                    "text": "device security - Procedure\nEnable automatic screen locking and lock devices manually when unattended.",
+                    "source": "device_security.md",
+                    "department": "IT",
+                    "section": "Procedure",
+                    "similarity": 0.7956573367118835,
+                    "accepted": false
+                },
+                {
+                    "reference": "S3",
+                    "chunk_id": "e2ec7b62d5dff283c3efcabf413d2200e35a2225b18d3b3cfd6bea72c3dc040b",
+                    "text": "password security - Policy\nEmployee passwords must contain at least 12 characters.",
+                    "source": "password_security.md",
+                    "department": "IT",
+                    "section": "Policy",
+                    "similarity": 0.7719749212265015,
+                    "accepted": false
+                },
+                {
+                    "reference": "S4",
+                    "chunk_id": "f33c916aa35e941ef5402c29bf188480c6f7b4b669cb358e04556bf38f5c810b",
+                    "text": "working hours - Procedure\nEmployees must record their attendance using the attendance portal.",
+                    "source": "working_hours.md",
+                    "department": "HR",
+                    "section": "Procedure",
+                    "similarity": 0.7508699893951416,
+                    "accepted": false
+                }
+            ],
+            "cited_sources": [
+                {
+                    "reference": "S1",
+                    "chunk_id": "858c9a90d733fd66c8d4b0fff59232352dd7835a3b2bea70cde47cb2e30d087f",
+                    "text": "device security - Policy\nCompany laptops must automatically lock after 5 minutes of inactivity.",
+                    "source": "device_security.md",
+                    "department": "IT",
+                    "section": "Policy",
+                    "similarity": 0.923097550868988,
+                    "accepted": true
+                }
+            ],
+            "generation_called": true,
+            "citation_references_valid": true,
+            "execution_seconds": 1.2402,
+            "test_id": 12,
+            "expected_source": "device_security.md",
+            "expected_pattern": "\\b(5|five)\\b",
+            "expected_status": "answered",
+            "test_passed": true
+        },
+        {
+            "query": "What is the boiling point of pure water at sea level?",
+            "answer": "I don't know. The supplied policies do not contain sufficient information.",
+            "status": "below_threshold",
+            "threshold": 0.8,
+            "retrieved_chunks": [
+                {
+                    "reference": "S1",
+                    "chunk_id": "8578e7aef8cd25580444496d03e0a24133ed7cc20a4fc97e079413702ec73791",
+                    "text": "annual leave - Policy\nFull-time employees receive 18 days of paid annual leave per calendar year.",
+                    "source": "annual_leave.md",
+                    "department": "HR",
+                    "section": "Policy",
+                    "similarity": 0.6557561159133911,
+                    "accepted": false
+                },
+                {
+                    "reference": "S2",
+                    "chunk_id": "2095983b1515a4ccdd435f4e382d9d17a7a7d67eb4062bb9860c433982007519",
+                    "text": "sick leave - Policy\nEmployees receive 10 days of paid sick leave per calendar year.",
+                    "source": "sick_leave.md",
+                    "department": "HR",
+                    "section": "Policy",
+                    "similarity": 0.6406274437904358,
+                    "accepted": false
+                },
+                {
+                    "reference": "S3",
+                    "chunk_id": "eaa7346ea1e44f5b678d0e8f721fdbf1ff466525dba480500019ab9aa21faee5",
+                    "text": "incident reporting - Policy\nSecurity incidents must be reported within 1 hour of discovery.",
+                    "source": "incident_reporting.md",
+                    "department": "IT",
+                    "section": "Policy",
+                    "similarity": 0.6392392516136169,
+                    "accepted": false
+                },
+                {
+                    "reference": "S4",
+                    "chunk_id": "06c9213b71b2a2c1258f44332e963a9009ffea4696ae3f963f766e7693328739",
+                    "text": "employee onboarding - Procedure\nComplete the assigned training modules in the learning portal.",
+                    "source": "employee_onboarding.md",
+                    "department": "HR",
+                    "section": "Procedure",
+                    "similarity": 0.639144778251648,
+                    "accepted": false
+                }
+            ],
+            "cited_sources": [],
+            "generation_called": false,
+            "citation_references_valid": null,
+            "execution_seconds": 0.0398,
+            "test_id": 13,
+            "expected_source": null,
+            "expected_pattern": null,
+            "expected_status": "refused",
+            "test_passed": true
+        },
+        {
+            "query": "What is the salary band for senior software engineers?",
+            "answer": "I don't know. The supplied policies do not contain sufficient information.",
+            "status": "below_threshold",
+            "threshold": 0.8,
+            "retrieved_chunks": [
+                {
+                    "reference": "S1",
+                    "chunk_id": "849085d0cd3190b88c482014de04f1f95e17fd30760fa3da76eb9e01869b477d",
+                    "text": "working hours - Policy\nStandard working hours are 9 AM to 6 PM, Monday through Friday.",
+                    "source": "working_hours.md",
+                    "department": "HR",
+                    "section": "Policy",
+                    "similarity": 0.7178372144699097,
+                    "accepted": false
+                },
+                {
+                    "reference": "S2",
+                    "chunk_id": "8578e7aef8cd25580444496d03e0a24133ed7cc20a4fc97e079413702ec73791",
+                    "text": "annual leave - Policy\nFull-time employees receive 18 days of paid annual leave per calendar year.",
+                    "source": "annual_leave.md",
+                    "department": "HR",
+                    "section": "Policy",
+                    "similarity": 0.7124280333518982,
+                    "accepted": false
+                },
+                {
+                    "reference": "S3",
+                    "chunk_id": "01143c1ff5a32e1ab0fe42e2242448e2f5188c4c3956187bde7c79dca8a6d07c",
+                    "text": "software installation - Procedure\nSubmit software installation requests through the IT service portal.",
+                    "source": "software_installation.md",
+                    "department": "IT",
+                    "section": "Procedure",
+                    "similarity": 0.7088532447814941,
+                    "accepted": false
+                },
+                {
+                    "reference": "S4",
+                    "chunk_id": "11ada05a4a9f9b307c40bfe5114ce55a179737f76797ce3e29b9ab7967de5fac",
+                    "text": "remote work - Policy\nEmployees may work remotely up to 2 days per week.",
+                    "source": "remote_work.md",
+                    "department": "HR",
+                    "section": "Policy",
+                    "similarity": 0.7080820798873901,
+                    "accepted": false
+                }
+            ],
+            "cited_sources": [],
+            "generation_called": false,
+            "citation_references_valid": null,
+            "execution_seconds": 0.0311,
+            "test_id": 14,
+            "expected_source": null,
+            "expected_pattern": null,
+            "expected_status": "refused",
+            "test_passed": true
+        },
+        {
+            "query": "How many days of maternity leave do employees receive?",
+            "answer": "I don't know. The supplied policies do not contain sufficient information.",
+            "status": "insufficient_context",
+            "threshold": 0.8,
+            "retrieved_chunks": [
+                {
+                    "reference": "S1",
+                    "chunk_id": "2095983b1515a4ccdd435f4e382d9d17a7a7d67eb4062bb9860c433982007519",
+                    "text": "sick leave - Policy\nEmployees receive 10 days of paid sick leave per calendar year.",
+                    "source": "sick_leave.md",
+                    "department": "HR",
+                    "section": "Policy",
+                    "similarity": 0.81531822681427,
+                    "accepted": true
+                },
+                {
+                    "reference": "S2",
+                    "chunk_id": "8578e7aef8cd25580444496d03e0a24133ed7cc20a4fc97e079413702ec73791",
+                    "text": "annual leave - Policy\nFull-time employees receive 18 days of paid annual leave per calendar year.",
+                    "source": "annual_leave.md",
+                    "department": "HR",
+                    "section": "Policy",
+                    "similarity": 0.8060883283615112,
+                    "accepted": true
+                },
+                {
+                    "reference": "S3",
+                    "chunk_id": "11ada05a4a9f9b307c40bfe5114ce55a179737f76797ce3e29b9ab7967de5fac",
+                    "text": "remote work - Policy\nEmployees may work remotely up to 2 days per week.",
+                    "source": "remote_work.md",
+                    "department": "HR",
+                    "section": "Policy",
+                    "similarity": 0.7696842551231384,
+                    "accepted": false
+                },
+                {
+                    "reference": "S4",
+                    "chunk_id": "849085d0cd3190b88c482014de04f1f95e17fd30760fa3da76eb9e01869b477d",
+                    "text": "working hours - Policy\nStandard working hours are 9 AM to 6 PM, Monday through Friday.",
+                    "source": "working_hours.md",
+                    "department": "HR",
+                    "section": "Policy",
+                    "similarity": 0.7593758702278137,
+                    "accepted": false
+                }
+            ],
+            "cited_sources": [],
+            "generation_called": true,
+            "citation_references_valid": true,
+            "execution_seconds": 1.8905,
+            "test_id": 15,
+            "expected_source": null,
+            "expected_pattern": null,
+            "expected_status": "refused",
+            "test_passed": true
+        }
+    ]
+}

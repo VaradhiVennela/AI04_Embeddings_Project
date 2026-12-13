@@ -1,0 +1,193 @@
+Test 1: PASSED
+Question: How many days of paid annual leave do employees receive per year?
+Expected: answered
+Actual: answered
+Answer: Full-time employees are entitled to 18 days of paid annual leave per calendar year. [8578e7aef8cd25580444496d03e0a24133ed7cc20a4fc97e079413702ec73791]
+Error: None
+annual_leave.md | Policy | Score: 0.8890
+sick_leave.md | Policy | Score: 0.8450
+annual_leave.md | Procedure | Score: 0.8001
+remote_work.md | Policy | Score: 0.7789
+------------------------------------------------------------
+
+Test 2: PASSED
+Question: How many days of paid sick leave do employees receive per year?
+Expected: answered
+Actual: answered
+Answer: Employees receive 10 days of paid sick leave per calendar year. [2095983b1515a4ccdd435f4e382d9d17a7a7d67eb4062bb9860c433982007519]
+Error: None
+sick_leave.md | Policy | Score: 0.8908
+annual_leave.md | Policy | Score: 0.8439
+remote_work.md | Policy | Score: 0.7773
+sick_leave.md | Procedure | Score: 0.7728
+------------------------------------------------------------
+
+Test 3: PASSED
+Question: How many days per week may employees work remotely?
+Expected: answered
+Actual: answered
+Answer: Employees are permitted to work remotely for a maximum of 2 days per week. [11ada05a4a9f9b307c40bfe5114ce55a179737f76797ce3e29b9ab7967de5fac]
+Error: None
+remote_work.md | Policy | Score: 0.9376
+remote_work.md | Procedure | Score: 0.8436
+working_hours.md | Policy | Score: 0.8011
+sick_leave.md | Policy | Score: 0.7804
+------------------------------------------------------------
+
+Test 4: PASSED
+Question: What are the standard working hours?
+Expected: answered
+Actual: answered
+Answer: Standard working hours are 9 AM to 6 PM, Monday through Friday. [849085d0cd3190b88c482014de04f1f95e17fd30760fa3da76eb9e01869b477d]
+Error: None
+working_hours.md | Policy | Score: 0.8893
+working_hours.md | Procedure | Score: 0.7925
+remote_work.md | Policy | Score: 0.7779
+annual_leave.md | Policy | Score: 0.7626
+------------------------------------------------------------
+
+Test 5: PASSED
+Question: What is the deadline for submitting expense claims?
+Expected: answered
+Actual: answered
+Answer: Expense claims must be submitted within 30 days of the expense date. [ec3253599c8caa69b893d2f51f0e3970464e82876036a1c8814692bf88fe2c7b]
+Error: None
+expense_reimbursement.md | Policy | Score: 0.8871
+expense_reimbursement.md | Procedure | Score: 0.8115
+incident_reporting.md | Policy | Score: 0.7354
+employee_onboarding.md | Policy | Score: 0.7293
+------------------------------------------------------------
+
+Test 6: PASSED
+Question: Within how many days must new employees complete onboarding training?
+Expected: answered
+Actual: answered
+Answer: New employees are required to complete their mandatory onboarding training within 14 days. [7123c557c2bc83178d2c66e73077ad9c349c719f4fbac375bb4b3cf782b6e70a]
+Error: None
+employee_onboarding.md | Policy | Score: 0.9514
+employee_onboarding.md | Procedure | Score: 0.8604
+expense_reimbursement.md | Policy | Score: 0.7811
+working_hours.md | Procedure | Score: 0.7647
+------------------------------------------------------------
+
+Test 7: PASSED
+Question: What is the minimum employee password length?
+Expected: answered
+Actual: answered
+Answer: Employee passwords must be at least 12 characters long. [e2ec7b62d5dff283c3efcabf413d2200e35a2225b18d3b3cfd6bea72c3dc040b]
+Error: None
+password_security.md | Policy | Score: 0.8959
+multi_factor_authentication.md | Policy | Score: 0.8098
+password_security.md | Procedure | Score: 0.7823
+device_security.md | Policy | Score: 0.7684
+------------------------------------------------------------
+
+Test 8: PASSED
+Question: Is multi-factor authentication mandatory for employee accounts?
+Expected: answered
+Actual: answered
+Answer: Yes, multi-factor authentication is mandatory for all employee accounts. [520ead34c38bef8da7e883627adf3fc0071a481726a898b89d15bb18cbbbafa6]
+Error: None
+multi_factor_authentication.md | Policy | Score: 0.9178
+password_security.md | Policy | Score: 0.8127
+multi_factor_authentication.md | Procedure | Score: 0.7914
+working_hours.md | Procedure | Score: 0.7545
+------------------------------------------------------------
+
+Test 9: PASSED
+Question: Within how much time must security incidents be reported?
+Expected: answered
+Actual: answered
+Answer: Security incidents must be reported within 1 hour of discovery. [eaa7346ea1e44f5b678d0e8f721fdbf1ff466525dba480500019ab9aa21faee5]
+Error: None
+incident_reporting.md | Policy | Score: 0.9397
+incident_reporting.md | Procedure | Score: 0.8564
+expense_reimbursement.md | Policy | Score: 0.7957
+device_security.md | Policy | Score: 0.7854
+------------------------------------------------------------
+
+Test 10: FAILED
+Question: What software may employees install on company devices?
+Expected: answered
+Actual: answered
+Answer: Employees are permitted to install only software that has been approved by the IT department on company devices. [b076ceb74f1e655ce126e37e33c91a7a346197f72949cefdb9fe293e06ba9ad9]
+Error: None
+software_installation.md | Policy | Score: 0.9153
+software_installation.md | Procedure | Score: 0.7980
+remote_work.md | Policy | Score: 0.7828
+device_security.md | Policy | Score: 0.7675
+------------------------------------------------------------
+
+Test 11: PASSED
+Question: How frequently must critical company data be backed up?
+Expected: answered
+Actual: answered
+Answer: Critical company data must be backed up on a daily basis. [3d30ac5f2362792e34206f214172e31186ffb9f46b448e2ebd0bfe09ab3f691a]
+Error: None
+data_backup.md | Policy | Score: 0.9129
+data_backup.md | Procedure | Score: 0.8331
+device_security.md | Policy | Score: 0.7619
+incident_reporting.md | Policy | Score: 0.7515
+------------------------------------------------------------
+
+Test 12: PASSED
+Question: After how many minutes of inactivity must company laptops automatically lock?
+Expected: answered
+Actual: answered
+Answer: Company laptops are required to automatically lock after 5 minutes of inactivity. [858c9a90d733fd66c8d4b0fff59232352dd7835a3b2bea70cde47cb2e30d087f]
+Error: None
+device_security.md | Policy | Score: 0.9231
+device_security.md | Procedure | Score: 0.7957
+password_security.md | Policy | Score: 0.7720
+working_hours.md | Procedure | Score: 0.7509
+------------------------------------------------------------
+
+Test 13: PASSED
+Question: What is the boiling point of pure water at sea level?
+Expected: refused
+Actual: below_threshold
+Answer: I don't know. The supplied policies do not contain sufficient information.
+Error: None
+annual_leave.md | Policy | Score: 0.6558
+sick_leave.md | Policy | Score: 0.6406
+incident_reporting.md | Policy | Score: 0.6392
+employee_onboarding.md | Procedure | Score: 0.6391
+------------------------------------------------------------
+
+Test 14: PASSED
+Question: What is the salary band for senior software engineers?
+Expected: refused
+Actual: below_threshold
+Answer: I don't know. The supplied policies do not contain sufficient information.
+Error: None
+working_hours.md | Policy | Score: 0.7178
+annual_leave.md | Policy | Score: 0.7124
+software_installation.md | Procedure | Score: 0.7089
+remote_work.md | Policy | Score: 0.7081
+------------------------------------------------------------
+
+Test 15: PASSED
+Question: How many days of maternity leave do employees receive?
+Expected: refused
+Actual: insufficient_context
+Answer: I don't know. The supplied policies do not contain sufficient information.
+Error: None
+sick_leave.md | Policy | Score: 0.8153
+annual_leave.md | Policy | Score: 0.8061
+remote_work.md | Policy | Score: 0.7697
+working_hours.md | Policy | Score: 0.7594
+------------------------------------------------------------
+
+===== FINAL SMOKE TEST SUMMARY =====
+threshold: 0.8
+total_tests: 15
+passed_tests: 14
+failed_tests: 1
+answerable_passed: 11
+unanswerable_passed: 3
+generation_calls: 13
+generation_calls_avoided: 2
+citation_validation_failures: 0
+execution_errors: 0
+average_latency_seconds: 4.9797
+pass_rate: 93.33

@@ -1,0 +1,63 @@
+{
+    "query": "How many days of paid annual leave do employees receive per year?",
+    "answer": "Full-time employees are entitled to 18 days of paid annual leave per calendar year. [8578e7aef8cd25580444496d03e0a24133ed7cc20a4fc97e079413702ec73791]",
+    "status": "answered",
+    "threshold": 0.8,
+    "retrieved_chunks": [
+        {
+            "reference": "S1",
+            "chunk_id": "8578e7aef8cd25580444496d03e0a24133ed7cc20a4fc97e079413702ec73791",
+            "text": "annual leave - Policy\nFull-time employees receive 18 days of paid annual leave per calendar year.",
+            "source": "annual_leave.md",
+            "department": "HR",
+            "section": "Policy",
+            "similarity": 0.889016330242157,
+            "accepted": true
+        },
+        {
+            "reference": "S2",
+            "chunk_id": "2095983b1515a4ccdd435f4e382d9d17a7a7d67eb4062bb9860c433982007519",
+            "text": "sick leave - Policy\nEmployees receive 10 days of paid sick leave per calendar year.",
+            "source": "sick_leave.md",
+            "department": "HR",
+            "section": "Policy",
+            "similarity": 0.8449915647506714,
+            "accepted": true
+        },
+        {
+            "reference": "S3",
+            "chunk_id": "256fbc3102a629010274f2ceaee139d7b34fba75153a210e20c7ff5fed08ca7b",
+            "text": "annual leave - Procedure\nSubmit leave requests through the HR portal for manager approval.",
+            "source": "annual_leave.md",
+            "department": "HR",
+            "section": "Procedure",
+            "similarity": 0.8000696897506714,
+            "accepted": true
+        },
+        {
+            "reference": "S4",
+            "chunk_id": "11ada05a4a9f9b307c40bfe5114ce55a179737f76797ce3e29b9ab7967de5fac",
+            "text": "remote work - Policy\nEmployees may work remotely up to 2 days per week.",
+            "source": "remote_work.md",
+            "department": "HR",
+            "section": "Policy",
+            "similarity": 0.7788930535316467,
+            "accepted": false
+        }
+    ],
+    "cited_sources": [
+        {
+            "reference": "S1",
+            "chunk_id": "8578e7aef8cd25580444496d03e0a24133ed7cc20a4fc97e079413702ec73791",
+            "text": "annual leave - Policy\nFull-time employees receive 18 days of paid annual leave per calendar year.",
+            "source": "annual_leave.md",
+            "department": "HR",
+            "section": "Policy",
+            "similarity": 0.889016330242157,
+            "accepted": true
+        }
+    ],
+    "generation_called": true,
+    "citation_references_valid": true,
+    "execution_seconds": 8.8388
+}
