@@ -13,3 +13,5 @@ policy_chroma_db/
 *.bak
 *.tmp
 chunking_chroma_db/
+
+agent_memory_db/

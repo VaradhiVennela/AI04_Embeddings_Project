@@ -1,0 +1,140 @@
+{
+    "summary": {
+        "total_tests": 6,
+        "passed_tests": 6,
+        "failed_tests": 0,
+        "recent_turns": 2,
+        "summary_entries": 2,
+        "memory_threshold": 0.72,
+        "tests": {
+            "short_term_limit": true,
+            "running_summary": true,
+            "exact_memory_recall": true,
+            "new_session_empty": true,
+            "persistent_memory": true,
+            "semantic_memory_recall": true
+        }
+    },
+    "conversation": [
+        {
+            "query": "Remember The demo employee prefers concise answers.",
+            "action": "save_memory",
+            "answer": "Memory saved: The demo employee prefers concise answers.",
+            "recalled_memories": [],
+            "short_term_context": {
+                "running_summary": "",
+                "recent_turns": [
+                    {
+                        "user": "Remember The demo employee prefers concise answers.",
+                        "assistant": "Memory saved: The demo employee prefers concise answers."
+                    }
+                ]
+            }
+        },
+        {
+            "query": "Remember The demo employee uses Windows for Python labs.",
+            "action": "save_memory",
+            "answer": "Memory saved: The demo employee uses Windows for Python labs.",
+            "recalled_memories": [],
+            "short_term_context": {
+                "running_summary": "",
+                "recent_turns": [
+                    {
+                        "user": "Remember The demo employee prefers concise answers.",
+                        "assistant": "Memory saved: The demo employee prefers concise answers."
+                    },
+                    {
+                        "user": "Remember The demo employee uses Windows for Python labs.",
+                        "assistant": "Memory saved: The demo employee uses Windows for Python labs."
+                    }
+                ]
+            }
+        },
+        {
+            "query": "Recall The demo employee prefers concise answers.",
+            "action": "recall_memory",
+            "answer": "The demo employee prefers concise answers.\nThe demo employee uses Windows for Python labs.",
+            "recalled_memories": [
+                {
+                    "memory_id": "e07068e19c9e95447b161a5ee17cd1010a9ffe34769c371191f784f5e2a5a097",
+                    "fact": "The demo employee prefers concise answers.",
+                    "similarity": 1.0
+                },
+                {
+                    "memory_id": "79d12b41ada364b0a58372ca4de83beefbf37582b77dbb62d1172a63352244fe",
+                    "fact": "The demo employee uses Windows for Python labs.",
+                    "similarity": 0.8151
+                }
+            ],
+            "short_term_context": {
+                "running_summary": "User: Remember The demo employee prefers concise answers. | Agent: Memory saved: The demo employee prefers concise answers.",
+                "recent_turns": [
+                    {
+                        "user": "Remember The demo employee uses Windows for Python labs.",
+                        "assistant": "Memory saved: The demo employee uses Windows for Python labs."
+                    },
+                    {
+                        "user": "Recall The demo employee prefers concise answers.",
+                        "assistant": "The demo employee prefers concise answers.\nThe demo employee uses Windows for Python labs."
+                    }
+                ]
+            }
+        },
+        {
+            "query": "Recall The demo employee uses Windows for Python labs.",
+            "action": "recall_memory",
+            "answer": "The demo employee uses Windows for Python labs.\nThe demo employee prefers concise answers.",
+            "recalled_memories": [
+                {
+                    "memory_id": "79d12b41ada364b0a58372ca4de83beefbf37582b77dbb62d1172a63352244fe",
+                    "fact": "The demo employee uses Windows for Python labs.",
+                    "similarity": 1.0
+                },
+                {
+                    "memory_id": "e07068e19c9e95447b161a5ee17cd1010a9ffe34769c371191f784f5e2a5a097",
+                    "fact": "The demo employee prefers concise answers.",
+                    "similarity": 0.8151
+                }
+            ],
+            "short_term_context": {
+                "running_summary": "User: Remember The demo employee prefers concise answers. | Agent: Memory saved: The demo employee prefers concise answers.\nUser: Remember The demo employee uses Windows for Python labs. | Agent: Memory saved: The demo employee uses Windows for Python labs.",
+                "recent_turns": [
+                    {
+                        "user": "Recall The demo employee prefers concise answers.",
+                        "assistant": "The demo employee prefers concise answers.\nThe demo employee uses Windows for Python labs."
+                    },
+                    {
+                        "user": "Recall The demo employee uses Windows for Python labs.",
+                        "assistant": "The demo employee uses Windows for Python labs.\nThe demo employee prefers concise answers."
+                    }
+                ]
+            }
+        }
+    ],
+    "running_summary": "User: Remember The demo employee prefers concise answers. | Agent: Memory saved: The demo employee prefers concise answers.\nUser: Remember The demo employee uses Windows for Python labs. | Agent: Memory saved: The demo employee uses Windows for Python labs.",
+    "persistent_recall": [
+        {
+            "memory_id": "e07068e19c9e95447b161a5ee17cd1010a9ffe34769c371191f784f5e2a5a097",
+            "fact": "The demo employee prefers concise answers.",
+            "similarity": 1.0
+        },
+        {
+            "memory_id": "79d12b41ada364b0a58372ca4de83beefbf37582b77dbb62d1172a63352244fe",
+            "fact": "The demo employee uses Windows for Python labs.",
+            "similarity": 0.8151
+        }
+    ],
+    "semantic_recall_query": "What response style does the demo employee prefer?",
+    "semantic_recall_results": [
+        {
+            "memory_id": "e07068e19c9e95447b161a5ee17cd1010a9ffe34769c371191f784f5e2a5a097",
+            "fact": "The demo employee prefers concise answers.",
+            "similarity": 0.9126
+        },
+        {
+            "memory_id": "79d12b41ada364b0a58372ca4de83beefbf37582b77dbb62d1172a63352244fe",
+            "fact": "The demo employee uses Windows for Python labs.",
+            "similarity": 0.8262
+        }
+    ]
+}
