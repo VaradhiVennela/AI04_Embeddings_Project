@@ -1,0 +1,79 @@
+{
+    "summary": {
+        "total_tests": 3,
+        "passed_tests": 3,
+        "failed_tests": 0
+    },
+    "results": [
+        {
+            "test_id": 1,
+            "query": "How many days of paid annual leave do employees receive per year?",
+            "expected_workers": [
+                "researcher"
+            ],
+            "actual_workers": [
+                "researcher"
+            ],
+            "routing_passed": true,
+            "source_passed": true,
+            "math_passed": true,
+            "final_answer": "Research findings:\nSource: annual_leave.md\nannual leave - Policy\nFull-time employees receive 18 days of paid annual leave per calendar year.\n\nSource: sick_leave.md\nsick leave - Policy\nEmployees receive 10 days of paid sick leave per calendar year.\n\nSource: annual_leave.md\nannual leave - Procedure\nSubmit leave requests through the HR portal for manager approval.",
+            "trajectory": [
+                "Planned workers: ['researcher']",
+                "Supervisor selected: researcher",
+                "Researcher retrieved 3 chunks",
+                "Supervisor selected: finish",
+                "Supervisor combined worker results."
+            ],
+            "passed": true
+        },
+        {
+            "test_id": 2,
+            "query": "Calculate 24 * 7",
+            "expected_workers": [
+                "math"
+            ],
+            "actual_workers": [
+                "math"
+            ],
+            "routing_passed": true,
+            "source_passed": true,
+            "math_passed": true,
+            "final_answer": "Calculation: 24 * 7 = 168",
+            "trajectory": [
+                "Planned workers: ['math']",
+                "Supervisor selected: math",
+                "Math worker completed: 24 * 7 = 168",
+                "Supervisor selected: finish",
+                "Supervisor combined worker results."
+            ],
+            "passed": true
+        },
+        {
+            "test_id": 3,
+            "query": "What is the minimum employee password length? Calculate 12 * 2",
+            "expected_workers": [
+                "researcher",
+                "math"
+            ],
+            "actual_workers": [
+                "researcher",
+                "math"
+            ],
+            "routing_passed": true,
+            "source_passed": true,
+            "math_passed": true,
+            "final_answer": "Research findings:\nSource: password_security.md\npassword security - Policy\nEmployee passwords must contain at least 12 characters.\n\nSource: multi_factor_authentication.md\nmulti factor authentication - Policy\nMulti-factor authentication is mandatory for all employee accounts.\n\nCalculation: 12 * 2 = 24",
+            "trajectory": [
+                "Planned workers: ['researcher', 'math']",
+                "Supervisor selected: researcher",
+                "Researcher retrieved 2 chunks",
+                "Supervisor selected: math",
+                "Math worker completed: 12 * 2 = 24",
+                "Supervisor selected: finish",
+                "Supervisor combined worker results."
+            ],
+            "passed": true
+        }
+    ]
+}
