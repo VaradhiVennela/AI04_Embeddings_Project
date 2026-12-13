@@ -15,3 +15,5 @@ policy_chroma_db/
 chunking_chroma_db/
 
 agent_memory_db/
+
+outputs/ai05_activity_05_checkpoint.json
