@@ -1,0 +1,122 @@
+{
+    "summary": {
+        "total_tests": 5,
+        "tool_selection_accuracy": 100.0,
+        "argument_accuracy": 100.0,
+        "answer_accuracy": 60.0,
+        "passed_tests": 3,
+        "failed_tests": 2
+    },
+    "results": [
+        {
+            "test_id": 1,
+            "input": "Remember The employee prefers Python.",
+            "expected_tool": "save_fact",
+            "expected_args": {
+                "fact": "The employee prefers Python."
+            },
+            "actual_calls": [
+                {
+                    "tool": "save_fact",
+                    "arguments": {
+                        "fact": "The employee prefers Python."
+                    }
+                }
+            ],
+            "expected_answer": "Memory saved: The employee prefers Python.",
+            "actual_answer": "Memory saved: The employee prefers Python.",
+            "tool_correct": true,
+            "arguments_correct": true,
+            "answer_correct": true,
+            "passed": true
+        },
+        {
+            "test_id": 2,
+            "input": "Remember The employee drinks black coffee.",
+            "expected_tool": "save_fact",
+            "expected_args": {
+                "fact": "The employee drinks black coffee."
+            },
+            "actual_calls": [
+                {
+                    "tool": "save_fact",
+                    "arguments": {
+                        "fact": "The employee drinks black coffee."
+                    }
+                }
+            ],
+            "expected_answer": "Memory saved: The employee drinks black coffee.",
+            "actual_answer": "Memory saved: The employee drinks black coffee.",
+            "tool_correct": true,
+            "arguments_correct": true,
+            "answer_correct": true,
+            "passed": true
+        },
+        {
+            "test_id": 3,
+            "input": "Recall The employee prefers Python.",
+            "expected_tool": "recall",
+            "expected_args": {
+                "query": "The employee prefers Python."
+            },
+            "actual_calls": [
+                {
+                    "tool": "recall",
+                    "arguments": {
+                        "query": "The employee prefers Python."
+                    }
+                }
+            ],
+            "expected_answer": "The employee prefers Python.",
+            "actual_answer": "The employee prefers Python.\nThe employee drinks black coffee.",
+            "tool_correct": true,
+            "arguments_correct": true,
+            "answer_correct": false,
+            "passed": false
+        },
+        {
+            "test_id": 4,
+            "input": "Recall What beverage does the employee drink?",
+            "expected_tool": "recall",
+            "expected_args": {
+                "query": "What beverage does the employee drink?"
+            },
+            "actual_calls": [
+                {
+                    "tool": "recall",
+                    "arguments": {
+                        "query": "What beverage does the employee drink?"
+                    }
+                }
+            ],
+            "expected_answer": "The employee drinks black coffee.",
+            "actual_answer": "The employee drinks black coffee.\nThe employee prefers Python.",
+            "tool_correct": true,
+            "arguments_correct": true,
+            "answer_correct": false,
+            "passed": false
+        },
+        {
+            "test_id": 5,
+            "input": "Recall What is the boiling point of water?",
+            "expected_tool": "recall",
+            "expected_args": {
+                "query": "What is the boiling point of water?"
+            },
+            "actual_calls": [
+                {
+                    "tool": "recall",
+                    "arguments": {
+                        "query": "What is the boiling point of water?"
+                    }
+                }
+            ],
+            "expected_answer": "No relevant stored memory found.",
+            "actual_answer": "No relevant stored memory found.",
+            "tool_correct": true,
+            "arguments_correct": true,
+            "answer_correct": true,
+            "passed": true
+        }
+    ]
+}
