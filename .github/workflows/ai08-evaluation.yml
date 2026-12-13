@@ -1,0 +1,52 @@
+
+name: AI08 Evaluation and Red Team CI
+
+on:
+  push:
+    branches: [main]
+
+  pull_request:
+    branches: [main]
+
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  evaluate:
+
+    runs-on: ubuntu-latest
+
+    timeout-minutes: 10
+
+    steps:
+
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Install evaluation dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install pytest pydantic google-genai
+
+      - name: Create output directory
+        run: mkdir -p outputs
+
+      - name: Run evaluation and red-team suite
+        run: |
+          python -m pytest tests/test_ai08_eval_suite.py -v -s --junitxml=outputs/ai08_ci_results.xml
+
+      - name: Upload evaluation evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ai08-evaluation-report
+          path: |
+            outputs/ai08_final_ci_report.json
+            outputs/ai08_ci_results.xml

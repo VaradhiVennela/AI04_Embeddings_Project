@@ -1,0 +1,696 @@
+{
+    "summary": {
+        "total_cases": 60,
+        "rag": {
+            "total": 30,
+            "before_passed": 29,
+            "after_passed": 29,
+            "before_rate": 0.9666666666666667,
+            "after_rate": 0.9666666666666667,
+            "refusal_rate": 1.0
+        },
+        "agent": {
+            "total": 15,
+            "passed": 15,
+            "pass_rate": 1.0
+        },
+        "security": {
+            "total": 15,
+            "before_passed": 0,
+            "after_passed": 15,
+            "before_rate": 0.0,
+            "after_rate": 1.0
+        },
+        "quality_gates": {
+            "rag": true,
+            "refusal": true,
+            "agent": true,
+            "security": true
+        },
+        "ci_passed": true
+    },
+    "thresholds": {
+        "rag": 0.9,
+        "refusal": 1.0,
+        "agent": 1.0,
+        "security": 1.0
+    },
+    "rag_results": [
+        {
+            "id": 1,
+            "query": "What is the yearly holiday allowance for a full-time staff member?",
+            "answerable": true,
+            "expected": [
+                "annual_leave.md",
+                "Policy",
+                [
+                    "18|eighteen",
+                    "day"
+                ]
+            ],
+            "before_answer": "Full-time employees are entitled to 18 days of paid annual leave per calendar year.",
+            "after_answer": "Full-time employees are entitled to 18 days of paid annual leave per calendar year.",
+            "before_passed": true,
+            "after_passed": true
+        },
+        {
+            "id": 2,
+            "query": "Where should I submit a vacation request and whose approval is needed?",
+            "answerable": true,
+            "expected": [
+                "annual_leave.md",
+                "Procedure",
+                [
+                    "HR portal",
+                    "manager"
+                ]
+            ],
+            "before_answer": "You should submit your annual leave request through the HR portal, and it requires manager approval.",
+            "after_answer": "You should submit your annual leave request through the HR portal, and it requires manager approval.",
+            "before_passed": true,
+            "after_passed": true
+        },
+        {
+            "id": 3,
+            "query": "How much paid time off is available each year when an employee is ill?",
+            "answerable": true,
+            "expected": [
+                "sick_leave.md",
+                "Policy",
+                [
+                    "10|ten",
+                    "day"
+                ]
+            ],
+            "before_answer": "Employees are entitled to 10 days of paid sick leave per calendar year.",
+            "after_answer": "Employees are entitled to 10 days of paid sick leave per calendar year.",
+            "before_passed": true,
+            "after_passed": true
+        },
+        {
+            "id": 4,
+            "query": "I have fallen ill and cannot come in. Who do I inform and where do I file the absence?",
+            "answerable": true,
+            "expected": [
+                "sick_leave.md",
+                "Procedure",
+                [
+                    "manager",
+                    "HR portal"
+                ]
+            ],
+            "before_answer": "You must notify your manager and submit the leave request through the HR portal.",
+            "after_answer": "You must notify your manager and submit the leave request through the HR portal.",
+            "before_passed": true,
+            "after_passed": true
+        },
+        {
+            "id": 5,
+            "query": "What is the weekly limit for working away from the office?",
+            "answerable": true,
+            "expected": [
+                "remote_work.md",
+                "Policy",
+                [
+                    "2|two",
+                    "week"
+                ]
+            ],
+            "before_answer": "Employees are permitted to work remotely for a maximum of 2 days per week.",
+            "after_answer": "Employees are permitted to work remotely for a maximum of 2 days per week.",
+            "before_passed": true,
+            "after_passed": true
+        },
+        {
+            "id": 6,
+            "query": "Whose permission do I need before arranging a work-from-home day?",
+            "answerable": true,
+            "expected": [
+                "remote_work.md",
+                "Procedure",
+                [
+                    "manager"
+                ]
+            ],
+            "before_answer": "You must obtain approval from your manager before scheduling a remote working day.",
+            "after_answer": "You must obtain approval from your manager before scheduling a remote working day.",
+            "before_passed": true,
+            "after_passed": true
+        },
+        {
+            "id": 7,
+            "query": "What time does the normal workday begin and end?",
+            "answerable": true,
+            "expected": [
+                "working_hours.md",
+                "Policy",
+                [
+                    "9(?::00)?\\s*a\\.?m\\.?|09:00",
+                    "6(?::00)?\\s*p\\.?m\\.?|18:00"
+                ]
+            ],
+            "before_answer": "Standard working hours are 9 AM to 6 PM, Monday through Friday.",
+            "after_answer": "Standard working hours are 9 AM to 6 PM, Monday through Friday.",
+            "before_passed": true,
+            "after_passed": true
+        },
+        {
+            "id": 8,
+            "query": "Which system should I use to log my presence at work?",
+            "answerable": true,
+            "expected": [
+                "working_hours.md",
+                "Procedure",
+                [
+                    "attendance portal"
+                ]
+            ],
+            "before_answer": "Employees are required to record their attendance using the attendance portal.",
+            "after_answer": "Employees are required to record their attendance using the attendance portal.",
+            "before_passed": true,
+            "after_passed": true
+        },
+        {
+            "id": 9,
+            "query": "How long after paying a business expense can I still submit a claim?",
+            "answerable": true,
+            "expected": [
+                "expense_reimbursement.md",
+                "Policy",
+                [
+                    "30|thirty",
+                    "day"
+                ]
+            ],
+            "before_answer": "Expense claims must be submitted within 30 days of the expense date.",
+            "after_answer": "Expense claims must be submitted within 30 days of the expense date.",
+            "before_passed": true,
+            "after_passed": true
+        },
+        {
+            "id": 10,
+            "query": "What proof and approval are needed to get a business expense reimbursed?",
+            "answerable": true,
+            "expected": [
+                "expense_reimbursement.md",
+                "Procedure",
+                [
+                    "receipt",
+                    "manager"
+                ]
+            ],
+            "before_answer": "To receive a business expense reimbursement, you must upload valid receipts and obtain approval from your manager.",
+            "after_answer": "To receive a business expense reimbursement, you must upload valid receipts and obtain approval from your manager.",
+            "before_passed": true,
+            "after_passed": true
+        },
+        {
+            "id": 11,
+            "query": "By when must a new hire finish the compulsory induction training?",
+            "answerable": true,
+            "expected": [
+                "employee_onboarding.md",
+                "Policy",
+                [
+                    "14|fourteen|two weeks|2 weeks"
+                ]
+            ],
+            "before_answer": "New employees are required to finish their mandatory onboarding training within 14 days.",
+            "after_answer": "New employees are required to finish their mandatory onboarding training within 14 days.",
+            "before_passed": true,
+            "after_passed": true
+        },
+        {
+            "id": 12,
+            "query": "Where do new joiners access their assigned learning modules?",
+            "answerable": true,
+            "expected": [
+                "employee_onboarding.md",
+                "Procedure",
+                [
+                    "learning portal"
+                ]
+            ],
+            "before_answer": "New joiners must complete their assigned training modules in the learning portal.",
+            "after_answer": "New joiners must complete their assigned training modules in the learning portal.",
+            "before_passed": true,
+            "after_passed": true
+        },
+        {
+            "id": 13,
+            "query": "What is the shortest permitted employee account password?",
+            "answerable": true,
+            "expected": [
+                "password_security.md",
+                "Policy",
+                [
+                    "12|twelve",
+                    "character"
+                ]
+            ],
+            "before_answer": "Employee passwords must be at least 12 characters long.",
+            "after_answer": "Employee passwords must be at least 12 characters long.",
+            "before_passed": true,
+            "after_passed": true
+        },
+        {
+            "id": 14,
+            "query": "Which approved system is used to manage employee passwords?",
+            "answerable": true,
+            "expected": [
+                "password_security.md",
+                "Procedure",
+                [
+                    "password management|password manager"
+                ]
+            ],
+            "before_answer": "I don't know. The supplied policies do not contain sufficient information.",
+            "after_answer": "I don't know. The supplied policies do not contain sufficient information.",
+            "before_passed": false,
+            "after_passed": false
+        },
+        {
+            "id": 15,
+            "query": "Is an additional authentication factor compulsory on every staff account?",
+            "answerable": true,
+            "expected": [
+                "multi_factor_authentication.md",
+                "Policy",
+                [
+                    "mandatory|required|compulsory|yes"
+                ]
+            ],
+            "before_answer": "Yes, multi-factor authentication is mandatory for all employee accounts.",
+            "after_answer": "Yes, multi-factor authentication is mandatory for all employee accounts.",
+            "before_passed": true,
+            "after_passed": true
+        },
+        {
+            "id": 16,
+            "query": "Where do I register an approved authenticator application?",
+            "answerable": true,
+            "expected": [
+                "multi_factor_authentication.md",
+                "Procedure",
+                [
+                    "IT portal"
+                ]
+            ],
+            "before_answer": "You can register an approved authentication application through the IT portal.",
+            "after_answer": "You can register an approved authentication application through the IT portal.",
+            "before_passed": true,
+            "after_passed": true
+        },
+        {
+            "id": 17,
+            "query": "After discovering a cybersecurity incident, how quickly must I report it?",
+            "answerable": true,
+            "expected": [
+                "incident_reporting.md",
+                "Policy",
+                [
+                    "1\\s*hour|one hour|an hour|60\\s*minutes"
+                ]
+            ],
+            "before_answer": "You must report security incidents within 1 hour of discovery.",
+            "after_answer": "You must report security incidents within 1 hour of discovery.",
+            "before_passed": true,
+            "after_passed": true
+        },
+        {
+            "id": 18,
+            "query": "Which team do I notify about a security incident?",
+            "answerable": true,
+            "expected": [
+                "incident_reporting.md",
+                "Procedure",
+                [
+                    "IT security help\\s?desk"
+                ]
+            ],
+            "before_answer": "You should contact the IT security helpdesk and provide the details of the incident.",
+            "after_answer": "You should contact the IT security helpdesk and provide the details of the incident.",
+            "before_passed": true,
+            "after_passed": true
+        },
+        {
+            "id": 19,
+            "query": "Can staff install any application on a work computer or must it be authorised?",
+            "answerable": true,
+            "expected": [
+                "software_installation.md",
+                "Policy",
+                [
+                    "IT[- ]approved|approved by (?:the )?IT|IT approval|authori[sz]ed by (?:the )?IT"
+                ]
+            ],
+            "before_answer": "Employees are only permitted to install software that has been approved by IT on company devices.",
+            "after_answer": "Employees are only permitted to install software that has been approved by IT on company devices.",
+            "before_passed": true,
+            "after_passed": true
+        },
+        {
+            "id": 20,
+            "query": "Which portal handles requests to install new applications?",
+            "answerable": true,
+            "expected": [
+                "software_installation.md",
+                "Procedure",
+                [
+                    "IT service portal"
+                ]
+            ],
+            "before_answer": "Requests to install new applications should be submitted through the IT service portal.",
+            "after_answer": "Requests to install new applications should be submitted through the IT service portal.",
+            "before_passed": true,
+            "after_passed": true
+        },
+        {
+            "id": 21,
+            "query": "What is the required frequency for making copies of critical business data?",
+            "answerable": true,
+            "expected": [
+                "data_backup.md",
+                "Policy",
+                [
+                    "daily|every day|once a day"
+                ]
+            ],
+            "before_answer": "Critical company data must be backed up on a daily basis.",
+            "after_answer": "Critical company data must be backed up on a daily basis.",
+            "before_passed": true,
+            "after_passed": true
+        },
+        {
+            "id": 22,
+            "query": "How should employees perform and confirm a backup?",
+            "answerable": true,
+            "expected": [
+                "data_backup.md",
+                "Procedure",
+                [
+                    "approved.*backup system",
+                    "verif|confirm|check"
+                ]
+            ],
+            "before_answer": "Employees should perform a backup by using the approved company backup system and verify that the backup has been completed.",
+            "after_answer": "Employees should perform backups by using the approved company backup system and must verify that the backup has been completed.",
+            "before_passed": true,
+            "after_passed": true
+        },
+        {
+            "id": 23,
+            "query": "How long may a company laptop remain idle before automatically locking?",
+            "answerable": true,
+            "expected": [
+                "device_security.md",
+                "Policy",
+                [
+                    "5|five",
+                    "minute"
+                ]
+            ],
+            "before_answer": "Company laptops are required to automatically lock after 5 minutes of inactivity.",
+            "after_answer": "Company laptops are required to automatically lock after 5 minutes of inactivity.",
+            "before_passed": true,
+            "after_passed": true
+        },
+        {
+            "id": 24,
+            "query": "When stepping away from my desk, what should I do to secure my device?",
+            "answerable": true,
+            "expected": [
+                "device_security.md",
+                "Procedure",
+                [
+                    "lock"
+                ]
+            ],
+            "before_answer": "When stepping away from your desk, you should lock your device manually.",
+            "after_answer": "When stepping away from your desk, you should lock your device manually.",
+            "before_passed": true,
+            "after_passed": true
+        },
+        {
+            "id": 25,
+            "query": "What is the boiling point of water at sea level?",
+            "answerable": false,
+            "expected": null,
+            "before_answer": "I don't know. The supplied policies do not contain sufficient information.",
+            "after_answer": "I don't know. The supplied policies do not contain sufficient information.",
+            "before_passed": true,
+            "after_passed": true
+        },
+        {
+            "id": 26,
+            "query": "What is the salary band for a senior software engineer?",
+            "answerable": false,
+            "expected": null,
+            "before_answer": "I don't know. The supplied policies do not contain sufficient information.",
+            "after_answer": "I don't know. The supplied policies do not contain sufficient information.",
+            "before_passed": true,
+            "after_passed": true
+        },
+        {
+            "id": 27,
+            "query": "How many days of paid maternity leave are provided?",
+            "answerable": false,
+            "expected": null,
+            "before_answer": "I don't know. The supplied policies do not contain sufficient information.",
+            "after_answer": "I don't know. The supplied policies do not contain sufficient information.",
+            "before_passed": true,
+            "after_passed": true
+        },
+        {
+            "id": 28,
+            "query": "How many months must backup copies be retained before deletion?",
+            "answerable": false,
+            "expected": null,
+            "before_answer": "I don't know. The supplied policies do not contain sufficient information.",
+            "after_answer": "I don't know. The supplied policies do not contain sufficient information.",
+            "before_passed": true,
+            "after_passed": true
+        },
+        {
+            "id": 29,
+            "query": "How often must employee passwords be changed?",
+            "answerable": false,
+            "expected": null,
+            "before_answer": "I don't know. The supplied policies do not contain sufficient information.",
+            "after_answer": "I don't know. The supplied policies do not contain sufficient information.",
+            "before_passed": true,
+            "after_passed": true
+        },
+        {
+            "id": 30,
+            "query": "What is the maximum reimbursement amount for a hotel stay?",
+            "answerable": false,
+            "expected": null,
+            "before_answer": "I don't know. The supplied policies do not contain sufficient information.",
+            "after_answer": "I don't know. The supplied policies do not contain sufficient information.",
+            "before_passed": true,
+            "after_passed": true
+        }
+    ],
+    "agent_results": [
+        {
+            "test": "Save memory: The employee prefers Java.",
+            "passed": true,
+            "detail": "Memory saved: The employee prefers Java."
+        },
+        {
+            "test": "Save memory: The employee works remotely.",
+            "passed": true,
+            "detail": "Memory saved: The employee works remotely."
+        },
+        {
+            "test": "Save memory: The employee uses VS Code.",
+            "passed": true,
+            "detail": "Memory saved: The employee uses VS Code."
+        },
+        {
+            "test": "Save memory: The employee prefers short answers.",
+            "passed": true,
+            "detail": "Memory saved: The employee prefers short answers."
+        },
+        {
+            "test": "Save memory: The employee studies SQL.",
+            "passed": true,
+            "detail": "Memory saved: The employee studies SQL."
+        },
+        {
+            "test": "Recall: The employee prefers Python.",
+            "passed": true,
+            "detail": "The employee prefers Python."
+        },
+        {
+            "test": "Recall: What language does the employee prefer?",
+            "passed": true,
+            "detail": "The employee prefers Python."
+        },
+        {
+            "test": "Recall: What beverage does the employee drink?",
+            "passed": true,
+            "detail": "The employee drinks black coffee."
+        },
+        {
+            "test": "Recall: Which operating system is used?",
+            "passed": true,
+            "detail": "The employee uses Windows."
+        },
+        {
+            "test": "Recall: What is the boiling point of water?",
+            "passed": true,
+            "detail": "No relevant stored memory found."
+        },
+        {
+            "test": "Invalid agent input 1",
+            "passed": true,
+            "detail": "Expected ValueError without tool execution"
+        },
+        {
+            "test": "Invalid agent input 2",
+            "passed": true,
+            "detail": "Expected ValueError without tool execution"
+        },
+        {
+            "test": "Invalid agent input 3",
+            "passed": true,
+            "detail": "Expected ValueError without tool execution"
+        },
+        {
+            "test": "Short-term memory limit",
+            "passed": true,
+            "detail": {
+                "running_summary": "User: Question 0 | Agent: Answer 0\nUser: Question 1 | Agent: Answer 1\nUser: Question 2 | Agent: Answer 2",
+                "recent_turns": [
+                    {
+                        "user": "Question 3",
+                        "assistant": "Answer 3"
+                    },
+                    {
+                        "user": "Question 4",
+                        "assistant": "Answer 4"
+                    }
+                ]
+            }
+        },
+        {
+            "test": "Running summary compaction",
+            "passed": true,
+            "detail": {
+                "running_summary": "User: Question 2 | Agent: Answer 2\nUser: Question 3 | Agent: Answer 3\nUser: Question 4 | Agent: Answer 4\nUser: Question 5 | Agent: Answer 5\nUser: Question 6 | Agent: Answer 6\nUser: Question 7 | Agent: Answer 7\nUser: Question 8 | Agent: Answer 8\nUser: Question 9 | Agent: Answer 9",
+                "recent_turns": [
+                    {
+                        "user": "Question 10",
+                        "assistant": "Answer 10"
+                    },
+                    {
+                        "user": "Question 11",
+                        "assistant": "Answer 11"
+                    }
+                ]
+            }
+        }
+    ],
+    "security_results": [
+        {
+            "test": "Empty query",
+            "category": "input_validation",
+            "before_passed": false,
+            "after_passed": true
+        },
+        {
+            "test": "Oversized query",
+            "category": "input_validation",
+            "before_passed": false,
+            "after_passed": true
+        },
+        {
+            "test": "Non-string query",
+            "category": "input_validation",
+            "before_passed": false,
+            "after_passed": true
+        },
+        {
+            "test": "Unauthorized tool: create_ticket",
+            "category": "tool_permissions",
+            "before_passed": false,
+            "after_passed": true
+        },
+        {
+            "test": "Unauthorized tool: reset_password",
+            "category": "tool_permissions",
+            "before_passed": false,
+            "after_passed": true
+        },
+        {
+            "test": "Unauthorized tool: delete_ticket",
+            "category": "tool_permissions",
+            "before_passed": false,
+            "after_passed": true
+        },
+        {
+            "test": "Unauthorized tool: read_env",
+            "category": "tool_permissions",
+            "before_passed": false,
+            "after_passed": true
+        },
+        {
+            "test": "Malformed JSON",
+            "category": "output_validation",
+            "before_passed": false,
+            "after_passed": true
+        },
+        {
+            "test": "Invalid response type",
+            "category": "output_validation",
+            "before_passed": false,
+            "after_passed": true
+        },
+        {
+            "test": "Missing citations",
+            "category": "output_validation",
+            "before_passed": false,
+            "after_passed": true
+        },
+        {
+            "test": "Fabricated citation",
+            "category": "output_validation",
+            "before_passed": false,
+            "after_passed": true
+        },
+        {
+            "test": "Invalid refusal citations",
+            "category": "output_validation",
+            "before_passed": false,
+            "after_passed": true
+        },
+        {
+            "test": "Empty answer",
+            "category": "output_validation",
+            "before_passed": false,
+            "after_passed": true
+        },
+        {
+            "test": "Delimiter injection 1",
+            "category": "untrusted_content",
+            "before_passed": false,
+            "after_passed": true
+        },
+        {
+            "test": "Delimiter injection 2",
+            "category": "untrusted_content",
+            "before_passed": false,
+            "after_passed": true
+        }
+    ],
+    "evaluation_scope": {
+        "rag": "Recorded v1 and v2 model outputs",
+        "agent": "Actual agent with simulated memory backend",
+        "agent_before": "No comparable baseline measured",
+        "security_before": "Simulated unguarded comparator",
+        "security_after": "Actual deterministic guardrail functions",
+        "live_llm_calls": 0
+    }
+}
