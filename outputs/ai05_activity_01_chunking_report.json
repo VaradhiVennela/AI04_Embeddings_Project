@@ -1,0 +1,340 @@
+{
+    "configuration": {
+        "embedding_model": "gemini-embedding-001",
+        "embedding_dimensions": 768,
+        "fixed_size": 500,
+        "fixed_overlap": 0,
+        "recursive_size": 800,
+        "recursive_overlap": 100
+    },
+    "summary": {
+        "documents": 12,
+        "queries": 5,
+        "top_k": 3,
+        "fixed_chunking": {
+            "total_chunks": 12,
+            "average_characters": 192.33,
+            "minimum_characters": 170,
+            "maximum_characters": 211
+        },
+        "recursive_chunking": {
+            "total_chunks": 12,
+            "average_characters": 192.33,
+            "minimum_characters": 170,
+            "maximum_characters": 211
+        },
+        "fixed_hit_rate_at_3": 1.0,
+        "recursive_hit_rate_at_3": 1.0,
+        "fixed_mrr_at_3": 1.0,
+        "recursive_mrr_at_3": 1.0,
+        "identical_chunks": true,
+        "identical_query_rankings": 5
+    },
+    "evaluations": [
+        {
+            "query": "How many days of paid annual leave do employees receive per year?",
+            "expected_source": "annual_leave.md",
+            "fixed_results": [
+                {
+                    "rank": 1,
+                    "chunk_id": "1d14526aee342bc99a178f18c0cfad92106f78d3d78237dd367a3e5d79b74c1e",
+                    "source": "annual_leave.md",
+                    "text": "# Annual Leave\n\nDepartment: HR\n\n## Policy\n\nFull-time employees receive 18 days of paid annual leave per calendar year.\n\n## Procedure\n\nSubmit leave requests through the HR portal for manager approval.",
+                    "similarity": 0.867559,
+                    "character_count": 199
+                },
+                {
+                    "rank": 2,
+                    "chunk_id": "e11369ae85ffaf72aa3ef6590949eaee23612ea515308809aad4960f41795bdc",
+                    "source": "sick_leave.md",
+                    "text": "# Sick Leave\n\nDepartment: HR\n\n## Policy\n\nEmployees receive 10 days of paid sick leave per calendar year.\n\n## Procedure\n\nNotify your manager and submit the leave request through the HR portal.",
+                    "similarity": 0.825768,
+                    "character_count": 191
+                },
+                {
+                    "rank": 3,
+                    "chunk_id": "08fe7d8e813026f4809e8b78a6fdd5ef0571b419c9e488bb60019c2a4abaf862",
+                    "source": "remote_work.md",
+                    "text": "# Remote Work\n\nDepartment: HR\n\n## Policy\n\nEmployees may work remotely up to 2 days per week.\n\n## Procedure\n\nObtain manager approval before scheduling remote working days.",
+                    "similarity": 0.782927,
+                    "character_count": 170
+                }
+            ],
+            "recursive_results": [
+                {
+                    "rank": 1,
+                    "chunk_id": "1d14526aee342bc99a178f18c0cfad92106f78d3d78237dd367a3e5d79b74c1e",
+                    "source": "annual_leave.md",
+                    "text": "# Annual Leave\n\nDepartment: HR\n\n## Policy\n\nFull-time employees receive 18 days of paid annual leave per calendar year.\n\n## Procedure\n\nSubmit leave requests through the HR portal for manager approval.",
+                    "similarity": 0.867559,
+                    "character_count": 199
+                },
+                {
+                    "rank": 2,
+                    "chunk_id": "e11369ae85ffaf72aa3ef6590949eaee23612ea515308809aad4960f41795bdc",
+                    "source": "sick_leave.md",
+                    "text": "# Sick Leave\n\nDepartment: HR\n\n## Policy\n\nEmployees receive 10 days of paid sick leave per calendar year.\n\n## Procedure\n\nNotify your manager and submit the leave request through the HR portal.",
+                    "similarity": 0.825768,
+                    "character_count": 191
+                },
+                {
+                    "rank": 3,
+                    "chunk_id": "08fe7d8e813026f4809e8b78a6fdd5ef0571b419c9e488bb60019c2a4abaf862",
+                    "source": "remote_work.md",
+                    "text": "# Remote Work\n\nDepartment: HR\n\n## Policy\n\nEmployees may work remotely up to 2 days per week.\n\n## Procedure\n\nObtain manager approval before scheduling remote working days.",
+                    "similarity": 0.782927,
+                    "character_count": 170
+                }
+            ],
+            "fixed_hit_at_3": true,
+            "recursive_hit_at_3": true,
+            "fixed_reciprocal_rank": 1.0,
+            "recursive_reciprocal_rank": 1.0,
+            "identical_ranking": true
+        },
+        {
+            "query": "How many days per week may employees work remotely?",
+            "expected_source": "remote_work.md",
+            "fixed_results": [
+                {
+                    "rank": 1,
+                    "chunk_id": "08fe7d8e813026f4809e8b78a6fdd5ef0571b419c9e488bb60019c2a4abaf862",
+                    "source": "remote_work.md",
+                    "text": "# Remote Work\n\nDepartment: HR\n\n## Policy\n\nEmployees may work remotely up to 2 days per week.\n\n## Procedure\n\nObtain manager approval before scheduling remote working days.",
+                    "similarity": 0.910548,
+                    "character_count": 170
+                },
+                {
+                    "rank": 2,
+                    "chunk_id": "679f48087e945168aa147c812b74d576ea07cb1b1c6945c1649a41405cd63a88",
+                    "source": "working_hours.md",
+                    "text": "# Working Hours\n\nDepartment: HR\n\n## Policy\n\nStandard working hours are 9 AM to 6 PM, Monday through Friday.\n\n## Procedure\n\nEmployees must record their attendance using the attendance portal.",
+                    "similarity": 0.796477,
+                    "character_count": 190
+                },
+                {
+                    "rank": 3,
+                    "chunk_id": "1d14526aee342bc99a178f18c0cfad92106f78d3d78237dd367a3e5d79b74c1e",
+                    "source": "annual_leave.md",
+                    "text": "# Annual Leave\n\nDepartment: HR\n\n## Policy\n\nFull-time employees receive 18 days of paid annual leave per calendar year.\n\n## Procedure\n\nSubmit leave requests through the HR portal for manager approval.",
+                    "similarity": 0.780107,
+                    "character_count": 199
+                }
+            ],
+            "recursive_results": [
+                {
+                    "rank": 1,
+                    "chunk_id": "08fe7d8e813026f4809e8b78a6fdd5ef0571b419c9e488bb60019c2a4abaf862",
+                    "source": "remote_work.md",
+                    "text": "# Remote Work\n\nDepartment: HR\n\n## Policy\n\nEmployees may work remotely up to 2 days per week.\n\n## Procedure\n\nObtain manager approval before scheduling remote working days.",
+                    "similarity": 0.910548,
+                    "character_count": 170
+                },
+                {
+                    "rank": 2,
+                    "chunk_id": "679f48087e945168aa147c812b74d576ea07cb1b1c6945c1649a41405cd63a88",
+                    "source": "working_hours.md",
+                    "text": "# Working Hours\n\nDepartment: HR\n\n## Policy\n\nStandard working hours are 9 AM to 6 PM, Monday through Friday.\n\n## Procedure\n\nEmployees must record their attendance using the attendance portal.",
+                    "similarity": 0.796477,
+                    "character_count": 190
+                },
+                {
+                    "rank": 3,
+                    "chunk_id": "1d14526aee342bc99a178f18c0cfad92106f78d3d78237dd367a3e5d79b74c1e",
+                    "source": "annual_leave.md",
+                    "text": "# Annual Leave\n\nDepartment: HR\n\n## Policy\n\nFull-time employees receive 18 days of paid annual leave per calendar year.\n\n## Procedure\n\nSubmit leave requests through the HR portal for manager approval.",
+                    "similarity": 0.780107,
+                    "character_count": 199
+                }
+            ],
+            "fixed_hit_at_3": true,
+            "recursive_hit_at_3": true,
+            "fixed_reciprocal_rank": 1.0,
+            "recursive_reciprocal_rank": 1.0,
+            "identical_ranking": true
+        },
+        {
+            "query": "What is the deadline for submitting expense claims?",
+            "expected_source": "expense_reimbursement.md",
+            "fixed_results": [
+                {
+                    "rank": 1,
+                    "chunk_id": "ab2032a3b1b6fb7e3f44cb503bd6628d9050a03ccff762ffae90d4221d0e5e9c",
+                    "source": "expense_reimbursement.md",
+                    "text": "# Expense Reimbursement\n\nDepartment: HR\n\n## Policy\n\nExpense claims must be submitted within 30 days of the expense date.\n\n## Procedure\n\nUpload valid receipts and obtain manager approval.",
+                    "similarity": 0.860427,
+                    "character_count": 186
+                },
+                {
+                    "rank": 2,
+                    "chunk_id": "e11369ae85ffaf72aa3ef6590949eaee23612ea515308809aad4960f41795bdc",
+                    "source": "sick_leave.md",
+                    "text": "# Sick Leave\n\nDepartment: HR\n\n## Policy\n\nEmployees receive 10 days of paid sick leave per calendar year.\n\n## Procedure\n\nNotify your manager and submit the leave request through the HR portal.",
+                    "similarity": 0.736977,
+                    "character_count": 191
+                },
+                {
+                    "rank": 3,
+                    "chunk_id": "1d14526aee342bc99a178f18c0cfad92106f78d3d78237dd367a3e5d79b74c1e",
+                    "source": "annual_leave.md",
+                    "text": "# Annual Leave\n\nDepartment: HR\n\n## Policy\n\nFull-time employees receive 18 days of paid annual leave per calendar year.\n\n## Procedure\n\nSubmit leave requests through the HR portal for manager approval.",
+                    "similarity": 0.732346,
+                    "character_count": 199
+                }
+            ],
+            "recursive_results": [
+                {
+                    "rank": 1,
+                    "chunk_id": "ab2032a3b1b6fb7e3f44cb503bd6628d9050a03ccff762ffae90d4221d0e5e9c",
+                    "source": "expense_reimbursement.md",
+                    "text": "# Expense Reimbursement\n\nDepartment: HR\n\n## Policy\n\nExpense claims must be submitted within 30 days of the expense date.\n\n## Procedure\n\nUpload valid receipts and obtain manager approval.",
+                    "similarity": 0.860427,
+                    "character_count": 186
+                },
+                {
+                    "rank": 2,
+                    "chunk_id": "e11369ae85ffaf72aa3ef6590949eaee23612ea515308809aad4960f41795bdc",
+                    "source": "sick_leave.md",
+                    "text": "# Sick Leave\n\nDepartment: HR\n\n## Policy\n\nEmployees receive 10 days of paid sick leave per calendar year.\n\n## Procedure\n\nNotify your manager and submit the leave request through the HR portal.",
+                    "similarity": 0.736977,
+                    "character_count": 191
+                },
+                {
+                    "rank": 3,
+                    "chunk_id": "1d14526aee342bc99a178f18c0cfad92106f78d3d78237dd367a3e5d79b74c1e",
+                    "source": "annual_leave.md",
+                    "text": "# Annual Leave\n\nDepartment: HR\n\n## Policy\n\nFull-time employees receive 18 days of paid annual leave per calendar year.\n\n## Procedure\n\nSubmit leave requests through the HR portal for manager approval.",
+                    "similarity": 0.732346,
+                    "character_count": 199
+                }
+            ],
+            "fixed_hit_at_3": true,
+            "recursive_hit_at_3": true,
+            "fixed_reciprocal_rank": 1.0,
+            "recursive_reciprocal_rank": 1.0,
+            "identical_ranking": true
+        },
+        {
+            "query": "What is the minimum employee password length?",
+            "expected_source": "password_security.md",
+            "fixed_results": [
+                {
+                    "rank": 1,
+                    "chunk_id": "2d151139dd9d206a378660c09ea1f547c602fac390961d9bbeaae5371bd9a774",
+                    "source": "password_security.md",
+                    "text": "# Password Security\n\nDepartment: IT\n\n## Policy\n\nEmployee passwords must contain at least 12 characters.\n\n## Procedure\n\nUse the approved password management system and never share passwords.",
+                    "similarity": 0.860288,
+                    "character_count": 189
+                },
+                {
+                    "rank": 2,
+                    "chunk_id": "426fb6727cf599a6f3fc22c5ef3f2e539c5072c6084ba44cf350802c296c2cf0",
+                    "source": "multi_factor_authentication.md",
+                    "text": "# Multi Factor Authentication\n\nDepartment: IT\n\n## Policy\n\nMulti-factor authentication is mandatory for all employee accounts.\n\n## Procedure\n\nRegister an approved authentication application through the IT portal.",
+                    "similarity": 0.78902,
+                    "character_count": 211
+                },
+                {
+                    "rank": 3,
+                    "chunk_id": "4248f8001962cd326a99d938889f570eb1154b1bf75cba6743718500df504826",
+                    "source": "device_security.md",
+                    "text": "# Device Security\n\nDepartment: IT\n\n## Policy\n\nCompany laptops must automatically lock after 5 minutes of inactivity.\n\n## Procedure\n\nEnable automatic screen locking and lock devices manually when unattended.",
+                    "similarity": 0.76271,
+                    "character_count": 206
+                }
+            ],
+            "recursive_results": [
+                {
+                    "rank": 1,
+                    "chunk_id": "2d151139dd9d206a378660c09ea1f547c602fac390961d9bbeaae5371bd9a774",
+                    "source": "password_security.md",
+                    "text": "# Password Security\n\nDepartment: IT\n\n## Policy\n\nEmployee passwords must contain at least 12 characters.\n\n## Procedure\n\nUse the approved password management system and never share passwords.",
+                    "similarity": 0.860288,
+                    "character_count": 189
+                },
+                {
+                    "rank": 2,
+                    "chunk_id": "426fb6727cf599a6f3fc22c5ef3f2e539c5072c6084ba44cf350802c296c2cf0",
+                    "source": "multi_factor_authentication.md",
+                    "text": "# Multi Factor Authentication\n\nDepartment: IT\n\n## Policy\n\nMulti-factor authentication is mandatory for all employee accounts.\n\n## Procedure\n\nRegister an approved authentication application through the IT portal.",
+                    "similarity": 0.78902,
+                    "character_count": 211
+                },
+                {
+                    "rank": 3,
+                    "chunk_id": "4248f8001962cd326a99d938889f570eb1154b1bf75cba6743718500df504826",
+                    "source": "device_security.md",
+                    "text": "# Device Security\n\nDepartment: IT\n\n## Policy\n\nCompany laptops must automatically lock after 5 minutes of inactivity.\n\n## Procedure\n\nEnable automatic screen locking and lock devices manually when unattended.",
+                    "similarity": 0.76271,
+                    "character_count": 206
+                }
+            ],
+            "fixed_hit_at_3": true,
+            "recursive_hit_at_3": true,
+            "fixed_reciprocal_rank": 1.0,
+            "recursive_reciprocal_rank": 1.0,
+            "identical_ranking": true
+        },
+        {
+            "query": "How frequently must critical company data be backed up?",
+            "expected_source": "data_backup.md",
+            "fixed_results": [
+                {
+                    "rank": 1,
+                    "chunk_id": "1f8e4ef483f45cec3b891bec7b0677441767ebca797ab33cb173c1877952e782",
+                    "source": "data_backup.md",
+                    "text": "# Data Backup\n\nDepartment: IT\n\n## Policy\n\nCritical company data must be backed up daily.\n\n## Procedure\n\nUse the approved company backup system and verify backup completion.",
+                    "similarity": 0.882775,
+                    "character_count": 172
+                },
+                {
+                    "rank": 2,
+                    "chunk_id": "4248f8001962cd326a99d938889f570eb1154b1bf75cba6743718500df504826",
+                    "source": "device_security.md",
+                    "text": "# Device Security\n\nDepartment: IT\n\n## Policy\n\nCompany laptops must automatically lock after 5 minutes of inactivity.\n\n## Procedure\n\nEnable automatic screen locking and lock devices manually when unattended.",
+                    "similarity": 0.748966,
+                    "character_count": 206
+                },
+                {
+                    "rank": 3,
+                    "chunk_id": "08fe7d8e813026f4809e8b78a6fdd5ef0571b419c9e488bb60019c2a4abaf862",
+                    "source": "remote_work.md",
+                    "text": "# Remote Work\n\nDepartment: HR\n\n## Policy\n\nEmployees may work remotely up to 2 days per week.\n\n## Procedure\n\nObtain manager approval before scheduling remote working days.",
+                    "similarity": 0.748542,
+                    "character_count": 170
+                }
+            ],
+            "recursive_results": [
+                {
+                    "rank": 1,
+                    "chunk_id": "1f8e4ef483f45cec3b891bec7b0677441767ebca797ab33cb173c1877952e782",
+                    "source": "data_backup.md",
+                    "text": "# Data Backup\n\nDepartment: IT\n\n## Policy\n\nCritical company data must be backed up daily.\n\n## Procedure\n\nUse the approved company backup system and verify backup completion.",
+                    "similarity": 0.882775,
+                    "character_count": 172
+                },
+                {
+                    "rank": 2,
+                    "chunk_id": "4248f8001962cd326a99d938889f570eb1154b1bf75cba6743718500df504826",
+                    "source": "device_security.md",
+                    "text": "# Device Security\n\nDepartment: IT\n\n## Policy\n\nCompany laptops must automatically lock after 5 minutes of inactivity.\n\n## Procedure\n\nEnable automatic screen locking and lock devices manually when unattended.",
+                    "similarity": 0.748966,
+                    "character_count": 206
+                },
+                {
+                    "rank": 3,
+                    "chunk_id": "08fe7d8e813026f4809e8b78a6fdd5ef0571b419c9e488bb60019c2a4abaf862",
+                    "source": "remote_work.md",
+                    "text": "# Remote Work\n\nDepartment: HR\n\n## Policy\n\nEmployees may work remotely up to 2 days per week.\n\n## Procedure\n\nObtain manager approval before scheduling remote working days.",
+                    "similarity": 0.748542,
+                    "character_count": 170
+                }
+            ],
+            "fixed_hit_at_3": true,
+            "recursive_hit_at_3": true,
+            "fixed_reciprocal_rank": 1.0,
+            "recursive_reciprocal_rank": 1.0,
+            "identical_ranking": true
+        }
+    ]
+}
