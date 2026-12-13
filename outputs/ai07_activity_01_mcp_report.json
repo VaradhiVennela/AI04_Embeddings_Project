@@ -1,0 +1,103 @@
+{
+    "summary": {
+        "server": "HR-IT-Policy-Search",
+        "tools_discovered": [
+            "search_docs"
+        ],
+        "transport": "stdio",
+        "total_tests": 3,
+        "passed_tests": 3,
+        "failed_tests": 0
+    },
+    "results": [
+        {
+            "test_id": 1,
+            "expected_source": "annual_leave.md",
+            "response": {
+                "query": "How many days of paid annual leave do employees receive per year?",
+                "status": "results_found",
+                "threshold": 0.8,
+                "results_count": 3,
+                "results": [
+                    {
+                        "rank": 1,
+                        "chunk_id": "8578e7aef8cd25580444496d03e0a24133ed7cc20a4fc97e079413702ec73791",
+                        "source": "annual_leave.md",
+                        "department": "HR",
+                        "section": "Policy",
+                        "text": "annual leave - Policy\nFull-time employees receive 18 days of paid annual leave per calendar year.",
+                        "similarity": 0.889016
+                    },
+                    {
+                        "rank": 2,
+                        "chunk_id": "2095983b1515a4ccdd435f4e382d9d17a7a7d67eb4062bb9860c433982007519",
+                        "source": "sick_leave.md",
+                        "department": "HR",
+                        "section": "Policy",
+                        "text": "sick leave - Policy\nEmployees receive 10 days of paid sick leave per calendar year.",
+                        "similarity": 0.844992
+                    },
+                    {
+                        "rank": 3,
+                        "chunk_id": "256fbc3102a629010274f2ceaee139d7b34fba75153a210e20c7ff5fed08ca7b",
+                        "source": "annual_leave.md",
+                        "department": "HR",
+                        "section": "Procedure",
+                        "text": "annual leave - Procedure\nSubmit leave requests through the HR portal for manager approval.",
+                        "similarity": 0.80007
+                    }
+                ],
+                "instruction": "Answer only from relevant evidence and cite the source chunk IDs. If the requested fact is missing, say I don't know.",
+                "execution_seconds": 0.1865
+            },
+            "passed": true
+        },
+        {
+            "test_id": 2,
+            "expected_source": "password_security.md",
+            "response": {
+                "query": "What is the minimum employee password length?",
+                "status": "results_found",
+                "threshold": 0.8,
+                "results_count": 2,
+                "results": [
+                    {
+                        "rank": 1,
+                        "chunk_id": "e2ec7b62d5dff283c3efcabf413d2200e35a2225b18d3b3cfd6bea72c3dc040b",
+                        "source": "password_security.md",
+                        "department": "IT",
+                        "section": "Policy",
+                        "text": "password security - Policy\nEmployee passwords must contain at least 12 characters.",
+                        "similarity": 0.895893
+                    },
+                    {
+                        "rank": 2,
+                        "chunk_id": "520ead34c38bef8da7e883627adf3fc0071a481726a898b89d15bb18cbbbafa6",
+                        "source": "multi_factor_authentication.md",
+                        "department": "IT",
+                        "section": "Policy",
+                        "text": "multi factor authentication - Policy\nMulti-factor authentication is mandatory for all employee accounts.",
+                        "similarity": 0.809751
+                    }
+                ],
+                "instruction": "Answer only from relevant evidence and cite the source chunk IDs. If the requested fact is missing, say I don't know.",
+                "execution_seconds": 0.0435
+            },
+            "passed": true
+        },
+        {
+            "test_id": 3,
+            "expected_source": null,
+            "response": {
+                "query": "What is the boiling point of pure water at sea level?",
+                "status": "insufficient_relevance",
+                "threshold": 0.8,
+                "results_count": 0,
+                "results": [],
+                "instruction": "Answer only from relevant evidence and cite the source chunk IDs. If the requested fact is missing, say I don't know.",
+                "execution_seconds": 0.0426
+            },
+            "passed": true
+        }
+    ]
+}
