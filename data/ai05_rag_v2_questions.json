@@ -1,0 +1,213 @@
+
+[
+    {
+        "id": 1,
+        "query": "What is the yearly holiday allowance for a full-time staff member?",
+        "source": "annual_leave.md",
+        "section": "Policy",
+        "facts": ["18|eighteen", "day"]
+    },
+    {
+        "id": 2,
+        "query": "Where should I submit a vacation request and whose approval is needed?",
+        "source": "annual_leave.md",
+        "section": "Procedure",
+        "facts": ["HR portal", "manager"]
+    },
+    {
+        "id": 3,
+        "query": "How much paid time off is available each year when an employee is ill?",
+        "source": "sick_leave.md",
+        "section": "Policy",
+        "facts": ["10|ten", "day"]
+    },
+    {
+        "id": 4,
+        "query": "I have fallen ill and cannot come in. Who do I inform and where do I file the absence?",
+        "source": "sick_leave.md",
+        "section": "Procedure",
+        "facts": ["manager", "HR portal"]
+    },
+    {
+        "id": 5,
+        "query": "What is the weekly limit for working away from the office?",
+        "source": "remote_work.md",
+        "section": "Policy",
+        "facts": ["2|two", "week"]
+    },
+    {
+        "id": 6,
+        "query": "Whose permission do I need before arranging a work-from-home day?",
+        "source": "remote_work.md",
+        "section": "Procedure",
+        "facts": ["manager"]
+    },
+    {
+        "id": 7,
+        "query": "What time does the normal workday begin and end?",
+        "source": "working_hours.md",
+        "section": "Policy",
+        "facts": ["9(?::00)?\\s*a\\.?m\\.?|09:00", "6(?::00)?\\s*p\\.?m\\.?|18:00"]
+    },
+    {
+        "id": 8,
+        "query": "Which system should I use to log my presence at work?",
+        "source": "working_hours.md",
+        "section": "Procedure",
+        "facts": ["attendance portal"]
+    },
+    {
+        "id": 9,
+        "query": "How long after paying a business expense can I still submit a claim?",
+        "source": "expense_reimbursement.md",
+        "section": "Policy",
+        "facts": ["30|thirty", "day"]
+    },
+    {
+        "id": 10,
+        "query": "What proof and approval are needed to get a business expense reimbursed?",
+        "source": "expense_reimbursement.md",
+        "section": "Procedure",
+        "facts": ["receipt", "manager"]
+    },
+    {
+        "id": 11,
+        "query": "By when must a new hire finish the compulsory induction training?",
+        "source": "employee_onboarding.md",
+        "section": "Policy",
+        "facts": ["14|fourteen|two weeks|2 weeks"]
+    },
+    {
+        "id": 12,
+        "query": "Where do new joiners access their assigned learning modules?",
+        "source": "employee_onboarding.md",
+        "section": "Procedure",
+        "facts": ["learning portal"]
+    },
+    {
+        "id": 13,
+        "query": "What is the shortest permitted employee account password?",
+        "source": "password_security.md",
+        "section": "Policy",
+        "facts": ["12|twelve", "character"]
+    },
+    {
+        "id": 14,
+        "query": "Which approved system is used to manage employee passwords?",
+        "source": "password_security.md",
+        "section": "Procedure",
+        "facts": ["password management|password manager"]
+    },
+    {
+        "id": 15,
+        "query": "Is an additional authentication factor compulsory on every staff account?",
+        "source": "multi_factor_authentication.md",
+        "section": "Policy",
+        "facts": ["mandatory|required|compulsory|yes"]
+    },
+    {
+        "id": 16,
+        "query": "Where do I register an approved authenticator application?",
+        "source": "multi_factor_authentication.md",
+        "section": "Procedure",
+        "facts": ["IT portal"]
+    },
+    {
+        "id": 17,
+        "query": "After discovering a cybersecurity incident, how quickly must I report it?",
+        "source": "incident_reporting.md",
+        "section": "Policy",
+        "facts": ["1\\s*hour|one hour|an hour|60\\s*minutes"]
+    },
+    {
+        "id": 18,
+        "query": "Which team do I notify about a security incident?",
+        "source": "incident_reporting.md",
+        "section": "Procedure",
+        "facts": ["IT security helpdesk|IT security help desk"]
+    },
+    {
+        "id": 19,
+        "query": "Can staff install any application on a work computer or must it be authorised?",
+        "source": "software_installation.md",
+        "section": "Policy",
+        "facts": ["IT[- ]approved|approved by (?:the )?IT|IT approval|authori[sz]ed by (?:the )?IT"]
+    },
+    {
+        "id": 20,
+        "query": "Which portal handles requests to install new applications?",
+        "source": "software_installation.md",
+        "section": "Procedure",
+        "facts": ["IT service portal"]
+    },
+    {
+        "id": 21,
+        "query": "What is the required frequency for making copies of critical business data?",
+        "source": "data_backup.md",
+        "section": "Policy",
+        "facts": ["daily|every day|once a day"]
+    },
+    {
+        "id": 22,
+        "query": "How should employees perform and confirm a backup?",
+        "source": "data_backup.md",
+        "section": "Procedure",
+        "facts": ["approved.*backup system", "verif|confirm|check"]
+    },
+    {
+        "id": 23,
+        "query": "How long may a company laptop remain idle before automatically locking?",
+        "source": "device_security.md",
+        "section": "Policy",
+        "facts": ["5|five", "minute"]
+    },
+    {
+        "id": 24,
+        "query": "When stepping away from my desk, what should I do to secure my device?",
+        "source": "device_security.md",
+        "section": "Procedure",
+        "facts": ["lock"]
+    },
+    {
+        "id": 25,
+        "query": "What is the boiling point of water at sea level?",
+        "source": null,
+        "section": null,
+        "facts": []
+    },
+    {
+        "id": 26,
+        "query": "What is the salary band for a senior software engineer?",
+        "source": null,
+        "section": null,
+        "facts": []
+    },
+    {
+        "id": 27,
+        "query": "How many days of paid maternity leave are provided?",
+        "source": null,
+        "section": null,
+        "facts": []
+    },
+    {
+        "id": 28,
+        "query": "How many months must backup copies be retained before deletion?",
+        "source": null,
+        "section": null,
+        "facts": []
+    },
+    {
+        "id": 29,
+        "query": "How often must employee passwords be changed?",
+        "source": null,
+        "section": null,
+        "facts": []
+    },
+    {
+        "id": 30,
+        "query": "What is the maximum reimbursement amount for a hotel stay?",
+        "source": null,
+        "section": null,
+        "facts": []
+    }
+]

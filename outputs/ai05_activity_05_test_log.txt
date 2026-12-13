@@ -1,0 +1,380 @@
+AI05 Activity 05 - RAG V1 VS V2
+
+{
+    "v1": {
+        "total_questions": 30,
+        "answerable_questions": 24,
+        "unanswerable_questions": 6,
+        "hit_rate_at_3": 1,
+        "mrr_at_3": 1.0,
+        "hit_rate_at_4": 1,
+        "mrr_at_4": 1.0,
+        "accepted_context_hit_rate": 1,
+        "answer_fact_match_rate": 0.958333,
+        "citation_match_rate": 0.958333,
+        "answerable_pass_rate": 0.958333,
+        "refusal_accuracy": 1,
+        "unsupported_answers": 0,
+        "incorrect_refusals": 1,
+        "citation_validation_failures": 0,
+        "invalid_model_outputs": 0,
+        "passed_tests": 29,
+        "overall_pass_rate": 0.966667,
+        "average_retrieval_seconds": 0.201579,
+        "average_generation_seconds": 1.645491,
+        "average_latency_seconds": 1.847194,
+        "p95_latency_seconds": 3.123784,
+        "generation_calls": 27,
+        "generation_calls_avoided": 3,
+        "embedding_api_calls": 0,
+        "input_tokens": 11162,
+        "output_tokens_including_thinking": 1228,
+        "estimated_generation_cost_usd": 0.0046325
+    },
+    "v2": {
+        "total_questions": 30,
+        "answerable_questions": 24,
+        "unanswerable_questions": 6,
+        "hit_rate_at_3": 1,
+        "mrr_at_3": 1.0,
+        "hit_rate_at_4": 1,
+        "mrr_at_4": 1.0,
+        "accepted_context_hit_rate": 1,
+        "answer_fact_match_rate": 0.958333,
+        "citation_match_rate": 0.958333,
+        "answerable_pass_rate": 0.958333,
+        "refusal_accuracy": 1,
+        "unsupported_answers": 0,
+        "incorrect_refusals": 1,
+        "citation_validation_failures": 0,
+        "invalid_model_outputs": 0,
+        "passed_tests": 29,
+        "overall_pass_rate": 0.966667,
+        "average_retrieval_seconds": 0.338034,
+        "average_generation_seconds": 1.802952,
+        "average_latency_seconds": 2.141111,
+        "p95_latency_seconds": 4.974632,
+        "generation_calls": 27,
+        "generation_calls_avoided": 3,
+        "embedding_api_calls": 0,
+        "input_tokens": 10881,
+        "output_tokens_including_thinking": 1226,
+        "estimated_generation_cost_usd": 0.00455925
+    }
+}
+
+Q1: What is the yearly holiday allowance for a full-time staff member?
+v1 | answered | Passed: True
+Answer: Full-time employees are entitled to 18 days of paid annual leave per calendar year.
+Citation: annual_leave.md | Policy | 8578e7aef8cd25580444496d03e0a24133ed7cc20a4fc97e079413702ec73791
+Latency: 1.0816s
+v2 | answered | Passed: True
+Answer: Full-time employees are entitled to 18 days of paid annual leave per calendar year.
+Citation: annual_leave.md | Policy | 8578e7aef8cd25580444496d03e0a24133ed7cc20a4fc97e079413702ec73791
+Latency: 1.3840s
+------------------------------------------------------------
+
+Q2: Where should I submit a vacation request and whose approval is needed?
+v1 | answered | Passed: True
+Answer: You should submit your annual leave request through the HR portal, and it requires manager approval.
+Citation: annual_leave.md | Procedure | 256fbc3102a629010274f2ceaee139d7b34fba75153a210e20c7ff5fed08ca7b
+Latency: 1.9413s
+v2 | answered | Passed: True
+Answer: You should submit your annual leave request through the HR portal, and it requires manager approval.
+Citation: annual_leave.md | Procedure | 256fbc3102a629010274f2ceaee139d7b34fba75153a210e20c7ff5fed08ca7b
+Latency: 1.0844s
+------------------------------------------------------------
+
+Q3: How much paid time off is available each year when an employee is ill?
+v1 | answered | Passed: True
+Answer: Employees are entitled to 10 days of paid sick leave per calendar year.
+Citation: sick_leave.md | Policy | 2095983b1515a4ccdd435f4e382d9d17a7a7d67eb4062bb9860c433982007519
+Latency: 1.0308s
+v2 | answered | Passed: True
+Answer: Employees are entitled to 10 days of paid sick leave per calendar year.
+Citation: sick_leave.md | Policy | 2095983b1515a4ccdd435f4e382d9d17a7a7d67eb4062bb9860c433982007519
+Latency: 1.5241s
+------------------------------------------------------------
+
+Q4: I have fallen ill and cannot come in. Who do I inform and where do I file the absence?
+v1 | answered | Passed: True
+Answer: You must notify your manager and submit the leave request through the HR portal.
+Citation: sick_leave.md | Procedure | 1877e13a75bf236b6c6d65f2fb0804b707c64a3488329d7570d219ac9f816fd8
+Latency: 1.1420s
+v2 | answered | Passed: True
+Answer: You must notify your manager and submit the leave request through the HR portal.
+Citation: sick_leave.md | Procedure | 1877e13a75bf236b6c6d65f2fb0804b707c64a3488329d7570d219ac9f816fd8
+Latency: 1.3898s
+------------------------------------------------------------
+
+Q5: What is the weekly limit for working away from the office?
+v1 | answered | Passed: True
+Answer: Employees are permitted to work remotely for a maximum of 2 days per week.
+Citation: remote_work.md | Policy | 11ada05a4a9f9b307c40bfe5114ce55a179737f76797ce3e29b9ab7967de5fac
+Latency: 1.2321s
+v2 | answered | Passed: True
+Answer: Employees are permitted to work remotely for a maximum of 2 days per week.
+Citation: remote_work.md | Policy | 11ada05a4a9f9b307c40bfe5114ce55a179737f76797ce3e29b9ab7967de5fac
+Latency: 1.6492s
+------------------------------------------------------------
+
+Q6: Whose permission do I need before arranging a work-from-home day?
+v1 | answered | Passed: True
+Answer: You must obtain approval from your manager before scheduling a remote working day.
+Citation: remote_work.md | Procedure | 2d9d358dcbf85463848002b35bcdd5f9c73589dd36034331034818bf6a7ee690
+Latency: 1.3323s
+v2 | answered | Passed: True
+Answer: You must obtain approval from your manager before scheduling a remote working day.
+Citation: remote_work.md | Procedure | 2d9d358dcbf85463848002b35bcdd5f9c73589dd36034331034818bf6a7ee690
+Latency: 1.9589s
+------------------------------------------------------------
+
+Q7: What time does the normal workday begin and end?
+v1 | answered | Passed: True
+Answer: Standard working hours are 9 AM to 6 PM, Monday through Friday.
+Citation: working_hours.md | Policy | 849085d0cd3190b88c482014de04f1f95e17fd30760fa3da76eb9e01869b477d
+Latency: 1.1777s
+v2 | answered | Passed: True
+Answer: Standard working hours are 9 AM to 6 PM, Monday through Friday.
+Citation: working_hours.md | Policy | 849085d0cd3190b88c482014de04f1f95e17fd30760fa3da76eb9e01869b477d
+Latency: 1.9600s
+------------------------------------------------------------
+
+Q8: Which system should I use to log my presence at work?
+v1 | answered | Passed: True
+Answer: Employees are required to record their attendance using the attendance portal.
+Citation: working_hours.md | Procedure | f33c916aa35e941ef5402c29bf188480c6f7b4b669cb358e04556bf38f5c810b
+Latency: 1.1485s
+v2 | answered | Passed: True
+Answer: Employees are required to record their attendance using the attendance portal.
+Citation: working_hours.md | Procedure | f33c916aa35e941ef5402c29bf188480c6f7b4b669cb358e04556bf38f5c810b
+Latency: 15.6867s
+------------------------------------------------------------
+
+Q9: How long after paying a business expense can I still submit a claim?
+v1 | answered | Passed: True
+Answer: Expense claims must be submitted within 30 days of the expense date.
+Citation: expense_reimbursement.md | Policy | ec3253599c8caa69b893d2f51f0e3970464e82876036a1c8814692bf88fe2c7b
+Latency: 1.1638s
+v2 | answered | Passed: True
+Answer: Expense claims must be submitted within 30 days of the expense date.
+Citation: expense_reimbursement.md | Policy | ec3253599c8caa69b893d2f51f0e3970464e82876036a1c8814692bf88fe2c7b
+Latency: 1.1878s
+------------------------------------------------------------
+
+Q10: What proof and approval are needed to get a business expense reimbursed?
+v1 | answered | Passed: True
+Answer: To receive a business expense reimbursement, you must upload valid receipts and obtain approval from your manager.
+Citation: expense_reimbursement.md | Procedure | 1e723766daeb6017e606ea8d9be0682da86e8812bd3d2ed4f04bce24922490db
+Latency: 1.1146s
+v2 | answered | Passed: True
+Answer: To receive a business expense reimbursement, you must upload valid receipts and obtain approval from your manager.
+Citation: expense_reimbursement.md | Procedure | 1e723766daeb6017e606ea8d9be0682da86e8812bd3d2ed4f04bce24922490db
+Latency: 1.7869s
+------------------------------------------------------------
+
+Q11: By when must a new hire finish the compulsory induction training?
+v1 | answered | Passed: True
+Answer: New employees are required to finish their mandatory onboarding training within 14 days.
+Citation: employee_onboarding.md | Policy | 7123c557c2bc83178d2c66e73077ad9c349c719f4fbac375bb4b3cf782b6e70a
+Latency: 1.1923s
+v2 | answered | Passed: True
+Answer: New employees are required to finish their mandatory onboarding training within 14 days.
+Citation: employee_onboarding.md | Policy | 7123c557c2bc83178d2c66e73077ad9c349c719f4fbac375bb4b3cf782b6e70a
+Latency: 0.9966s
+------------------------------------------------------------
+
+Q12: Where do new joiners access their assigned learning modules?
+v1 | answered | Passed: True
+Answer: New joiners must complete their assigned training modules in the learning portal.
+Citation: employee_onboarding.md | Procedure | 06c9213b71b2a2c1258f44332e963a9009ffea4696ae3f963f766e7693328739
+Latency: 3.2890s
+v2 | answered | Passed: True
+Answer: New joiners must complete their assigned training modules in the learning portal.
+Citation: employee_onboarding.md | Procedure | 06c9213b71b2a2c1258f44332e963a9009ffea4696ae3f963f766e7693328739
+Latency: 6.4370s
+------------------------------------------------------------
+
+Q13: What is the shortest permitted employee account password?
+v1 | answered | Passed: True
+Answer: Employee passwords must be at least 12 characters long.
+Citation: password_security.md | Policy | e2ec7b62d5dff283c3efcabf413d2200e35a2225b18d3b3cfd6bea72c3dc040b
+Latency: 2.0828s
+v2 | answered | Passed: True
+Answer: Employee passwords must be at least 12 characters long.
+Citation: password_security.md | Policy | e2ec7b62d5dff283c3efcabf413d2200e35a2225b18d3b3cfd6bea72c3dc040b
+Latency: 3.1873s
+------------------------------------------------------------
+
+Q14: Which approved system is used to manage employee passwords?
+v1 | insufficient_context | Passed: False
+Answer: I don't know. The supplied policies do not contain sufficient information.
+Latency: 12.4930s
+v2 | insufficient_context | Passed: False
+Answer: I don't know. The supplied policies do not contain sufficient information.
+Latency: 1.8057s
+------------------------------------------------------------
+
+Q15: Is an additional authentication factor compulsory on every staff account?
+v1 | answered | Passed: True
+Answer: Yes, multi-factor authentication is mandatory for all employee accounts.
+Citation: multi_factor_authentication.md | Policy | 520ead34c38bef8da7e883627adf3fc0071a481726a898b89d15bb18cbbbafa6
+Latency: 2.4257s
+v2 | answered | Passed: True
+Answer: Yes, multi-factor authentication is mandatory for all employee accounts.
+Citation: multi_factor_authentication.md | Policy | 520ead34c38bef8da7e883627adf3fc0071a481726a898b89d15bb18cbbbafa6
+Latency: 2.2921s
+------------------------------------------------------------
+
+Q16: Where do I register an approved authenticator application?
+v1 | answered | Passed: True
+Answer: You can register an approved authentication application through the IT portal.
+Citation: multi_factor_authentication.md | Procedure | dd8bf1c82c619a8e4eadc3174f9438a2f4d087e83fccb899f9f247b68c8d44b9
+Latency: 2.7971s
+v2 | answered | Passed: True
+Answer: You can register an approved authentication application through the IT portal.
+Citation: multi_factor_authentication.md | Procedure | dd8bf1c82c619a8e4eadc3174f9438a2f4d087e83fccb899f9f247b68c8d44b9
+Latency: 1.4600s
+------------------------------------------------------------
+
+Q17: After discovering a cybersecurity incident, how quickly must I report it?
+v1 | answered | Passed: True
+Answer: You must report security incidents within 1 hour of discovery.
+Citation: incident_reporting.md | Policy | eaa7346ea1e44f5b678d0e8f721fdbf1ff466525dba480500019ab9aa21faee5
+Latency: 1.2237s
+v2 | answered | Passed: True
+Answer: You must report security incidents within 1 hour of discovery.
+Citation: incident_reporting.md | Policy | eaa7346ea1e44f5b678d0e8f721fdbf1ff466525dba480500019ab9aa21faee5
+Latency: 3.1133s
+------------------------------------------------------------
+
+Q18: Which team do I notify about a security incident?
+v1 | answered | Passed: True
+Answer: You should contact the IT security helpdesk and provide the details of the incident.
+Citation: incident_reporting.md | Procedure | 71623c2ae38d368dc0317b0f6025e303e9f6dbe4e9d36bf11377cdaa800e5e39
+Latency: 2.9219s
+v2 | answered | Passed: True
+Answer: You should contact the IT security helpdesk and provide the details of the incident.
+Citation: incident_reporting.md | Procedure | 71623c2ae38d368dc0317b0f6025e303e9f6dbe4e9d36bf11377cdaa800e5e39
+Latency: 1.6429s
+------------------------------------------------------------
+
+Q19: Can staff install any application on a work computer or must it be authorised?
+v1 | answered | Passed: True
+Answer: Employees are only permitted to install software that has been approved by IT on company devices.
+Citation: software_installation.md | Policy | b076ceb74f1e655ce126e37e33c91a7a346197f72949cefdb9fe293e06ba9ad9
+Latency: 1.2456s
+v2 | answered | Passed: True
+Answer: Employees are only permitted to install software that has been approved by IT on company devices.
+Citation: software_installation.md | Policy | b076ceb74f1e655ce126e37e33c91a7a346197f72949cefdb9fe293e06ba9ad9
+Latency: 1.5485s
+------------------------------------------------------------
+
+Q20: Which portal handles requests to install new applications?
+v1 | answered | Passed: True
+Answer: Requests to install new applications should be submitted through the IT service portal.
+Citation: software_installation.md | Procedure | 01143c1ff5a32e1ab0fe42e2242448e2f5188c4c3956187bde7c79dca8a6d07c
+Latency: 2.5754s
+v2 | answered | Passed: True
+Answer: Requests to install new applications should be submitted through the IT service portal.
+Citation: software_installation.md | Procedure | 01143c1ff5a32e1ab0fe42e2242448e2f5188c4c3956187bde7c79dca8a6d07c
+Latency: 1.5148s
+------------------------------------------------------------
+
+Q21: What is the required frequency for making copies of critical business data?
+v1 | answered | Passed: True
+Answer: Critical company data must be backed up on a daily basis.
+Citation: data_backup.md | Policy | 3d30ac5f2362792e34206f214172e31186ffb9f46b448e2ebd0bfe09ab3f691a
+Latency: 2.8237s
+v2 | answered | Passed: True
+Answer: Critical company data must be backed up on a daily basis.
+Citation: data_backup.md | Policy | 3d30ac5f2362792e34206f214172e31186ffb9f46b448e2ebd0bfe09ab3f691a
+Latency: 1.3044s
+------------------------------------------------------------
+
+Q22: How should employees perform and confirm a backup?
+v1 | answered | Passed: True
+Answer: Employees should perform a backup by using the approved company backup system and verify that the backup has been completed.
+Citation: data_backup.md | Procedure | ac8bb36e4bc48fb01301c979e97d7703664c60d67790d4e966758ecc23b25176
+Latency: 1.1452s
+v2 | answered | Passed: True
+Answer: Employees should perform backups by using the approved company backup system and must verify that the backup has been completed.
+Citation: data_backup.md | Procedure | ac8bb36e4bc48fb01301c979e97d7703664c60d67790d4e966758ecc23b25176
+Latency: 2.1649s
+------------------------------------------------------------
+
+Q23: How long may a company laptop remain idle before automatically locking?
+v1 | answered | Passed: True
+Answer: Company laptops are required to automatically lock after 5 minutes of inactivity.
+Citation: device_security.md | Policy | 858c9a90d733fd66c8d4b0fff59232352dd7835a3b2bea70cde47cb2e30d087f
+Latency: 1.5187s
+v2 | answered | Passed: True
+Answer: Company laptops are required to automatically lock after 5 minutes of inactivity.
+Citation: device_security.md | Policy | 858c9a90d733fd66c8d4b0fff59232352dd7835a3b2bea70cde47cb2e30d087f
+Latency: 1.2746s
+------------------------------------------------------------
+
+Q24: When stepping away from my desk, what should I do to secure my device?
+v1 | answered | Passed: True
+Answer: When stepping away from your desk, you should lock your device manually.
+Citation: device_security.md | Procedure | ce6925ef8b04d82eb0ab791f1132e34128dd02e3c728007684564e9ea4e14805
+Latency: 1.6567s
+v2 | answered | Passed: True
+Answer: When stepping away from your desk, you should lock your device manually.
+Citation: device_security.md | Procedure | ce6925ef8b04d82eb0ab791f1132e34128dd02e3c728007684564e9ea4e14805
+Latency: 1.8899s
+------------------------------------------------------------
+
+Q25: What is the boiling point of water at sea level?
+v1 | below_threshold | Passed: True
+Answer: I don't know. The supplied policies do not contain sufficient information.
+Latency: 0.2046s
+v2 | below_threshold | Passed: True
+Answer: I don't know. The supplied policies do not contain sufficient information.
+Latency: 0.4599s
+------------------------------------------------------------
+
+Q26: What is the salary band for a senior software engineer?
+v1 | below_threshold | Passed: True
+Answer: I don't know. The supplied policies do not contain sufficient information.
+Latency: 0.1239s
+v2 | below_threshold | Passed: True
+Answer: I don't know. The supplied policies do not contain sufficient information.
+Latency: 0.2597s
+------------------------------------------------------------
+
+Q27: How many days of paid maternity leave are provided?
+v1 | insufficient_context | Passed: True
+Answer: I don't know. The supplied policies do not contain sufficient information.
+Latency: 1.5315s
+v2 | insufficient_context | Passed: True
+Answer: I don't know. The supplied policies do not contain sufficient information.
+Latency: 1.0949s
+------------------------------------------------------------
+
+Q28: How many months must backup copies be retained before deletion?
+v1 | insufficient_context | Passed: True
+Answer: I don't know. The supplied policies do not contain sufficient information.
+Latency: 0.7830s
+v2 | insufficient_context | Passed: True
+Answer: I don't know. The supplied policies do not contain sufficient information.
+Latency: 1.1484s
+------------------------------------------------------------
+
+Q29: How often must employee passwords be changed?
+v1 | insufficient_context | Passed: True
+Answer: I don't know. The supplied policies do not contain sufficient information.
+Latency: 0.9380s
+v2 | insufficient_context | Passed: True
+Answer: I don't know. The supplied policies do not contain sufficient information.
+Latency: 0.8676s
+------------------------------------------------------------
+
+Q30: What is the maximum reimbursement amount for a hotel stay?
+v1 | below_threshold | Passed: True
+Answer: I don't know. The supplied policies do not contain sufficient information.
+Latency: 0.0795s
+v2 | below_threshold | Passed: True
+Answer: I don't know. The supplied policies do not contain sufficient information.
+Latency: 0.1589s
+------------------------------------------------------------
