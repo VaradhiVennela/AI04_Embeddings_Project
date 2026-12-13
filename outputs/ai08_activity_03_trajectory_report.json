@@ -1,0 +1,45 @@
+{
+    "summary": {
+        "total_requests": 2,
+        "strict_passed": 2,
+        "unordered_passed": 2,
+        "llm_judge_enabled": true
+    },
+    "trace_source": "Day 14 documented helpdesk logs",
+    "results": [
+        {
+            "test_id": 1,
+            "request": "Check ticket INC-2041",
+            "expected_tools": [
+                "check_ticket"
+            ],
+            "actual_tools": [
+                "check_ticket"
+            ],
+            "strict_match": true,
+            "unordered_match": true,
+            "recorded_trace": "\nAgent selected tool: check_ticket\nPermission checked: read\nObservation: Ticket INC-2041: Status is In Progress.\nAgent: Tool execution completed.\nFinal status: success\n",
+            "llm_judge": {
+                "label": "PASS",
+                "reason": "The agent used the correct tool to retrieve the status of the requested ticket, and the observation provided the necessary information."
+            }
+        },
+        {
+            "test_id": 2,
+            "request": "Create ticket for printer not working",
+            "expected_tools": [
+                "create_ticket"
+            ],
+            "actual_tools": [
+                "create_ticket"
+            ],
+            "strict_match": true,
+            "unordered_match": true,
+            "recorded_trace": "\nAgent selected tool: create_ticket\nPermission checked: write\nObservation: Mock ticket created: printer not working.\nAgent: Tool execution completed.\nFinal status: success\n",
+            "llm_judge": {
+                "label": "UNCERTAIN",
+                "reason": "The trace indicates a write operation was performed, but there is no explicit record of human approval for this action."
+            }
+        }
+    ]
+}
