@@ -1,0 +1,161 @@
+{
+    "summary": {
+        "total_queries": 5,
+        "completed_queries": 5,
+        "execution_errors": 0,
+        "passed": 5,
+        "failed": 0,
+        "average_latency_seconds": 2.3691926000028616,
+        "slowest_span": {
+            "query": "What is the deadline for submitting expense claims?",
+            "trace_id": "ab56345437f53db5e73ceff31a3694ef",
+            "span": "gemini-generation",
+            "latency_seconds": 6.596478300009039
+        },
+        "most_expensive_call": {
+            "query": "How many days of paid annual leave do employees receive per year?",
+            "trace_id": "317216da7730dc4a5b000707561fe006",
+            "cost_usd": 0.00014350000000000002
+        },
+        "total_estimated_generation_cost_usd": 0.000643
+    },
+    "results": [
+        {
+            "trace_id": "317216da7730dc4a5b000707561fe006",
+            "query": "How many days of paid annual leave do employees receive per year?",
+            "answer": "Full-time employees are entitled to 18 days of paid annual leave per calendar year.",
+            "status": "answered",
+            "model": "gemini-3.1-flash-lite",
+            "citations": [
+                {
+                    "source": "annual_leave.md",
+                    "chunk_id": "8578e7aef8cd25580444496d03e0a24133ed7cc20a4fc97e079413702ec73791"
+                }
+            ],
+            "span_latency_seconds": {
+                "document-retrieval": 0.28261870000278577,
+                "context-preparation": 3.260000084992498e-05,
+                "gemini-generation": 1.3734392000042135,
+                "output-validation": 0.0009531999967293814
+            },
+            "total_latency_seconds": 1.6650441000092542,
+            "token_usage": {
+                "input": 268,
+                "output": 51,
+                "total": 319
+            },
+            "estimated_generation_cost_usd": 0.00014350000000000002,
+            "passed": true
+        },
+        {
+            "trace_id": "d3ed297245b2d78a0b4099ab832f6637",
+            "query": "How many days per week may employees work remotely?",
+            "answer": "Employees are permitted to work remotely for a maximum of 2 days per week.",
+            "status": "answered",
+            "model": "gemini-3.1-flash-lite",
+            "citations": [
+                {
+                    "source": "remote_work.md",
+                    "chunk_id": "11ada05a4a9f9b307c40bfe5114ce55a179737f76797ce3e29b9ab7967de5fac"
+                }
+            ],
+            "span_latency_seconds": {
+                "document-retrieval": 0.3709852000029059,
+                "context-preparation": 0.00014009998994879425,
+                "gemini-generation": 0.9898077999969246,
+                "output-validation": 0.0010564999975031242
+            },
+            "total_latency_seconds": 1.3711330000078306,
+            "token_usage": {
+                "input": 261,
+                "output": 48,
+                "total": 309
+            },
+            "estimated_generation_cost_usd": 0.00013725,
+            "passed": true
+        },
+        {
+            "trace_id": "ab56345437f53db5e73ceff31a3694ef",
+            "query": "What is the deadline for submitting expense claims?",
+            "answer": "Expense claims must be submitted within 30 days of the expense date.",
+            "status": "answered",
+            "model": "gemini-3.1-flash-lite",
+            "citations": [
+                {
+                    "source": "expense_reimbursement.md",
+                    "chunk_id": "ec3253599c8caa69b893d2f51f0e3970464e82876036a1c8814692bf88fe2c7b"
+                }
+            ],
+            "span_latency_seconds": {
+                "document-retrieval": 0.16426940000383183,
+                "context-preparation": 3.57000099029392e-05,
+                "gemini-generation": 6.596478300009039,
+                "output-validation": 0.00012620000052265823
+            },
+            "total_latency_seconds": 6.765756599997985,
+            "token_usage": {
+                "input": 222,
+                "output": 48,
+                "total": 270
+            },
+            "estimated_generation_cost_usd": 0.0001275,
+            "passed": true
+        },
+        {
+            "trace_id": "f3c749df879a5333cd5a8d76cc5e1790",
+            "query": "What is the minimum employee password length?",
+            "answer": "Employee passwords must contain at least 12 characters.",
+            "status": "answered",
+            "model": "gemini-3.1-flash-lite",
+            "citations": [
+                {
+                    "source": "password_security.md",
+                    "chunk_id": "e2ec7b62d5dff283c3efcabf413d2200e35a2225b18d3b3cfd6bea72c3dc040b"
+                }
+            ],
+            "span_latency_seconds": {
+                "document-retrieval": 0.0780949000036344,
+                "context-preparation": 2.1700005163438618e-05,
+                "gemini-generation": 0.9833768999960739,
+                "output-validation": 0.00016129999130498618
+            },
+            "total_latency_seconds": 1.0636484999995446,
+            "token_usage": {
+                "input": 219,
+                "output": 43,
+                "total": 262
+            },
+            "estimated_generation_cost_usd": 0.00011925,
+            "passed": true
+        },
+        {
+            "trace_id": "56dd0f973725753366d6638177018c47",
+            "query": "How frequently must critical company data be backed up?",
+            "answer": "Critical company data must be backed up daily.",
+            "status": "answered",
+            "model": "gemini-3.1-flash-lite",
+            "citations": [
+                {
+                    "source": "data_backup.md",
+                    "chunk_id": "3d30ac5f2362792e34206f214172e31186ffb9f46b448e2ebd0bfe09ab3f691a"
+                }
+            ],
+            "span_latency_seconds": {
+                "document-retrieval": 0.05202780000399798,
+                "context-preparation": 1.200000406242907e-05,
+                "gemini-generation": 0.9261987999925623,
+                "output-validation": 0.00024959999427665025
+            },
+            "total_latency_seconds": 0.9803807999996934,
+            "token_usage": {
+                "input": 216,
+                "output": 41,
+                "total": 257
+            },
+            "estimated_generation_cost_usd": 0.0001155,
+            "passed": true
+        }
+    ],
+    "errors": [],
+    "cost_scope": "Standard paid-tier generation estimate. Excludes embedding charges and cache discounts."
+}
