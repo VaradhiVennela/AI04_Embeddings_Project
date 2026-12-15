@@ -1,0 +1,16 @@
+**
+
+!deploy/
+!deploy/ai10/
+!deploy/ai10/pyproject.toml
+!deploy/ai10/uv.lock
+
+!src/
+!src/**
+
+**/.env
+**/.env.*
+**/__pycache__/
+**/*.pyc
+**/*.pem
+**/*.key
