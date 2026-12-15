@@ -1,0 +1,206 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI09 Helpdesk Dashboard</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, sans-serif;
+    margin: 0;
+    padding: 36px;
+    background: #0f172a;
+    color: #e2e8f0;
+}
+
+main {
+    max-width: 1250px;
+    margin: auto;
+}
+
+h1 {
+    font-size: 34px;
+    margin-bottom: 8px;
+    color: #f8fafc;
+}
+
+.subtitle {
+    color: #94a3b8;
+    margin-bottom: 30px;
+}
+
+section {
+    background: #1e293b;
+    padding: 24px;
+    margin: 20px 0;
+    border: 1px solid #334155;
+    border-radius: 14px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+}
+
+.card {
+    background: #0f172a;
+    padding: 24px;
+    border: 1px solid #334155;
+    border-radius: 12px;
+}
+
+.label {
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+.metric {
+    font-size: 30px;
+    font-weight: bold;
+    color: #38bdf8;
+    margin-top: 12px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+th, td {
+    padding: 16px 12px;
+    text-align: left;
+    border-bottom: 1px solid #334155;
+}
+
+th {
+    background: #0f172a;
+    color: #94a3b8;
+}
+
+small {
+    color: #94a3b8;
+    line-height: 1.8;
+}
+
+.table-wrap {
+    overflow-x: auto;
+}
+</style>
+</head>
+
+<body>
+<main>
+
+<h1>AI09 Helpdesk Agent Dashboard</h1>
+
+<p class="subtitle">
+MCP | Gemini | Langfuse | Week 4 Day 17
+</p>
+
+<section>
+
+<h2>Measured Optimization Results</h2>
+
+<div class="cards">
+
+<div class="card">
+<div class="label">Generation Cost Reduction</div>
+<div class="metric">
+14.00%
+</div>
+</div>
+
+<div class="card">
+<div class="label">Retrieval P95 Reduction</div>
+<div class="metric">
+99.98%
+</div>
+</div>
+
+<div class="card">
+<div class="label">End-to-End P95 Reduction</div>
+<div class="metric">
+24.96%
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Task Performance</h2>
+
+<div class="table-wrap">
+
+<table>
+
+<thead>
+<tr>
+<th>Mode</th>
+<th>Tasks</th>
+<th>Success Rate</th>
+<th>Cost / Task</th>
+<th>Task P95</th>
+<th>Retrieval P95</th>
+<th>Cache Hits</th>
+</tr>
+</thead>
+
+<tbody>
+<tr><td>baseline</td><td>7</td><td>100.0%</td><td>$0.00008086</td><td>4.859 s</td><td>0.062166 s</td><td>0</td></tr><tr><td>cost_optimized</td><td>7</td><td>100.0%</td><td>$0.00006954</td><td>5.092 s</td><td>0.222796 s</td><td>0</td></tr><tr><td>latency_optimized</td><td>7</td><td>100.0%</td><td>$0.00008086</td><td>3.646 s</td><td>0.000011 s</td><td>5</td></tr>
+</tbody>
+
+</table>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Experiment Verification</h2>
+
+<p>
+Benchmark complete:
+True
+</p>
+
+<p>
+Cost optimization verified:
+True
+</p>
+
+<p>
+Latency optimization verified:
+True
+</p>
+
+</section>
+
+<section>
+
+<h2>Measurement Notes</h2>
+
+<small>
+Costs are standard paid-tier generation estimates.
+Ticket tasks require no LLM generation.
+Latency optimization uses a warm in-process retrieval cache.
+P95 uses the nearest-rank method.
+The small benchmark is not a production load test.
+</small>
+
+</section>
+
+</main>
+</body>
+</html>

@@ -1,0 +1,556 @@
+{
+    "model": "gemini-3.1-flash-lite",
+    "benchmark_notes": {
+        "cost_basis": "Estimated paid-tier generation cost only",
+        "latency_cache_scope": "Warm in-process cache populated by earlier benchmark modes",
+        "workload": "Five policy searches and two ticket lookups per mode",
+        "ticket_creation": "Separate manual approval path; not part of benchmark"
+    },
+    "summary": {
+        "baseline": {
+            "tasks": 7,
+            "passed": 7,
+            "success_rate_percent": 100.0,
+            "total_cost_usd": 0.000566,
+            "cost_per_task_usd": 8.085714285714285e-05,
+            "average_latency_seconds": 1.9582468142845235,
+            "p95_latency_seconds": 4.858840799992322,
+            "p95_retrieval_latency_seconds": 0.06216560000029858,
+            "retrieval_cache_hits": 0,
+            "generation_calls": 5,
+            "input_tokens": 866,
+            "output_tokens": 233
+        },
+        "cost_optimized": {
+            "tasks": 7,
+            "passed": 7,
+            "success_rate_percent": 100.0,
+            "total_cost_usd": 0.00048675000000000004,
+            "cost_per_task_usd": 6.95357142857143e-05,
+            "average_latency_seconds": 2.281845542860018,
+            "p95_latency_seconds": 5.09247650000907,
+            "p95_retrieval_latency_seconds": 0.22279600000183564,
+            "retrieval_cache_hits": 0,
+            "generation_calls": 5,
+            "input_tokens": 591,
+            "output_tokens": 226
+        },
+        "latency_optimized": {
+            "tasks": 7,
+            "passed": 7,
+            "success_rate_percent": 100.0,
+            "total_cost_usd": 0.000566,
+            "cost_per_task_usd": 8.085714285714285e-05,
+            "average_latency_seconds": 1.7529423428558013,
+            "p95_latency_seconds": 3.646193399996264,
+            "p95_retrieval_latency_seconds": 1.0700008715502918e-05,
+            "retrieval_cache_hits": 5,
+            "generation_calls": 5,
+            "input_tokens": 866,
+            "output_tokens": 233
+        }
+    },
+    "comparison": {
+        "cost_reduction_percent": 14.001766784452283,
+        "retrieval_p95_reduction_percent": 99.9827878944055,
+        "end_to_end_p95_reduction_percent": 24.95754542931257
+    },
+    "errors": [],
+    "records": [
+        {
+            "trace_id": "6f3477513db690d1d2006c1780707fac",
+            "task": "Search How many days of paid annual leave do employees receive per year?",
+            "mode": "baseline",
+            "passed": true,
+            "latency_seconds": 3.611066600002232,
+            "status": "answered",
+            "answer": "Full-time employees receive 18 days of paid annual leave per calendar year.",
+            "citations": [
+                {
+                    "source": "annual_leave.md",
+                    "chunk_id": "8578e7aef8cd25580444496d03e0a24133ed7cc20a4fc97e079413702ec73791"
+                }
+            ],
+            "metrics": {
+                "generation_called": true,
+                "input_tokens": 204,
+                "output_tokens": 49,
+                "cost_usd": 0.0001245,
+                "retrieval_latency_seconds": 0.05374360000132583,
+                "retrieval_cache_hit": false,
+                "context_chunks": 3
+            }
+        },
+        {
+            "trace_id": "a56a8a59e895aa911ef1bc39816a0c3b",
+            "task": "Search How many days per week may employees work remotely?",
+            "mode": "baseline",
+            "passed": true,
+            "latency_seconds": 4.858840799992322,
+            "status": "answered",
+            "answer": "Employees are permitted to work remotely for a maximum of 2 days per week.",
+            "citations": [
+                {
+                    "source": "remote_work.md",
+                    "chunk_id": "11ada05a4a9f9b307c40bfe5114ce55a179737f76797ce3e29b9ab7967de5fac"
+                }
+            ],
+            "metrics": {
+                "generation_called": true,
+                "input_tokens": 197,
+                "output_tokens": 48,
+                "cost_usd": 0.00012125,
+                "retrieval_latency_seconds": 0.06216560000029858,
+                "retrieval_cache_hit": false,
+                "context_chunks": 3
+            }
+        },
+        {
+            "trace_id": "d9b655aac881c7ebbc1fc5c3864ebf7a",
+            "task": "Search What is the deadline for submitting expense claims?",
+            "mode": "baseline",
+            "passed": true,
+            "latency_seconds": 1.3816299000027357,
+            "status": "answered",
+            "answer": "Expense claims must be submitted within 30 days of the expense date.",
+            "citations": [
+                {
+                    "source": "expense_reimbursement.md",
+                    "chunk_id": "ec3253599c8caa69b893d2f51f0e3970464e82876036a1c8814692bf88fe2c7b"
+                }
+            ],
+            "metrics": {
+                "generation_called": true,
+                "input_tokens": 158,
+                "output_tokens": 48,
+                "cost_usd": 0.0001115,
+                "retrieval_latency_seconds": 0.05578940000850707,
+                "retrieval_cache_hit": false,
+                "context_chunks": 2
+            }
+        },
+        {
+            "trace_id": "4975a1f31eac4c92090b253a75fb86fa",
+            "task": "Search What is the minimum employee password length?",
+            "mode": "baseline",
+            "passed": true,
+            "latency_seconds": 1.9197163000062574,
+            "status": "answered",
+            "answer": "The minimum length for employee passwords is 12 characters.",
+            "citations": [
+                {
+                    "source": "password_security.md",
+                    "chunk_id": "e2ec7b62d5dff283c3efcabf413d2200e35a2225b18d3b3cfd6bea72c3dc040b"
+                }
+            ],
+            "metrics": {
+                "generation_called": true,
+                "input_tokens": 155,
+                "output_tokens": 44,
+                "cost_usd": 0.00010475,
+                "retrieval_latency_seconds": 0.056528499990236014,
+                "retrieval_cache_hit": false,
+                "context_chunks": 2
+            }
+        },
+        {
+            "trace_id": "a93424763858ba3004a773141d75aad9",
+            "task": "Search How frequently must critical company data be backed up?",
+            "mode": "baseline",
+            "passed": true,
+            "latency_seconds": 1.8740281999926083,
+            "status": "answered",
+            "answer": "Critical company data must be backed up on a daily basis.",
+            "citations": [
+                {
+                    "source": "data_backup.md",
+                    "chunk_id": "3d30ac5f2362792e34206f214172e31186ffb9f46b448e2ebd0bfe09ab3f691a"
+                }
+            ],
+            "metrics": {
+                "generation_called": true,
+                "input_tokens": 152,
+                "output_tokens": 44,
+                "cost_usd": 0.000104,
+                "retrieval_latency_seconds": 0.04846759999054484,
+                "retrieval_cache_hit": false,
+                "context_chunks": 2
+            }
+        },
+        {
+            "trace_id": "eef31f635f3f0eb901d39617c4f7db25",
+            "task": "Check ticket INC-2041",
+            "mode": "baseline",
+            "passed": true,
+            "latency_seconds": 0.025195599999278784,
+            "status": "success",
+            "ticket": {
+                "ticket_id": "INC-2041",
+                "status": "In Progress",
+                "description": "VPN connectivity issue"
+            },
+            "metrics": {
+                "generation_called": false,
+                "input_tokens": 0,
+                "output_tokens": 0,
+                "cost_usd": 0.0,
+                "retrieval_latency_seconds": null,
+                "retrieval_cache_hit": false,
+                "context_chunks": 0
+            }
+        },
+        {
+            "trace_id": "52fa75247cac65a7e114c1a3b55d9938",
+            "task": "Check ticket INC-3178",
+            "mode": "baseline",
+            "passed": true,
+            "latency_seconds": 0.03725029999623075,
+            "status": "success",
+            "ticket": {
+                "ticket_id": "INC-3178",
+                "status": "Open",
+                "description": "Printer connectivity issue"
+            },
+            "metrics": {
+                "generation_called": false,
+                "input_tokens": 0,
+                "output_tokens": 0,
+                "cost_usd": 0.0,
+                "retrieval_latency_seconds": null,
+                "retrieval_cache_hit": false,
+                "context_chunks": 0
+            }
+        },
+        {
+            "trace_id": "e13bfe4f82505db35abc38fbbbbffae0",
+            "task": "Search How many days of paid annual leave do employees receive per year?",
+            "mode": "cost_optimized",
+            "passed": true,
+            "latency_seconds": 1.6554550000000745,
+            "status": "answered",
+            "answer": "Full-time employees are entitled to 18 days of paid annual leave each calendar year.",
+            "citations": [
+                {
+                    "source": "annual_leave.md",
+                    "chunk_id": "8578e7aef8cd25580444496d03e0a24133ed7cc20a4fc97e079413702ec73791"
+                }
+            ],
+            "metrics": {
+                "generation_called": true,
+                "input_tokens": 125,
+                "output_tokens": 51,
+                "cost_usd": 0.00010775,
+                "retrieval_latency_seconds": 0.22279600000183564,
+                "retrieval_cache_hit": false,
+                "context_chunks": 1
+            }
+        },
+        {
+            "trace_id": "a77a9f0d0f3113a4d9f4a2ffb27de7e9",
+            "task": "Search How many days per week may employees work remotely?",
+            "mode": "cost_optimized",
+            "passed": true,
+            "latency_seconds": 1.2365537000005133,
+            "status": "answered",
+            "answer": "Employees are permitted to work remotely for a maximum of 2 days each week.",
+            "citations": [
+                {
+                    "source": "remote_work.md",
+                    "chunk_id": "11ada05a4a9f9b307c40bfe5114ce55a179737f76797ce3e29b9ab7967de5fac"
+                }
+            ],
+            "metrics": {
+                "generation_called": true,
+                "input_tokens": 117,
+                "output_tokens": 42,
+                "cost_usd": 9.225e-05,
+                "retrieval_latency_seconds": 0.1949573000019882,
+                "retrieval_cache_hit": false,
+                "context_chunks": 1
+            }
+        },
+        {
+            "trace_id": "66057377afce1019c19971caf3fb8ac3",
+            "task": "Search What is the deadline for submitting expense claims?",
+            "mode": "cost_optimized",
+            "passed": true,
+            "latency_seconds": 5.09247650000907,
+            "status": "answered",
+            "answer": "Expense claims must be submitted within 30 days of the expense date.",
+            "citations": [
+                {
+                    "source": "expense_reimbursement.md",
+                    "chunk_id": "ec3253599c8caa69b893d2f51f0e3970464e82876036a1c8814692bf88fe2c7b"
+                }
+            ],
+            "metrics": {
+                "generation_called": true,
+                "input_tokens": 121,
+                "output_tokens": 48,
+                "cost_usd": 0.00010225,
+                "retrieval_latency_seconds": 0.14613929999177344,
+                "retrieval_cache_hit": false,
+                "context_chunks": 1
+            }
+        },
+        {
+            "trace_id": "178a4472d81638f484c47b4b921db76f",
+            "task": "Search What is the minimum employee password length?",
+            "mode": "cost_optimized",
+            "passed": true,
+            "latency_seconds": 4.5596952000050806,
+            "status": "answered",
+            "answer": "The minimum length for employee passwords is 12 characters.",
+            "citations": [
+                {
+                    "source": "password_security.md",
+                    "chunk_id": "e2ec7b62d5dff283c3efcabf413d2200e35a2225b18d3b3cfd6bea72c3dc040b"
+                }
+            ],
+            "metrics": {
+                "generation_called": true,
+                "input_tokens": 114,
+                "output_tokens": 44,
+                "cost_usd": 9.45e-05,
+                "retrieval_latency_seconds": 0.17043739999644458,
+                "retrieval_cache_hit": false,
+                "context_chunks": 1
+            }
+        },
+        {
+            "trace_id": "7eadbf56b61cf1c4e3950b110bbea624",
+            "task": "Search How frequently must critical company data be backed up?",
+            "mode": "cost_optimized",
+            "passed": true,
+            "latency_seconds": 3.3567259999981616,
+            "status": "answered",
+            "answer": "Critical company data must be backed up daily.",
+            "citations": [
+                {
+                    "source": "data_backup.md",
+                    "chunk_id": "3d30ac5f2362792e34206f214172e31186ffb9f46b448e2ebd0bfe09ab3f691a"
+                }
+            ],
+            "metrics": {
+                "generation_called": true,
+                "input_tokens": 114,
+                "output_tokens": 41,
+                "cost_usd": 9e-05,
+                "retrieval_latency_seconds": 0.09556739999970887,
+                "retrieval_cache_hit": false,
+                "context_chunks": 1
+            }
+        },
+        {
+            "trace_id": "8ca542d820d976f23cb78d7c2a874a60",
+            "task": "Check ticket INC-2041",
+            "mode": "cost_optimized",
+            "passed": true,
+            "latency_seconds": 0.034493300001486205,
+            "status": "success",
+            "ticket": {
+                "ticket_id": "INC-2041",
+                "status": "In Progress",
+                "description": "VPN connectivity issue"
+            },
+            "metrics": {
+                "generation_called": false,
+                "input_tokens": 0,
+                "output_tokens": 0,
+                "cost_usd": 0.0,
+                "retrieval_latency_seconds": null,
+                "retrieval_cache_hit": false,
+                "context_chunks": 0
+            }
+        },
+        {
+            "trace_id": "72662e5ca945c6f8b0827bfabdb06263",
+            "task": "Check ticket INC-3178",
+            "mode": "cost_optimized",
+            "passed": true,
+            "latency_seconds": 0.03751910000573844,
+            "status": "success",
+            "ticket": {
+                "ticket_id": "INC-3178",
+                "status": "Open",
+                "description": "Printer connectivity issue"
+            },
+            "metrics": {
+                "generation_called": false,
+                "input_tokens": 0,
+                "output_tokens": 0,
+                "cost_usd": 0.0,
+                "retrieval_latency_seconds": null,
+                "retrieval_cache_hit": false,
+                "context_chunks": 0
+            }
+        },
+        {
+            "trace_id": "efefd0405ca3ed510aa9850428787248",
+            "task": "Search How many days of paid annual leave do employees receive per year?",
+            "mode": "latency_optimized",
+            "passed": true,
+            "latency_seconds": 2.9045590000023367,
+            "status": "answered",
+            "answer": "Full-time employees receive 18 days of paid annual leave per calendar year.",
+            "citations": [
+                {
+                    "source": "annual_leave.md",
+                    "chunk_id": "8578e7aef8cd25580444496d03e0a24133ed7cc20a4fc97e079413702ec73791"
+                }
+            ],
+            "metrics": {
+                "generation_called": true,
+                "input_tokens": 204,
+                "output_tokens": 49,
+                "cost_usd": 0.0001245,
+                "retrieval_latency_seconds": 6.099988240748644e-06,
+                "retrieval_cache_hit": true,
+                "context_chunks": 3
+            }
+        },
+        {
+            "trace_id": "8db19371b8a7c82021931e85cd604c83",
+            "task": "Search How many days per week may employees work remotely?",
+            "mode": "latency_optimized",
+            "passed": true,
+            "latency_seconds": 3.646193399996264,
+            "status": "answered",
+            "answer": "Employees are permitted to work remotely for a maximum of 2 days per week.",
+            "citations": [
+                {
+                    "source": "remote_work.md",
+                    "chunk_id": "11ada05a4a9f9b307c40bfe5114ce55a179737f76797ce3e29b9ab7967de5fac"
+                }
+            ],
+            "metrics": {
+                "generation_called": true,
+                "input_tokens": 197,
+                "output_tokens": 48,
+                "cost_usd": 0.00012125,
+                "retrieval_latency_seconds": 1.0700008715502918e-05,
+                "retrieval_cache_hit": true,
+                "context_chunks": 3
+            }
+        },
+        {
+            "trace_id": "983c5411943fb88cfe8dd4f302a7b91f",
+            "task": "Search What is the deadline for submitting expense claims?",
+            "mode": "latency_optimized",
+            "passed": true,
+            "latency_seconds": 2.218197700000019,
+            "status": "answered",
+            "answer": "Expense claims must be submitted within 30 days of the expense date.",
+            "citations": [
+                {
+                    "source": "expense_reimbursement.md",
+                    "chunk_id": "ec3253599c8caa69b893d2f51f0e3970464e82876036a1c8814692bf88fe2c7b"
+                }
+            ],
+            "metrics": {
+                "generation_called": true,
+                "input_tokens": 158,
+                "output_tokens": 48,
+                "cost_usd": 0.0001115,
+                "retrieval_latency_seconds": 8.800008799880743e-06,
+                "retrieval_cache_hit": true,
+                "context_chunks": 2
+            }
+        },
+        {
+            "trace_id": "ef38000ce2a1be2bda538c483f4c9d98",
+            "task": "Search What is the minimum employee password length?",
+            "mode": "latency_optimized",
+            "passed": true,
+            "latency_seconds": 2.34940770000685,
+            "status": "answered",
+            "answer": "The minimum length for employee passwords is 12 characters.",
+            "citations": [
+                {
+                    "source": "password_security.md",
+                    "chunk_id": "e2ec7b62d5dff283c3efcabf413d2200e35a2225b18d3b3cfd6bea72c3dc040b"
+                }
+            ],
+            "metrics": {
+                "generation_called": true,
+                "input_tokens": 155,
+                "output_tokens": 44,
+                "cost_usd": 0.00010475,
+                "retrieval_latency_seconds": 9.999930625781417e-07,
+                "retrieval_cache_hit": true,
+                "context_chunks": 2
+            }
+        },
+        {
+            "trace_id": "4e1701efa57311ad9116da3c6f5c18d2",
+            "task": "Search How frequently must critical company data be backed up?",
+            "mode": "latency_optimized",
+            "passed": true,
+            "latency_seconds": 1.14008090000425,
+            "status": "answered",
+            "answer": "Critical company data must be backed up on a daily basis.",
+            "citations": [
+                {
+                    "source": "data_backup.md",
+                    "chunk_id": "3d30ac5f2362792e34206f214172e31186ffb9f46b448e2ebd0bfe09ab3f691a"
+                }
+            ],
+            "metrics": {
+                "generation_called": true,
+                "input_tokens": 152,
+                "output_tokens": 44,
+                "cost_usd": 0.000104,
+                "retrieval_latency_seconds": 1.1999945854768157e-06,
+                "retrieval_cache_hit": true,
+                "context_chunks": 2
+            }
+        },
+        {
+            "trace_id": "6c083824894de975ba7a5027aeeb183e",
+            "task": "Check ticket INC-2041",
+            "mode": "latency_optimized",
+            "passed": true,
+            "latency_seconds": 0.0070678999909432605,
+            "status": "success",
+            "ticket": {
+                "ticket_id": "INC-2041",
+                "status": "In Progress",
+                "description": "VPN connectivity issue"
+            },
+            "metrics": {
+                "generation_called": false,
+                "input_tokens": 0,
+                "output_tokens": 0,
+                "cost_usd": 0.0,
+                "retrieval_latency_seconds": null,
+                "retrieval_cache_hit": false,
+                "context_chunks": 0
+            }
+        },
+        {
+            "trace_id": "11fbaffc56a8c923d85ef491d13c5e03",
+            "task": "Check ticket INC-3178",
+            "mode": "latency_optimized",
+            "passed": true,
+            "latency_seconds": 0.0050897999899461865,
+            "status": "success",
+            "ticket": {
+                "ticket_id": "INC-3178",
+                "status": "Open",
+                "description": "Printer connectivity issue"
+            },
+            "metrics": {
+                "generation_called": false,
+                "input_tokens": 0,
+                "output_tokens": 0,
+                "cost_usd": 0.0,
+                "retrieval_latency_seconds": null,
+                "retrieval_cache_hit": false,
+                "context_chunks": 0
+            }
+        }
+    ],
+    "benchmark_complete": true,
+    "cost_optimization_verified": true,
+    "latency_optimization_verified": true
+}

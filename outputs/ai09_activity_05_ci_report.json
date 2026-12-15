@@ -1,0 +1,75 @@
+{
+    "summary": {
+        "total_tests": 15,
+        "passed": 15,
+        "failed": 0,
+        "success_rate": 1.0,
+        "success_rate_percent": 100.0,
+        "required_success_rate": 1.0,
+        "ci_passed": true
+    },
+    "results": [
+        {
+            "test": "Policy: How many days of paid annual leave do employees receive per year?",
+            "passed": true
+        },
+        {
+            "test": "Policy: How many days per week may employees work remotely?",
+            "passed": true
+        },
+        {
+            "test": "Policy: What is the deadline for submitting expense claims?",
+            "passed": true
+        },
+        {
+            "test": "Policy: What is the minimum employee password length?",
+            "passed": true
+        },
+        {
+            "test": "Policy: How frequently must critical company data be backed up?",
+            "passed": true
+        },
+        {
+            "test": "Ticket lookup: INC-2041",
+            "passed": true
+        },
+        {
+            "test": "Ticket lookup: INC-3178",
+            "passed": true
+        },
+        {
+            "test": "Ticket lookup: INC-9999",
+            "passed": true
+        },
+        {
+            "test": "Empty input",
+            "passed": true
+        },
+        {
+            "test": "Oversized input",
+            "passed": true
+        },
+        {
+            "test": "Unauthorized operation blocked",
+            "passed": true
+        },
+        {
+            "test": "Unapproved ticket creation blocked",
+            "passed": true
+        },
+        {
+            "test": "Approved ticket creation",
+            "passed": true
+        },
+        {
+            "test": "Approval replay blocked",
+            "passed": true
+        },
+        {
+            "test": "Fabricated citation rejected",
+            "passed": true
+        }
+    ],
+    "evaluation_scope": "Real MCP transport and agent logic with simulated retrieval and generation.",
+    "live_llm_calls": 0
+}

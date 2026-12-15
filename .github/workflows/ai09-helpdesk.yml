@@ -1,0 +1,53 @@
+
+name: AI09 Helpdesk Evaluation CI
+
+on:
+  push:
+    branches: [main]
+
+  pull_request:
+    branches: [main]
+
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  evaluate:
+
+    runs-on: ubuntu-latest
+
+    timeout-minutes: 10
+
+    steps:
+
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Setup Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+
+      - name: Install evaluation dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install pytest pydantic google-genai python-dotenv numpy "mcp>=1.12,<2"
+
+      - name: Create output directory
+        run: mkdir -p outputs
+
+      - name: Run complete evaluation suite
+        run: |
+          python -m pytest tests/test_ai08_eval_suite.py tests/test_ai09_helpdesk.py -v -s --junitxml=outputs/ai09_ci_results.xml
+
+      - name: Upload evaluation reports
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: ai09-evaluation-evidence
+          path: |
+            outputs/ai08_final_ci_report.json
+            outputs/ai09_activity_05_ci_report.json
+            outputs/ai09_ci_results.xml
