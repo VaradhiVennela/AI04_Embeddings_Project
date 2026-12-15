@@ -173,14 +173,14 @@ def retry_call(
 # 4. RELIABLE GEMINI GENERATOR
 # ==========================================
 
-def make_reliable_generator():
+def make_reliable_generator(model_name=None, timeout_ms=TIMEOUT_MS, max_attempts=MAX_ATTEMPTS):
 
     from google import genai
     from google.genai import types
 
     from ai09_helpdesk import GeminiPolicyAnswer
 
-    model = os.getenv(
+    model = model_name or os.getenv(
         "GEMINI_MODEL",
         "gemini-3.1-flash-lite"
     )
@@ -188,7 +188,7 @@ def make_reliable_generator():
     client = genai.Client(
         api_key=os.environ["GEMINI_API_KEY"],
         http_options=types.HttpOptions(
-            timeout=TIMEOUT_MS,
+            timeout=timeout_ms,
             retry_options=types.HttpRetryOptions(
                 attempts=1
             )
@@ -262,7 +262,8 @@ def make_reliable_generator():
 
         return retry_call(
             generate_once,
-            prompt
+            prompt,
+            max_attempts=max_attempts
         )
 
     return generate

@@ -1,0 +1,102 @@
+{
+    "summary": {
+        "model": "gemini-3.1-flash-lite",
+        "static_prefix_tokens": 12023,
+        "total_requests": 2,
+        "correct_answers": 2,
+        "first_request_cached_tokens": 0,
+        "second_request_cached_tokens": 8171,
+        "second_request_cache_hit": true,
+        "second_request_cache_hit_rate_percent": 67.8598,
+        "first_request_latency_seconds": 11.1545,
+        "second_request_latency_seconds": 12.549,
+        "latency_saved_seconds": -1.3945,
+        "latency_reduction_percent": -12.5017,
+        "first_request_estimated_cost_usd": 0.003025,
+        "second_request_estimated_cost_usd": 0.001197275,
+        "second_request_estimated_cache_savings_usd": 0.0018384749999999998,
+        "cache_reuse_observed": true
+    },
+    "request_1": {
+        "question": "What is the minimum employee password length?",
+        "answer": "Employee passwords must contain at least 12 characters.",
+        "passed": true,
+        "model": "gemini-3.1-flash-lite",
+        "input_tokens": 12034,
+        "output_tokens": 11,
+        "cached_tokens": 0,
+        "uncached_tokens": 12034,
+        "cache_hit": false,
+        "cache_hit_rate_percent": 0.0,
+        "latency_seconds": 11.1545,
+        "estimated_cost_usd": 0.003025,
+        "estimated_no_cache_cost_usd": 0.003025,
+        "estimated_cache_savings_usd": 0.0,
+        "usage_metadata": {
+            "cache_tokens_details": null,
+            "cached_content_token_count": null,
+            "candidates_token_count": 11,
+            "candidates_tokens_details": null,
+            "prompt_token_count": 12034,
+            "prompt_tokens_details": [
+                {
+                    "modality": "TEXT",
+                    "token_count": 12034
+                }
+            ],
+            "thoughts_token_count": null,
+            "tool_use_prompt_token_count": null,
+            "tool_use_prompt_tokens_details": null,
+            "total_token_count": 12045,
+            "traffic_type": null,
+            "service_tier": "standard"
+        }
+    },
+    "request_2": {
+        "question": "How many paid annual leave days do full-time employees receive per year?",
+        "answer": "Full-time employees receive 18 days of paid annual leave per calendar year.",
+        "passed": true,
+        "model": "gemini-3.1-flash-lite",
+        "input_tokens": 12041,
+        "output_tokens": 17,
+        "cached_tokens": 8171,
+        "uncached_tokens": 3870,
+        "cache_hit": true,
+        "cache_hit_rate_percent": 67.8598,
+        "latency_seconds": 12.549,
+        "estimated_cost_usd": 0.001197275,
+        "estimated_no_cache_cost_usd": 0.00303575,
+        "estimated_cache_savings_usd": 0.0018384749999999998,
+        "usage_metadata": {
+            "cache_tokens_details": [
+                {
+                    "modality": "TEXT",
+                    "token_count": 8171
+                }
+            ],
+            "cached_content_token_count": 8171,
+            "candidates_token_count": 17,
+            "candidates_tokens_details": null,
+            "prompt_token_count": 12041,
+            "prompt_tokens_details": [
+                {
+                    "modality": "TEXT",
+                    "token_count": 12041
+                }
+            ],
+            "thoughts_token_count": null,
+            "tool_use_prompt_token_count": null,
+            "tool_use_prompt_tokens_details": null,
+            "total_token_count": 12058,
+            "traffic_type": null,
+            "service_tier": "standard"
+        }
+    },
+    "experiment_notes": {
+        "cache_type": "Implicit prompt caching",
+        "prompt_order": "Static first, dynamic last",
+        "synthetic_padding_used": true,
+        "cost_basis": "Standard paid-tier estimate",
+        "latency_comparison": "Two-request observation"
+    }
+}

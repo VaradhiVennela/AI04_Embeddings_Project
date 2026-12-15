@@ -26,4 +26,4 @@ RUN mkdir -p /app/cache /app/outputs
 
 EXPOSE 8000
 
-CMD ["uvicorn", "ai10_api:app", "--app-dir", "src", "--host", "0.0.0.0", "--port", "8000"]
+CMD ["uvicorn", "ai10_hardened:app", "--app-dir", "src", "--host", "0.0.0.0", "--port", "8000"]

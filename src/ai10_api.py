@@ -125,7 +125,7 @@ def get_generator():
 # 5. RAG PROCESSING
 # ==========================================
 
-def process_question(question, top_k):
+def process_question(question, top_k, generator=None):
 
     started = time.perf_counter()
 
@@ -208,7 +208,7 @@ def process_question(question, top_k):
 
         # Generate using our corrected AI09 implementation.
 
-        generate = get_generator()
+        generate = generator or get_generator()
 
         generated = generate(prompt)
 
