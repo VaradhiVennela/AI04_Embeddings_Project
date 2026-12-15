@@ -1,0 +1,21 @@
+﻿{
+    "optimization_verified":  false,
+    "result_type":  "Cost projection",
+    "input_price_per_million":  0.25,
+    "baseline_output_tokens":  46.2,
+    "monthly_savings_usd":  0.86055,
+    "output_price_per_million":  1.5,
+    "prompt_trimming_percent":  25,
+    "optimized_monthly_cost_usd":  2.99745,
+    "output_reduction_percent":  20,
+    "model":  "gemini-3.1-flash-lite",
+    "savings_percent":  22.31,
+    "baseline_source":  "ai09_activity_02_langfuse_report.json",
+    "evaluation_queries":  5,
+    "daily_queries":  1000,
+    "baseline_input_tokens":  237.2,
+    "baseline_monthly_cost_usd":  3.858,
+    "optimized_input_tokens":  177.9,
+    "monthly_queries":  30000,
+    "optimized_output_tokens":  36.96
+}
