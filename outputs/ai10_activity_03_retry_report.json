@@ -1,0 +1,172 @@
+{
+    "total_tests": 7,
+    "passed": 7,
+    "failed": 0,
+    "success_rate_percent": 100.0,
+    "production_configuration": {
+        "max_attempts": 3,
+        "base_delay_seconds": 1.0,
+        "max_delay_seconds": 8.0,
+        "http_timeout_ms": 20000,
+        "jitter_percent": 25
+    },
+    "evaluation_type": "Simulated API failures",
+    "live_api_calls": 0,
+    "results": [
+        {
+            "test": "Normal API response",
+            "passed": true,
+            "attempts": 1,
+            "success": true,
+            "latency_seconds": 0.0007,
+            "retry_events": [
+                {
+                    "attempt": 1,
+                    "status": "success",
+                    "latency_seconds": 0.0003
+                }
+            ]
+        },
+        {
+            "test": "429 rate limit recovery",
+            "passed": true,
+            "attempts": 3,
+            "success": true,
+            "latency_seconds": 0.3122,
+            "retry_events": [
+                {
+                    "attempt": 1,
+                    "status": "failed",
+                    "error_type": "SimulatedAPIError",
+                    "error_code": 429,
+                    "retryable": true,
+                    "retry_delay_seconds": 0.1039
+                },
+                {
+                    "attempt": 2,
+                    "status": "failed",
+                    "error_type": "SimulatedAPIError",
+                    "error_code": 429,
+                    "retryable": true,
+                    "retry_delay_seconds": 0.2027
+                },
+                {
+                    "attempt": 3,
+                    "status": "success",
+                    "latency_seconds": 0.0011
+                }
+            ]
+        },
+        {
+            "test": "503 server error recovery",
+            "passed": true,
+            "attempts": 2,
+            "success": true,
+            "latency_seconds": 0.1272,
+            "retry_events": [
+                {
+                    "attempt": 1,
+                    "status": "failed",
+                    "error_type": "SimulatedAPIError",
+                    "error_code": 503,
+                    "retryable": true,
+                    "retry_delay_seconds": 0.121
+                },
+                {
+                    "attempt": 2,
+                    "status": "success",
+                    "latency_seconds": 0.0016
+                }
+            ]
+        },
+        {
+            "test": "Network timeout recovery",
+            "passed": true,
+            "attempts": 2,
+            "success": true,
+            "latency_seconds": 0.1074,
+            "retry_events": [
+                {
+                    "attempt": 1,
+                    "status": "failed",
+                    "error_type": "TimeoutError",
+                    "error_code": null,
+                    "retryable": true,
+                    "retry_delay_seconds": 0.1042
+                },
+                {
+                    "attempt": 2,
+                    "status": "success",
+                    "latency_seconds": 0.0005
+                }
+            ]
+        },
+        {
+            "test": "400 permanent error",
+            "passed": true,
+            "attempts": 1,
+            "success": false,
+            "latency_seconds": 0.0014,
+            "retry_events": [
+                {
+                    "attempt": 1,
+                    "status": "failed",
+                    "error_type": "SimulatedAPIError",
+                    "error_code": 400,
+                    "retryable": false,
+                    "retry_delay_seconds": 0
+                }
+            ]
+        },
+        {
+            "test": "403 authentication failure",
+            "passed": true,
+            "attempts": 1,
+            "success": false,
+            "latency_seconds": 0.0008,
+            "retry_events": [
+                {
+                    "attempt": 1,
+                    "status": "failed",
+                    "error_type": "SimulatedAPIError",
+                    "error_code": 403,
+                    "retryable": false,
+                    "retry_delay_seconds": 0
+                }
+            ]
+        },
+        {
+            "test": "Maximum retry attempts",
+            "passed": true,
+            "attempts": 3,
+            "success": false,
+            "latency_seconds": 0.3225,
+            "retry_events": [
+                {
+                    "attempt": 1,
+                    "status": "failed",
+                    "error_type": "SimulatedAPIError",
+                    "error_code": 429,
+                    "retryable": true,
+                    "retry_delay_seconds": 0.1111
+                },
+                {
+                    "attempt": 2,
+                    "status": "failed",
+                    "error_type": "SimulatedAPIError",
+                    "error_code": 429,
+                    "retryable": true,
+                    "retry_delay_seconds": 0.2063
+                },
+                {
+                    "attempt": 3,
+                    "status": "failed",
+                    "error_type": "SimulatedAPIError",
+                    "error_code": 429,
+                    "retryable": true,
+                    "retry_delay_seconds": 0
+                }
+            ]
+        }
+    ]
+}
